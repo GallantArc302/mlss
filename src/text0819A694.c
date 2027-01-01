@@ -94,6 +94,41 @@ enum AdsrStates {
     ADSR_STATE_RELEASE
 };
 
+enum SequenceCommands {
+    SEQ_CMD_E0 = 0xE0,
+    SEQ_CMD_E1,
+    SEQ_CMD_E2,
+    SEQ_CMD_E3,
+    SEQ_CMD_E4,
+    SEQ_CMD_E5,
+    SEQ_CMD_E6,
+    SEQ_CMD_E7,
+    SEQ_CMD_E8,
+    SEQ_CMD_E9,
+    SEQ_CMD_EA,
+    SEQ_CMD_EB,
+    SEQ_CMD_EC,
+    SEQ_CMD_ED,
+    SEQ_CMD_EE,
+    SEQ_CMD_EF,
+    SEQ_CMD_INSTRUMENT,
+    SEQ_CMD_VOLUME,
+    SEQ_CMD_PAN,
+    SEQ_CMD_F3,
+    SEQ_CMD_PITCH_RANGE,
+    SEQ_CMD_PITCH,
+    SEQ_CMD_REST,
+    SEQ_CMD_F7,
+    SEQ_CMD_JUMP,
+    SEQ_CMD_BPM,
+    SEQ_CMD_FA,
+    SEQ_CMD_FB,
+    SEQ_CMD_FC,
+    SEQ_CMD_FD,
+    SEQ_CMD_FE,
+    SEQ_CMD_END
+};
+
 struct TrackData {
     u16 flags;
     u8 bpm;
@@ -1036,57 +1071,57 @@ process_command:
                 trackData->rest = command;
             }
             goto process_rest;
-        case 0xE0: // unused?
+        case SEQ_CMD_E0: // unused
             trackData->field_18 = trackData->trackStart[trackData->trackOffset++];
             trackData->field_19 = trackData->trackStart[trackData->trackOffset++];
             trackData->field_1A = trackData->trackStart[trackData->trackOffset++];
             goto process_command;
-        case 0xE1: // unused?
+        case SEQ_CMD_E1: // unused
             trackData->flags |= TRACK_FLAGS_UNK0100;
             goto process_command;
-        case 0xE2: // unused?
+        case SEQ_CMD_E2: // unused
             trackData->flags &= ~TRACK_FLAGS_UNK0100;
             goto process_command;
-        case 0xE3: // unused?
+        case SEQ_CMD_E3: // unused
             trackData->field_14 = trackData->trackStart[trackData->trackOffset++];
             trackData->field_15 = trackData->trackStart[trackData->trackOffset++];
             trackData->field_16 = trackData->trackStart[trackData->trackOffset++];
             goto process_command;
-        case 0xE4: // unused?
+        case SEQ_CMD_E4: // unused
             trackData->flags |= TRACK_FLAGS_UNK0800;
             goto process_command;
-        case 0xE5: // unused?
+        case SEQ_CMD_E5: // unused
             trackData->flags &= ~TRACK_FLAGS_UNK0800;
             goto process_command;
-        case 0xF0: // set instrument
+        case SEQ_CMD_INSTRUMENT:
             trackData->instrument = trackData->trackStart[trackData->trackOffset++];
             goto process_command;
-        case 0xF9: // set bpm
+        case SEQ_CMD_BPM:
             trackData->bpm = trackData->trackStart[trackData->trackOffset++];
             goto process_command;
-        case 0xF1: // set volume
+        case SEQ_CMD_VOLUME:
             trackData->volume = trackData->trackStart[trackData->trackOffset++];
             trackFunc[CHANNEL_SET_VOLUME](trackData);
             goto process_command;
-        case 0xF2: // set pan
+        case SEQ_CMD_PAN:
             trackData->pan = trackData->trackStart[trackData->trackOffset++];
             trackFunc[CHANNEL_SET_PAN](trackData);
             goto process_command;
-        case 0xF3: // unused?
+        case SEQ_CMD_F3: // unused
             trackData->field_11 = trackData->trackStart[trackData->trackOffset++];
             goto process_command;
-        case 0xF4: // set pitch range
+        case SEQ_CMD_PITCH_RANGE:
             trackData->pitchRange = trackData->trackStart[trackData->trackOffset++];
             trackFunc[CHANNEL_SET_PITCH](trackData);
             goto process_command;
-        case 0xF5: // set pitch
+        case SEQ_CMD_PITCH:
             trackData->pitch = trackData->trackStart[trackData->trackOffset++];
             trackFunc[CHANNEL_SET_PITCH](trackData);
             goto process_command;
-        case 0xF6: // rest
+        case SEQ_CMD_REST:
             trackData->rest = trackData->trackStart[trackData->trackOffset++];
             goto process_rest;
-        case 0xF7: // unused?
+        case SEQ_CMD_F7: // unused
             // TODO: is the goto fake?
             goto process_flags;
             if ((trackData->flags & (TRACK_FLAGS_EXTEND | TRACK_FLAGS_PLAYING))
@@ -1099,14 +1134,14 @@ process_command:
                 }
             }
             goto process_command;
-        case 0xF8: // jump
+        case SEQ_CMD_JUMP:
             trackData->trackOffset += (trackData->trackStart[trackData->trackOffset++]
                                        | (trackData->trackStart[trackData->trackOffset++] << 8));
             goto process_command;
-        case 0xE8: // unused?
-        case 0xE9:
-        case 0xEA:
-        case 0xEB: {
+        case SEQ_CMD_E8: // unused
+        case SEQ_CMD_E9:
+        case SEQ_CMD_EA:
+        case SEQ_CMD_EB: {
             s32 var2 = trackData->trackStart[trackData->trackOffset++];
             s32 var = trackData->trackStart[trackData->trackOffset++]
                       | (trackData->trackStart[trackData->trackOffset++] << 8);
@@ -1118,10 +1153,10 @@ process_command:
             }
         }
             goto process_command;
-        case 0xEC: // unused?
-        case 0xED:
-        case 0xEE:
-        case 0xEF: {
+        case SEQ_CMD_EC: // unused
+        case SEQ_CMD_ED:
+        case SEQ_CMD_EE:
+        case SEQ_CMD_EF: {
             s32 var2 = trackData->trackStart[trackData->trackOffset++];
             s32 var = trackData->trackStart[trackData->trackOffset++]
                       | (trackData->trackStart[trackData->trackOffset++] << 8);
@@ -1132,7 +1167,7 @@ process_command:
             }
         }
             goto process_command;
-        case 0xFF: // end
+        case SEQ_CMD_END:
             if (trackData->flags & TRACK_FLAGS_PLAYING) {
                 trackFunc[CHANNEL_SET_EXTEND](trackData);
             }
