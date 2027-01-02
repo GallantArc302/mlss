@@ -1328,123 +1328,102 @@ void FieldPlayerCharacter::method12(FieldObject** others, int count, u8 flag) {
 }
 #endif
 
-// https://decomp.me/scratch/Cw5Jm
-#ifndef NONMATCHING
-asm_unified(".include \"asm/nonmatching/sub_804B028__20FieldPlayerCharacterP11FieldObject.s\"");
-#else
-// Returns the sides (bits 0-3) and vertical contact (bits 4-5) of this player character's collision box
-// against other.
 u8 FieldPlayerCharacter::sub_804B028(FieldObject* other) {
-    u16 width;
-    int depth;
-    u16 boxHeight;
-    u16 otherWidth;
-    u16 otherDepth;
-    u16 otherHeight;
-    int otherLeft;
-    int otherX;
-    int overlapX;
-    int otherTop;
-    int overlapY;
-    int otherBottom;
-    int overlapZ;
-    u8 sides;
-    int vertical;
-    int previousTop;
-    int otherPreviousTop;
+    if (other->field_20C_0 && !other->field_214_21 && other->field_20C_7) {
+        int width = field_272;
+        int depth = field_276;
+        int boxHeight = field_274;
+        u16 otherWidth = other->field_272;
+        u16 otherDepth = other->field_276;
+        u16 otherHeight = other->field_274;
 
-    if (!other->field_20C_0 || other->field_214_21 || !other->field_20C_7) {
-        return 0;
-    }
-    width = field_272;
-    depth = field_276;
-    boxHeight = field_274;
-    otherWidth = other->field_272;
-    otherDepth = other->field_276;
-    otherHeight = other->field_274;
-    otherLeft = other->x - (otherWidth >> 1);
-    otherX = other->x;
-    if (otherLeft < field_284) {
-        overlapX = otherLeft + otherWidth - field_284;
-    } else {
-        overlapX = field_284 + width - otherLeft;
-    }
-    if (overlapX < 0) {
-        return 0;
-    }
-    otherTop = other->y + other->field_270;
-    if (otherTop > field_288) {
-        overlapY = field_288 - (otherTop - otherDepth);
-    } else {
-        overlapY = otherTop - (field_288 - depth);
-    }
-    if (overlapY < 0) {
-        return 0;
-    }
-    if (overlapY == 0 && overlapX == 0) {
-        return 0;
-    }
-    otherBottom = other->z;
-    if (other->height > 0 || (other->height < 0 && other->previousHeight < 0)) {
-        otherBottom += other->height;
-    }
-    if (otherBottom <= field_28C) {
-        overlapZ = otherBottom + otherHeight - field_28C;
-    } else {
-        overlapZ = field_28C + boxHeight - otherBottom;
-    }
-    if (overlapZ < 0) {
-        return 0;
-    }
-
-    sides = 0;
-    vertical = 0;
-    if (field_29 == other->objectIndex) {
-        vertical = 2;
-    } else if (overlapX > 0 && overlapY > 0) {
-        int previousBottom = previousZ + previousHeight;
-
-        if (previousBottom + boxHeight <= otherBottom) {
-            vertical = 1;
-        } else if (previousBottom >= otherBottom + otherHeight) {
-            vertical = 2;
-        }
-    }
-    previousTop = previousY + field_270 - depth / 2;
-    otherPreviousTop = other->previousY + other->field_270 - (otherDepth >> 1);
-    if (previousX == other->previousX && previousTop == otherPreviousTop) {
-        if (direction <= 1) {
-            sides |= 1;
-        } else if (direction <= 2) {
-            sides |= 8;
-        } else if (direction <= 5) {
-            sides |= 4;
-        } else if (direction <= 6) {
-            sides |= 2;
+        int otherLeft = other->x - otherWidth / 2;
+        int overlapX;
+        if (otherLeft < field_284) {
+            overlapX = otherLeft + otherWidth - field_284;
         } else {
-            sides |= 1;
+            overlapX = field_284 + width - otherLeft;
         }
-    } else {
-        int half = (depth + otherDepth) >> 1;
+        if (overlapX < 0) {
+            return 0;
+        }
 
-        if (previousTop < otherPreviousTop + half && previousTop > otherPreviousTop - half) {
-            if (previousX < otherX) {
+        int otherTop = other->y + other->field_270;
+        int overlapY;
+        if (otherTop > field_288) {
+            overlapY = field_288 - (otherTop - otherDepth);
+        } else {
+            overlapY = otherTop - (field_288 - depth);
+        }
+        if (overlapY < 0 || (overlapY == 0 && overlapX == 0)) {
+            return 0;
+        }
+
+        int otherBottom = other->z;
+        if (other->height > 0 || (other->height < 0 && other->previousHeight < 0)) {
+            otherBottom += other->height;
+        }
+
+        int overlapZ;
+        if (otherBottom <= field_28C) {
+            overlapZ = otherBottom + otherHeight - field_28C;
+        } else {
+            overlapZ = field_28C + boxHeight - otherBottom;
+        }
+        if (overlapZ < 0) {
+            return 0;
+        }
+
+        u8 sides = 0;
+        int vertical = 0;
+        if (field_29 == other->objectIndex) {
+            vertical = 2;
+        } else if (overlapX > 0 && overlapY > 0) {
+            int previousBottom = previousZ + previousHeight;
+            if (previousBottom + boxHeight <= otherBottom) {
+                vertical = 1;
+            } else if (previousBottom >= otherBottom + otherHeight) {
+                vertical = 2;
+            }
+        }
+
+        int otherPreviousX = other->previousX;
+        int previousTop = previousY + field_270 - depth / 2;
+        int otherPreviousTop = other->previousY + other->field_270 - otherDepth / 2;
+        if (previousX == otherPreviousX && previousTop == otherPreviousTop) {
+            if (direction <= 1) {
+                sides |= 1;
+            } else if (direction <= 2) {
+                sides |= 8;
+            } else if (direction <= 5) {
+                sides |= 4;
+            } else if (direction <= 6) {
                 sides |= 2;
             } else {
-                sides |= 8;
+                sides |= 1;
             }
-        } else if (previousTop > otherTop - depth / 2) {
-            sides |= 1;
         } else {
-            sides |= 4;
+            int half = (depth + otherDepth) / 2;
+            if (previousTop < otherPreviousTop + half && previousTop > otherPreviousTop - half) {
+                if (previousX < other->x) {
+                    sides |= 2;
+                } else {
+                    sides |= 8;
+                }
+            } else if (previousTop > otherTop - depth / 2) {
+                sides |= 1;
+            } else {
+                sides |= 4;
+            }
         }
+
+        field_33C_0 = other->objectIndex;
+        field_350_0 = sides;
+        field_350_4 = vertical;
+        return sides | (vertical << 4);
     }
-    field_33C_0 = other->objectIndex;
-    field_350_0 = sides;
-    field_350_4 = vertical;
-    return sides | vertical << 4;
+    return 0;
 }
-#endif
 
 // Returns whether this player character's collision box overlaps other.
 bool FieldPlayerCharacter::sub_804B25C(FieldObject* other) {
@@ -1828,7 +1807,7 @@ void FieldPlayerCharacter::sub_804B360(u8 force, u8 arg2) {
 
         tolerance = 0;
         if (topCell->tileFlags & field_26_4) {
-            tolerance = (s16)field_23E;
+            tolerance = field_23E;
         }
         useTop = false;
         if (bestTop > 0) {
@@ -1929,7 +1908,7 @@ void FieldPlayerCharacter::sub_804B360(u8 force, u8 arg2) {
             }
 
             newHeight = result - bestTop;
-            if (force == 0 && height <= 0 && newHeight <= (field_20C_14 ? (s16)field_23E + 0x100 : 0)
+            if (force == 0 && height <= 0 && newHeight <= (field_20C_14 ? field_23E + 0x100 : 0)
                 && (field_20C_11 || (previousHeight == 0 && (topCell->tileFlags & field_26_4)))) {
                 newHeight = 0;
             }
@@ -2025,7 +2004,7 @@ void FieldPlayerCharacter::sub_804B360(u8 force, u8 arg2) {
             }
 
             newHeight = result - bestFloor;
-            if (force == 0 && height <= 0 && newHeight <= (field_20C_14 ? (s16)field_23E + 0x100 : 0)
+            if (force == 0 && height <= 0 && newHeight <= (field_20C_14 ? field_23E + 0x100 : 0)
                 && (field_20C_11 || (previousHeight == 0 && (floorCell->tileFlags & field_26_4)))) {
                 newHeight = 0;
             }
@@ -2061,10 +2040,10 @@ void FieldPlayerCharacter::sub_804B360(u8 force, u8 arg2) {
     }
 
     if (height > 0 && airFrames == -1 && field_20C_14 && (s8)field_1 == airFrames && force == 0) {
-        if (height <= (s16)field_23E && field_26_4) {
+        if (height <= field_23E && field_26_4) {
             height = 0;
         } else {
-            startAirborne(0, -1, (s16)field_23E);
+            startAirborne(0, -1, field_23E);
         }
     }
 
@@ -2402,143 +2381,139 @@ bool FieldPlayerCharacter::sub_804D18C() {
     return false;
 }
 
-// https://decomp.me/scratch/lbDtE
-#ifndef NONMATCHING
-asm_unified(".include \"asm/nonmatching/sub_804D2CC__20FieldPlayerCharacter.s\"");
-#else
-// Slides this player character around a corner: when it walks straight into a wall that blocks only one
-// side of it, it moves onto the free cell row or column. Returns the direction to move in, or -1.
 int FieldPlayerCharacter::sub_804D2CC() {
-    u8 sides;
-    u8 count;
-    u8 mask;
-    int i;
-    int blocked;
-    int bottom;
-    int top;
     int floor;
     int ceiling;
     int objectTop;
 
-    sides = field_24_11;
-    if (sides == 0 || field_4C_3 != 0) {
+    if (field_24_11 == 0 || field_4C_3 != 0) {
         return -1;
     }
-    if (velocityX != 0 && velocityY != 0) {
-        return -1;
-    }
-    mask = 1;
-    count = sides & mask;
-    for (i = 4;;) {
-        mask <<= 1;
-        if (--i == 0) {
-            break;
-        }
-        if (sides & mask) {
-            if (++count == 2) {
+    if (velocityX == 0 || velocityY == 0) {
+        u8 count = 0;
+        u8 side;
+        int i;
+
+        for (side = 1, i = 4; i != 0; side <<= 1, i--) {
+            if ((field_24_11 & side) && ++count == 2) {
                 break;
             }
         }
-    }
-    if (count != 1) {
-        return -1;
-    }
-    blocked = 0;
-    bottom = z + height;
-    top = bottom + field_27A;
-    if (velocityX != 0) {
-        int probeX;
-        int probeY;
-        int probeY2;
-
-        if (field_34C != y) {
+        if (count != 1) {
             return -1;
         }
-        if (velocityX < 0) {
-            probeX = field_348 - (field_278 >> 1);
-        } else {
-            probeX = field_348 + -0x100 + (field_278 >> 1) + 0xFF;
-            probeX &= ~0xFF;
-        }
-        probeY = field_34C + 0x100;
-        probeY2 = probeY;
-        probeY -= field_27C;
-        probeY2 = ((probeY2 + 0xFF) & ~0xFF) - 0x100;
-        sub_803FBA4(field_290, probeX, probeY, &floor, &ceiling, &objectTop, true, field_20C_11);
-        if (bottom < floor || (ceiling >= 0 && top > ceiling && bottom < objectTop)
-            || (field_20C_13 && bottom > floor && bottom != objectTop)) {
-            blocked |= 1;
-        }
-        sub_803FBA4(field_290, probeX, probeY2, &floor, &ceiling, &objectTop, true, field_20C_11);
-        if (bottom < floor || (ceiling >= 0 && top > ceiling && bottom < objectTop)
-            || (field_20C_13 && bottom > floor && bottom != objectTop)) {
-            blocked |= 8;
-        }
-        if (blocked == 1) {
-            y = (y + 0x100) & ~0xFF;
-            return 4;
-        }
-        if (blocked == 8) {
-            y = ((y + 0xFF) & ~0xFF) - 0x100;
-            return 0;
-        }
-    } else if (velocityY != 0) {
-        int probeY;
-        int left;
-        int right;
 
-        if (field_348 != x) {
-            return -1;
-        }
-        if (velocityY > 0) {
-            probeY = y + 0x100;
-        } else {
-            probeY = y - field_27C;
-        }
-        left = x - (field_278 >> 1);
-        right = left + field_278 + 0xFF;
-        right &= ~0xFF;
-        sub_803FBA4(field_290, left, probeY, &floor, &ceiling, &objectTop, true, field_20C_11);
-        if (bottom < floor || (ceiling >= 0 && top > ceiling && bottom < objectTop)
-            || (field_20C_13 && bottom > floor && bottom != objectTop)) {
-            blocked |= 1;
-        }
-        sub_803FBA4(field_290, x - 0x100, probeY, &floor, &ceiling, &objectTop, true, field_20C_11);
-        if (bottom < floor || (ceiling >= 0 && top > ceiling && bottom < objectTop)
-            || (field_20C_13 && bottom > floor && bottom != objectTop)) {
-            blocked |= 2;
-        }
-        sub_803FBA4(field_290, x, probeY, &floor, &ceiling, &objectTop, true, field_20C_11);
-        if (bottom < floor || (ceiling >= 0 && top > ceiling && bottom < objectTop)
-            || (field_20C_13 && bottom > floor && bottom != objectTop)) {
-            blocked |= 4;
-        }
-        sub_803FBA4(field_290, right, probeY, &floor, &ceiling, &objectTop, true, field_20C_11);
-        if (bottom < floor || (ceiling >= 0 && top > ceiling && bottom < objectTop)
-            || (field_20C_13 && bottom > floor && bottom != objectTop)) {
-            blocked |= 8;
-        }
-        if (blocked == 1) {
-            x = (x + 0x200) & ~0x1FF;
-            return 2;
-        }
-        if (blocked == 8) {
-            x = (x - 0x100) & ~0x1FF;
-            return 6;
+        u8 blocked = 0;
+        int bottom = z + height;
+        int top = field_27A + bottom;
+
+        if (velocityX != 0) {
+            if (field_34C != y) {
+                return -1;
+            }
+
+            int aheadX;
+            if (velocityX < 0) {
+                aheadX = field_348 - field_278 / 2;
+            } else {
+                int probeX = field_348 - 0x100;
+
+                aheadX = (probeX + field_278 / 2 + 0xFF) & ~0xFF;
+            }
+
+            //! Possible fake match: probeY set in two steps
+            int probeY = field_34C;
+            probeY += 0x100;
+            int backY = probeY - field_27C;
+            int frontY = ((probeY + 0xFF) & ~0xFF) - 0x100;
+            sub_803FBA4(field_290, aheadX, backY, &floor, &ceiling, &objectTop, true, field_20C_11);
+            if (bottom < floor || (ceiling >= 0 && top > ceiling && bottom < objectTop)
+                || (field_20C_13 && bottom > floor && bottom != objectTop)) {
+                blocked = 1;
+            }
+
+            sub_803FBA4(field_290, aheadX, frontY, &floor, &ceiling, &objectTop, true, field_20C_11);
+            if (bottom < floor || (ceiling >= 0 && top > ceiling && bottom < objectTop)
+                || (field_20C_13 && bottom > floor && bottom != objectTop)) {
+                blocked |= 8;
+            }
+
+            if (blocked == 1) {
+                y = (y + 0x100) & ~0xFF;
+                return 4;
+            }
+            if (blocked == 8) {
+                y = ((y + 0xFF) & ~0xFF) - 0x100;
+                return 0;
+            }
+        } else if (velocityY != 0) {
+            if (field_348 != x) {
+                return -1;
+            }
+
+            int aheadY;
+            if (velocityY > 0) {
+                aheadY = y + 0x100;
+            } else {
+                aheadY = y - field_27C;
+            }
+            int left = x - field_278 / 2;
+            int posX = x;
+            int rightX = (left + field_278 + 0xFF) & ~0xFF;
+            sub_803FBA4(field_290, left, aheadY, &floor, &ceiling, &objectTop, true, field_20C_11);
+            if (bottom < floor || (ceiling >= 0 && top > ceiling && bottom < objectTop)
+                || (field_20C_13 && bottom > floor && bottom != objectTop)) {
+                blocked = 1;
+            }
+
+            sub_803FBA4(field_290, posX - 0x100, aheadY, &floor, &ceiling, &objectTop, true,
+                        field_20C_11);
+            if (bottom < floor || (ceiling >= 0 && top > ceiling && bottom < objectTop)
+                || (field_20C_13 && bottom > floor && bottom != objectTop)) {
+                blocked |= 2;
+            }
+
+            sub_803FBA4(field_290, posX, aheadY, &floor, &ceiling, &objectTop, true, field_20C_11);
+            if (bottom < floor || (ceiling >= 0 && top > ceiling && bottom < objectTop)
+                || (field_20C_13 && bottom > floor && bottom != objectTop)) {
+                blocked |= 4;
+            }
+
+            sub_803FBA4(field_290, rightX, aheadY, &floor, &ceiling, &objectTop, true, field_20C_11);
+            if (bottom < floor || (ceiling >= 0 && top > ceiling && bottom < objectTop)
+                || (field_20C_13 && bottom > floor && bottom != objectTop)) {
+                blocked |= 8;
+            }
+
+            if (blocked == 1) {
+                x = (x + 0x200) & ~0x1FF;
+                return 2;
+            }
+            if (blocked == 8) {
+                x = (x - 0x100) & ~0x1FF;
+                return 6;
+            }
         }
     }
     return -1;
 }
-#endif
-// https://decomp.me/scratch/TODO
-#ifndef NONMATCHING
-asm_unified(".include \"asm/nonmatching/sub_804D734__20FieldPlayerCharacteriPP11FieldObjecti.s\"");
-#else
-// Hammer hits (mode 0, or 1 for ?) on objects: like sub_804DBD0 for the walls, with one box from
-// word_83A0A78 for FieldMonsters and one for the other objects. Returns whether an object was hit.
+
+static inline int sub_804D8A0(FieldObject* other, int left, int right, int top, int bottom) {
+    int otherLeft = other->x - other->field_272 / 2;
+    if (left >= otherLeft + other->field_272 || right <= otherLeft) {
+        return 0;
+    }
+
+    int otherBottom = other->y + other->field_270;
+    if (top <= otherBottom - other->field_276 || bottom >= otherBottom) {
+        return 0;
+    }
+    return 1;
+}
+
 bool FieldPlayerCharacter::sub_804D734(int mode, FieldObject** objects, int count) {
-    int high;
-    int low;
+    int reachTop;
+    int reachBottom;
     int left;
     int left2;
     int right;
@@ -2556,108 +2531,89 @@ bool FieldPlayerCharacter::sub_804D734(int mode, FieldObject** objects, int coun
         if (isMini) {
             switch (sprite->frame) {
                 case 3:
-                    high = 0x1800;
-                    low = 0x100;
+                    reachTop = 0x1800;
+                    reachBottom = 0x100;
                     break;
                 case 4:
-                    high = 0x1000;
-                    low = 0;
+                    reachTop = 0x1000;
+                    reachBottom = 0;
                     break;
             }
         } else {
             switch (sprite->frame) {
                 case 3:
-                    high = 0x2800;
-                    low = 0x1000;
+                    reachTop = 0x2800;
+                    reachBottom = 0x1000;
                     break;
                 case 4:
-                    high = 0x1000;
-                    low = 0;
+                    reachTop = 0x1000;
+                    reachBottom = 0;
                     break;
             }
         }
     } else if (isMini) {
-        high = 0x1000;
-        low = 0x100;
+        reachTop = 0x1000;
+        reachBottom = 0x100;
     } else {
-        high = 0x2000;
-        low = 0x100;
+        reachTop = 0x2000;
+        reachBottom = 0x100;
     }
-    left = x + word_83A0A78[mode][0][direction][0];
-    right = x + word_83A0A78[mode][0][direction][1];
-    top = y + word_83A0A78[mode][0][direction][2];
-    bottom = y + word_83A0A78[mode][0][direction][3];
-    left2 = x + word_83A0A78[mode][1][direction][0];
-    right2 = x + word_83A0A78[mode][1][direction][1];
-    top2 = y + word_83A0A78[mode][1][direction][2];
-    bottom2 = y + word_83A0A78[mode][1][direction][3];
-    high += z + height;
-    low += z + height;
-    for (; count != 0; count--, objects++) {
+
+    left = x + word_83A0A78[mode * 2][direction * 4];
+    right = x + word_83A0A78[mode * 2][direction * 4 + 1];
+    top = y + word_83A0A78[mode * 2][direction * 4 + 2];
+    bottom = y + word_83A0A78[mode * 2][direction * 4 + 3];
+    left2 = x + word_83A0A78[mode * 2 + 1][direction * 4];
+    right2 = x + word_83A0A78[mode * 2 + 1][direction * 4 + 1];
+    top2 = y + word_83A0A78[mode * 2 + 1][direction * 4 + 2];
+    bottom2 = y + word_83A0A78[mode * 2 + 1][direction * 4 + 3];
+    reachTop += z + height;
+    reachBottom += z + height;
+
+    for (int i = count; i != 0; i--, objects++) {
         FieldObject* other = *objects;
-        int pass;
 
-        for (pass = 0; pass <= 1; pass++) {
-            int otherLeft;
-            int otherBottom;
+        for (int part = 0; part <= 1; part++) {
+            if (other->objectIndex != objectIndex && other->field_20C_0 && !other->field_214_21
+                && other->type != FIELD_OBJECT_TYPE_FSPL
+                && (other->blocksBrothers || other->field_20C_7)) {
+                if (other->type == FIELD_OBJECT_TYPE_FMON
+                        ? sub_804D8A0(other, left, right, top, bottom)
+                        : sub_804D8A0(other, left2, right2, top2, bottom2)) {
+                    int otherZ = other->z + other->height;
 
-            if (other->objectIndex == objectIndex || !other->field_20C_0 || other->field_214_21
-                || other->type == FIELD_OBJECT_TYPE_FSPL
-                || !(other->blocksBrothers || other->field_20C_7)) {
-                goto next;
-            }
-            if (other->type == FIELD_OBJECT_TYPE_FMON) {
-                otherLeft = other->x - (other->field_272 >> 1);
-                if (left >= otherLeft + other->field_272 || right <= otherLeft) {
-                    goto next;
-                }
-                otherBottom = other->y + other->field_270;
-                if (top <= otherBottom - other->field_276 || bottom >= otherBottom) {
-                    goto next;
-                }
-            } else {
-                otherLeft = other->x - (other->field_272 >> 1);
-                if (left2 >= otherLeft + other->field_272 || right2 <= otherLeft) {
-                    goto next;
-                }
-                otherBottom = other->y + other->field_270;
-                if (top2 <= otherBottom - other->field_276 || bottom2 >= otherBottom) {
-                    goto next;
+                    if (reachBottom < otherZ + other->field_274 && reachTop > otherZ) {
+                        if (collidesWithObjects
+                            & (mode == 0 ? other->field_210_4 : other->blocksBrothers)) {
+                            field_24_3 |= byte_83A0B78[direction];
+                        }
+                        if (other->collidesWithBrothers & blocksObjects) {
+                            //! \bug Pushes the first object rather than the FieldMonster's FMCH.
+                            (*objects)->field_24_3 |= byte_83A0B80[direction];
+                        }
+                        if (field_20C_24 && (collidesWithObjects & other->field_20C_7)
+                            && field_350_0 == 0) {
+                            field_33C_0 = other->objectIndex;
+                            field_33C_7 = part;
+                            field_350_0 = byte_83A0B78[direction];
+                            field_342 = mode;
+                        }
+                        if (mode == 0 ? other->field_210_4 : other->blocksBrothers) {
+                            return true;
+                        }
+                    }
                 }
             }
-            otherBottom = other->z + other->height;
-            if (low >= otherBottom + other->field_274 || high <= otherBottom) {
-                goto next;
-            }
-            if (mode == 0 ? collidesWithObjects & other->field_210_4
-                          : collidesWithObjects & other->blocksBrothers) {
-                field_24_3 |= byte_83A0B78[direction];
-            }
-            if (other->collidesWithBrothers & blocksObjects) {
-                //! \bug Pushes the first object rather than the FieldMonster's FMCH.
-                (*objects)->field_24_3 |= byte_83A0B80[direction];
-            }
-            if (field_20C_24 && (collidesWithObjects & other->field_20C_7) && field_350_0 == 0) {
-                field_33C_0 = other->objectIndex;
-                field_33C_7 = pass;
-                field_350_0 = byte_83A0B78[direction];
-                field_342 = mode;
-            }
-            if (mode == 0 ? other->field_210_4 : other->blocksBrothers) {
-                return true;
-            }
-        next:
-            if (other->type == FIELD_OBJECT_TYPE_FMON && ((FieldMonster*)other)->field_344 != NULL
-                && ((FieldMonster*)other)->field_344->field_20C_0) {
-                other = ((FieldMonster*)other)->field_344;
-            } else {
+            if (other->type != FIELD_OBJECT_TYPE_FMON || ((FieldMonster*)other)->field_344 == NULL
+                || !((FieldMonster*)other)->field_344->field_20C_0) {
                 break;
             }
+            other = ((FieldMonster*)other)->field_344;
         }
     }
     return false;
 }
-#endif
+
 bool FieldPlayerCharacter::sub_804DBD0(int mode) {
     s16* offsets;
     int high;
@@ -2816,6 +2772,7 @@ void FieldPlayerCharacter::sub_804DDF4(FieldObject** objects, int count) {
         field_368->field_16_0 |= 1;
     }
 }
+
 void FieldPlayerShotBullet::sub_804DFE8() {
     u16 animationSet;
     int buffer;
@@ -3021,151 +2978,127 @@ u8* FieldPlayerShotBullet::sub_804E5C4(u8* data) {
     return NULL;
 }
 
-// https://decomp.me/scratch/TODO
-#ifndef NONMATCHING
-asm_unified(".include \"asm/nonmatching/sub_804E6E0__21FieldPlayerShotBulletPP11FieldObjecti.s\"");
-#else
-// Checks this object's box against the objects (and a FieldMonster's FMCH) and reports hits to the
-// owner.
 void FieldPlayerShotBullet::sub_804E6E0(FieldObject** objects, int count) {
     int left = x - (hitWidth >> 1);
-    int top = y;
+    int front = y;
     int bottom = z + height;
-    int i;
 
-    for (i = 0; i < count; i++) {
-        FieldObject* other = *objects++;
-        int n;
+    for (int i = 0; i < count; i++, objects++) {
+        FieldObject* other = *objects;
 
-        for (n = 0; n <= 1; n++) {
-            u16 otherWidth;
-            u16 otherDepth;
-            u16 otherHeight;
-            int depth;
-            u16 boxHeight;
-            int width;
-            int otherX;
-            int otherY;
-            int edge;
-            int overlap;
-            int previousTop;
-            int otherPreviousTop;
-            int side;
-            int otherSide;
-            FieldPlayerCharacter* player;
+        for (int part = 0; part <= 1; part++) {
+            if (owner->objectIndex != other->objectIndex && other->field_20C_0
+                && !other->field_214_21) {
+                u16 otherWidth = other->field_272;
+                u16 otherDepth = other->field_276;
+                u16 otherHeight = other->field_274;
+                int width = hitWidth;
+                int depth = hitDepth;
+                int boxHeight = hitHeight;
 
-            if (owner->objectIndex == other->objectIndex || !other->field_20C_0
-                || other->field_214_21) {
-                goto next;
-            }
-            otherWidth = other->field_272;
-            otherDepth = other->field_276;
-            otherHeight = other->field_274;
-            depth = hitDepth;
-            boxHeight = hitHeight;
-            edge = other->x - (otherWidth >> 1);
-            width = hitWidth;
-            otherX = other->x;
-            if (edge < left) {
-                overlap = edge + otherWidth - left;
-            } else {
-                overlap = left + width - edge;
-            }
-            if (overlap <= 0) {
-                goto next;
-            }
-            otherY = other->y;
-            if (otherY > top) {
-                overlap = top - (otherY - otherDepth);
-            } else {
-                overlap = otherY - (top - depth);
-            }
-            if (overlap <= 0) {
-                goto next;
-            }
-            edge = other->z + other->height;
-            if (edge <= bottom) {
-                overlap = edge + otherHeight - bottom;
-            } else {
-                overlap = bottom + boxHeight - edge;
-            }
-            if (overlap <= 0) {
-                goto next;
-            }
-
-            previousTop = previousY - depth / 2;
-            otherPreviousTop = other->previousY - (otherDepth >> 1);
-            if (previousX == other->previousX && previousTop == otherPreviousTop) {
-                if (direction <= 1) {
-                    side = 1;
-                    otherSide = 4;
-                } else if (direction <= 2) {
-                    side = 8;
-                    otherSide = 2;
-                } else if (direction <= 5) {
-                    side = 4;
-                    otherSide = 1;
-                } else if (direction <= 6) {
-                    side = 2;
-                    otherSide = 8;
+                int start = other->x - otherWidth / 2;
+                int end;
+                if (start < left) {
+                    end = start + otherWidth;
+                    start = left;
                 } else {
-                    side = 1;
-                    otherSide = 4;
+                    end = left + width;
                 }
-            } else {
-                int half = (depth + otherDepth) >> 1;
-
-                if (previousTop < otherPreviousTop + half && previousTop > otherPreviousTop - half) {
-                    if (previousX < otherX) {
-                        side = 2;
-                        otherSide = 8;
-                        if (other->blocksBrothers && pushes) {
-                            x = otherX - ((width + other->field_272) >> 1);
-                        }
+                if (end - start > 0) {
+                    int otherY = other->y;
+                    int overlapY;
+                    if (otherY > front) {
+                        overlapY = front - (otherY - otherDepth);
                     } else {
-                        side = 8;
-                        otherSide = 2;
-                        if (other->blocksBrothers && pushes) {
-                            x = otherX + ((width + other->field_272) >> 1);
+                        overlapY = otherY - (front - depth);
+                    }
+                    if (overlapY > 0) {
+                        start = other->z + other->height;
+                        if (start <= bottom) {
+                            end = start + otherHeight;
+                            start = bottom;
+                        } else {
+                            end = bottom + boxHeight;
                         }
-                    }
-                } else if (previousTop > otherY - depth / 2) {
-                    side = 1;
-                    otherSide = 4;
-                    if (other->blocksBrothers && pushes) {
-                        y = depth + otherY;
-                    }
-                } else {
-                    side = 4;
-                    otherSide = 1;
-                    if (other->blocksBrothers && pushes) {
-                        y = otherY - other->field_276;
+                        if (end - start > 0) {
+                            int otherPreviousX = other->previousX;
+                            int previousTop = previousY - depth / 2;
+                            int otherPreviousTop = other->previousY - otherDepth / 2;
+                            int lastX = previousX;
+                            int side;
+                            int otherSide;
+                            if (lastX == otherPreviousX && previousTop == otherPreviousTop) {
+                                if (direction <= 1) {
+                                    side = 1;
+                                    otherSide = 4;
+                                } else if (direction <= 2) {
+                                    side = 8;
+                                    otherSide = 2;
+                                } else if (direction <= 5) {
+                                    side = 4;
+                                    otherSide = 1;
+                                } else if (direction <= 6) {
+                                    side = 2;
+                                    otherSide = 8;
+                                } else {
+                                    side = 1;
+                                    otherSide = 4;
+                                }
+                            } else {
+                                int half = (depth + otherDepth) / 2;
+                                if (previousTop < otherPreviousTop + half
+                                    && previousTop > otherPreviousTop - half) {
+                                    if (lastX < other->x) {
+                                        side = 2;
+                                        otherSide = 8;
+                                        if (other->blocksBrothers && pushes) {
+                                            x = other->x - (hitWidth + other->field_272) / 2;
+                                        }
+                                    } else {
+                                        side = 8;
+                                        otherSide = 2;
+                                        if (other->blocksBrothers && pushes) {
+                                            x = other->x + (hitWidth + other->field_272) / 2;
+                                        }
+                                    }
+                                } else if (previousTop > otherY - depth / 2) {
+                                    side = 1;
+                                    otherSide = 4;
+                                    if (other->blocksBrothers && pushes) {
+                                        y = other->y + hitDepth;
+                                    }
+                                } else {
+                                    side = 4;
+                                    otherSide = 1;
+                                    if (other->blocksBrothers && pushes) {
+                                        y = other->y - other->field_276;
+                                    }
+                                }
+                            }
+                            if (other->blocksBrothers && pushes) {
+                                sides |= side;
+                                other->field_24_3 |= otherSide;
+                            }
+                            if (((FieldPlayerCharacter*)owner)->field_350_0 == 0
+                                || !((FieldPlayerCharacter*)owner)->field_350_6) {
+                                ((FieldPlayerCharacter*)owner)->field_350_6 = 1;
+                                ((FieldPlayerCharacter*)owner)->field_33C_0 = other->objectIndex;
+                                ((FieldPlayerCharacter*)owner)->field_33C_7 = part;
+                                ((FieldPlayerCharacter*)owner)->field_350_0 |= side;
+                                ((FieldPlayerCharacter*)owner)->field_342 = type;
+                            }
+                        }
                     }
                 }
             }
-            if (other->blocksBrothers && pushes) {
-                sides |= side;
-                other->field_24_3 |= otherSide;
-            }
-            player = (FieldPlayerCharacter*)owner;
-            if (player->field_350_0 == 0 || !player->field_350_6) {
-                player->field_350_6 = 1;
-                ((FieldPlayerCharacter*)owner)->field_33C_0 = other->objectIndex;
-                ((FieldPlayerCharacter*)owner)->field_33C_7 = n;
-                ((FieldPlayerCharacter*)owner)->field_350_0 |= side;
-                ((FieldPlayerCharacter*)owner)->field_342 = type;
-            }
-        next:
-            if (other->type == FIELD_OBJECT_TYPE_FMON && ((FieldMonster*)other)->field_344 != NULL
-                && ((FieldMonster*)other)->field_344->field_20C_0) {
-                other = ((FieldMonster*)other)->field_344;
-            } else {
+            if (other->type != FIELD_OBJECT_TYPE_FMON || ((FieldMonster*)other)->field_344 == NULL
+                || !((FieldMonster*)other)->field_344->field_20C_0) {
                 break;
             }
+            other = ((FieldMonster*)other)->field_344;
         }
     }
 }
-#endif
 
 // https://decomp.me/scratch/TODO
 #ifndef NONMATCHING
