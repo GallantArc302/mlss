@@ -221,6 +221,66 @@
 	.equiv smpl_flute, 37
 	.equiv smpl_eruption, 38
 	.equiv smpl_pickedbass, 39
+	.equiv smpl_motor, 40
+	.equiv smpl_combo_great, 41
+	.equiv smpl_combo_fail, 42
+	.equiv smpl_combo_hurt, 43
+	.equiv smpl_combo_ok, 44
+	.equiv smpl_lm_vacuum, 45
+	.equiv smpl_yoshi_swallow, 46
+	.equiv smpl_yoshi_pop, 47
+	.equiv smpl_lm_pause, 48
+	.equiv smpl_lm_ghost, 49
+	.equiv smpl_spinjump, 50
+	.equiv smpl_powerup, 51
+	.equiv smpl_mario_luigi1, 52
+	.equiv smpl_mario_luigi2, 53
+	.equiv smpl_mario_mammamia1, 54
+	.equiv smpl_mario_mammamia2, 55
+	.equiv smpl_mario_yah, 56
+	.equiv smpl_mario_wahaa, 57
+	.equiv smpl_mario_yippee, 58 @ Unused, prototype spin sound
+	.equiv smpl_mario_letsgo1, 59
+	.equiv smpl_mario_letsgo2, 60
+	.equiv smpl_mario_wah, 61
+	.equiv smpl_mario_hoho, 62
+	.equiv smpl_mario_fire, 63 @ Tickle in prototype
+	.equiv smpl_mario_jump, 64
+	.equiv smpl_mario_spin, 65
+	.equiv smpl_mario_hammer, 66
+	.equiv smpl_mario_mallet, 67 @ Removed, prototype only
+	.equiv smpl_mario_laugh1, 68
+	.equiv smpl_mario_laugh2, 69
+	.equiv smpl_mario_laugh3, 70
+	.equiv smpl_mario_laugh4, 71 @ Removed, prototype only
+	.equiv smpl_luigi_mario1, 72
+	.equiv smpl_luigi_mario2, 73
+	.equiv smpl_luigi_mammamia, 74
+	.equiv smpl_luigi_yuh, 75
+	.equiv smpl_luigi_yah, 76
+	.equiv smpl_luigi_yahoo, 77
+	.equiv smpl_luigi_okay1, 78 @ Unused
+	.equiv smpl_luigi_okiedokie, 79
+	.equiv smpl_luigi_ochikochi, 80
+	.equiv smpl_luigi_thunder, 81 @ Tickle in prototype
+	.equiv smpl_luigi_jump, 82
+	.equiv smpl_luigi_high, 83
+	.equiv smpl_luigi_hammer, 84
+	.equiv smpl_luigi_mallet, 85 @ Removed, prototype only
+	.equiv smpl_luigi_ohyeah1, 86
+	.equiv smpl_luigi_hah, 87
+	.equiv smpl_luigi_laugh1, 88
+	.equiv smpl_luigi_laugh2, 89
+	.equiv smpl_luigi_laugh3, 90
+	.equiv smpl_luigi_laugh4, 91 @ Removed, prototype only
+	.equiv smpl_luigi_laugh5, 92 @ Removed, prototype only
+	.equiv smpl_jump, 93
+	.equiv smpl_roar, 94
+	.equiv smpl_firework, 95
+	.equiv smpl_fireworkfizzle, 96
+	.equiv smpl_woosh, 97
+	.equiv smpl_thunder, 98
+	.equiv smpl_explosion1, 99
 
 @ Instrument Names
 	.equiv inst_percussion, 0

@@ -550,22 +550,22 @@ instrument_116: @ Sample
 	all_keys 222, 255, 255, 255, 255
 
 instrument_117: @ Sample
-	all_keys 49, 255, 255, 255, 255
+	all_keys smpl_lm_ghost, 255, 255, 255, 255
 
 instrument_118: @ Sample
-	all_keys 48, 255, 255, 255, 255
+	all_keys smpl_lm_pause, 255, 255, 255, 255
 
 instrument_119: @ Sample
-	all_keys 47, 255, 255, 255, 255
+	all_keys smpl_yoshi_pop, 255, 255, 255, 255
 
 instrument_120: @ Sample
-	all_keys 46, 255, 255, 255, 255
+	all_keys smpl_yoshi_swallow, 255, 255, 255, 255
 
 instrument_121: @ Sample
-	all_keys 45, 255, 255, 255, 16
+	all_keys smpl_lm_vacuum, 255, 255, 255, 16
 
 instrument_122: @ Sample
-	all_keys 44, 255, 255, 255, 255
+	all_keys smpl_combo_ok, 255, 255, 255, 255
 
 instrument_123: @ Sample
 	all_keys 217, 255, 255, 255, 255
@@ -589,37 +589,37 @@ instrument_129: @ Sample
 	all_keys 211, 255, 255, 255, 255
 
 instrument_130: @ Sample
-	all_keys 94, 255, 255, 255, 255
+	all_keys smpl_roar, 255, 255, 255, 255
 
 instrument_131: @ Sample
-	all_keys 95, 255, 255, 255, 255
+	all_keys smpl_firework, 255, 255, 255, 255
 
 instrument_132: @ Sample
-	all_keys 96, 255, 255, 255, 255
+	all_keys smpl_fireworkfizzle, 255, 255, 255, 255
 
 instrument_133: @ Sample
-	all_keys 97, 255, 255, 255, 255
+	all_keys smpl_woosh, 255, 255, 255, 255
 
 instrument_134: @ Sample
-	all_keys 98, 255, 255, 255, 255
+	all_keys smpl_thunder, 255, 255, 255, 255
 
 instrument_135: @ Sample
-	all_keys 99, 255, 255, 255, 255
+	all_keys smpl_explosion1, 255, 255, 255, 255
 
 instrument_136: @ Sample
 	all_keys 103, 255, 255, 255, 255
 
 instrument_137: @ Sample
-	all_keys 40, 32, 255, 255, 32
+	all_keys smpl_motor, 32, 255, 255, 32
 
 instrument_138: @ Sample
-	all_keys 41, 255, 255, 255, 255
+	all_keys smpl_combo_great, 255, 255, 255, 255
 
 instrument_139: @ Sample
-	all_keys 42, 255, 255, 255, 255
+	all_keys smpl_combo_fail, 255, 255, 255, 255
 
 instrument_140: @ Sample
-	all_keys 43, 255, 255, 255, 255
+	all_keys smpl_combo_hurt, 255, 255, 255, 255
 
 instrument_141: @ Sample
 	all_keys 202, 255, 255, 255, 255
@@ -799,136 +799,136 @@ instrument_199: @ Square, wave
 	all_keys 3, 200, 250, 220, 180
 
 instrument_200: @ Sample
-	all_keys 50, 200, 255, 255, 200
+	all_keys smpl_spinjump, 200, 255, 255, 200
 
 instrument_201: @ Sample
-	all_keys 51, 200, 255, 255, 200
+	all_keys smpl_powerup, 200, 255, 255, 200
 
 instrument_202: @ Sample
-	all_keys 52, 200, 255, 255, 200
+	all_keys smpl_mario_luigi1, 200, 255, 255, 200
 
 instrument_203: @ Sample
-	all_keys 53, 200, 255, 255, 200
+	all_keys smpl_mario_luigi2, 200, 255, 255, 200
 
 instrument_204: @ Sample
-	all_keys 54, 200, 255, 255, 200
+	all_keys smpl_mario_mammamia1, 200, 255, 255, 200
 
 instrument_205: @ Sample
-	all_keys 55, 200, 255, 225, 200
+	all_keys smpl_mario_mammamia2, 200, 255, 225, 200
 
 instrument_206: @ Sample
-	all_keys 56, 200, 255, 255, 200
+	all_keys smpl_mario_yah, 200, 255, 255, 200
 
 instrument_207: @ Sample
-	all_keys 57, 200, 255, 255, 200
+	all_keys smpl_mario_wahaa, 200, 255, 255, 200
 
 instrument_208: @ Sample
-	all_keys 58, 200, 255, 255, 200
+	all_keys smpl_mario_yippee, 200, 255, 255, 200
 
 instrument_209: @ Sample
-	all_keys 59, 200, 255, 255, 200
+	all_keys smpl_mario_letsgo1, 200, 255, 255, 200
 
 instrument_210: @ Sample
-	all_keys 60, 200, 255, 255, 200
+	all_keys smpl_mario_letsgo2, 200, 255, 255, 200
 
 instrument_211: @ Sample
-	all_keys 61, 200, 255, 255, 200
+	all_keys smpl_mario_wah, 200, 255, 255, 200
 
 instrument_212: @ Sample
-	all_keys 62, 200, 255, 255, 200
+	all_keys smpl_mario_hoho, 200, 255, 255, 200
 
 instrument_213: @ Sample
-	all_keys 63, 200, 255, 255, 200
+	all_keys smpl_mario_fire, 200, 255, 255, 200
 
 instrument_214: @ Sample
-	all_keys 64, 200, 255, 255, 200
+	all_keys smpl_mario_jump, 200, 255, 255, 200
 
 instrument_215: @ Sample
-	all_keys 65, 200, 255, 255, 200
+	all_keys smpl_mario_spin, 200, 255, 255, 200
 
 instrument_216: @ Sample
-	all_keys 66, 200, 255, 255, 200
+	all_keys smpl_mario_hammer, 200, 255, 255, 200
 
 instrument_217: @ Unused
-	all_keys 67, 200, 255, 255, 200
+	all_keys smpl_mario_mallet, 200, 255, 255, 200
 
 instrument_218: @ Sample
-	all_keys 68, 200, 255, 255, 200
+	all_keys smpl_mario_laugh1, 200, 255, 255, 200
 
 instrument_219: @ Sample
-	all_keys 69, 200, 255, 255, 200
+	all_keys smpl_mario_laugh2, 200, 255, 255, 200
 
 instrument_220: @ Sample
-	all_keys 70, 200, 255, 255, 200
+	all_keys smpl_mario_laugh3, 200, 255, 255, 200
 
 instrument_221: @ Unused
-	all_keys 71, 200, 255, 255, 200
+	all_keys smpl_mario_laugh4, 200, 255, 255, 200
 
 instrument_222: @ Sample
-	all_keys 72, 200, 255, 255, 200
+	all_keys smpl_luigi_mario1, 200, 255, 255, 200
 
 instrument_223: @ Sample
-	all_keys 73, 200, 255, 255, 200
+	all_keys smpl_luigi_mario2, 200, 255, 255, 200
 
 instrument_224: @ Sample
-	all_keys 74, 200, 255, 255, 200
+	all_keys smpl_luigi_mammamia, 200, 255, 255, 200
 
 instrument_225: @ Sample
-	all_keys 75, 200, 255, 255, 200
+	all_keys smpl_luigi_yuh, 200, 255, 255, 200
 
 instrument_226: @ Sample
-	all_keys 76, 200, 255, 255, 200
+	all_keys smpl_luigi_yah, 200, 255, 255, 200
 
 instrument_227: @ Sample
-	all_keys 77, 200, 255, 255, 200
+	all_keys smpl_luigi_yahoo, 200, 255, 255, 200
 
 instrument_228: @ Unused
-	all_keys 78, 200, 255, 255, 200
+	all_keys smpl_luigi_okay1, 200, 255, 255, 200
 
 instrument_229: @ Sample
-	all_keys 79, 200, 255, 255, 200
+	all_keys smpl_luigi_okiedokie, 200, 255, 255, 200
 
 instrument_230: @ Sample
-	all_keys 80, 200, 255, 255, 200
+	all_keys smpl_luigi_ochikochi, 200, 255, 255, 200
 
 instrument_231: @ Sample
-	all_keys 81, 200, 255, 255, 200
+	all_keys smpl_luigi_thunder, 200, 255, 255, 200
 
 instrument_232: @ Sample
-	all_keys 82, 200, 255, 255, 200
+	all_keys smpl_luigi_jump, 200, 255, 255, 200
 
 instrument_233: @ Sample
-	all_keys 83, 200, 255, 255, 200
+	all_keys smpl_luigi_high, 200, 255, 255, 200
 
 instrument_234: @ Sample
-	all_keys 84, 200, 255, 255, 200
+	all_keys smpl_luigi_hammer, 200, 255, 255, 200
 
 instrument_235: @ Unused
-	all_keys 85, 200, 255, 255, 200
+	all_keys smpl_luigi_mallet, 200, 255, 255, 200
 
 instrument_236: @ Sample
-	all_keys 86, 200, 255, 255, 200
+	all_keys smpl_luigi_ohyeah1, 200, 255, 255, 200
 
 instrument_237: @ Sample
-	all_keys 87, 200, 255, 255, 200
+	all_keys smpl_luigi_hah, 200, 255, 255, 200
 
 instrument_238: @ Sample
-	all_keys 88, 200, 255, 255, 200
+	all_keys smpl_luigi_laugh1, 200, 255, 255, 200
 
 instrument_239: @ Sample
-	all_keys 89, 200, 255, 255, 200
+	all_keys smpl_luigi_laugh2, 200, 255, 255, 200
 
 instrument_240: @ Sample
-	all_keys 90, 200, 255, 255, 200
+	all_keys smpl_luigi_laugh3, 200, 255, 255, 200
 
 instrument_241: @ Unused
-	all_keys 91, 200, 255, 255, 200
+	all_keys smpl_luigi_laugh4, 200, 255, 255, 200
 
 instrument_242: @ Unused
-	all_keys 92, 200, 255, 255, 200
+	all_keys smpl_luigi_laugh5, 200, 255, 255, 200
 
 instrument_243: @ Sample
-	all_keys 93, 200, 255, 255, 200
+	all_keys smpl_jump, 200, 255, 255, 200
 
 instrument_244: @ Sample
 	all_keys 150, 255, 255, 255, 255
