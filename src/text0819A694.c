@@ -12,14 +12,14 @@
 #define TRACK_FLAGS_UNK0008 (1 << 3)
 #define TRACK_FLAGS_UNK0010 (1 << 4)
 #define TRACK_FLAGS_UNK0020 (1 << 5)
-#define TRACK_FLAGS_EXTEND  (1 << 6)
+#define TRACK_FLAGS_TIE  (1 << 6)
 #define TRACK_FLAGS_PLAYING (1 << 7)
-#define TRACK_FLAGS_UNK0100 (1 << 8)
-#define TRACK_FLAGS_UNK0200 (1 << 9)
-#define TRACK_FLAGS_UNK0400 (1 << 10)
-#define TRACK_FLAGS_UNK0800 (1 << 11)
-#define TRACK_FLAGS_UNK1000 (1 << 12)
-#define TRACK_FLAGS_UNK2000 (1 << 13)
+#define TRACK_FLAGS_VIBRATO (1 << 8)
+#define TRACK_FLAGS_VIBRATO_PLAYING (1 << 9)
+#define TRACK_FLAGS_VIBRATO_NEGATIVE (1 << 10)
+#define TRACK_FLAGS_TREMOLO (1 << 11)
+#define TRACK_FLAGS_TREMOLO_PLAYING (1 << 12)
+#define TRACK_FLAGS_TREMOLO_NEGATIVE (1 << 13)
 #define TRACK_FLAGS_UNK4000 (1 << 14)
 #define TRACK_FLAGS_UNK8000 (1 << 15)
 
@@ -63,7 +63,7 @@ enum ChannelFunc {
     CHANNEL_SET_VOLUME,
     CHANNEL_SET_PAN,
     CHANNEL_SET_PITCH,
-    CHANNEL_SET_EXTEND,
+    CHANNEL_SET_TIE,
     CHANNEL_SET_MAIN,
 
     CHANNEL_FUNC_COUNT
@@ -95,12 +95,12 @@ enum AdsrStates {
 };
 
 enum SequenceCommands {
-    SEQ_CMD_E0 = 0xE0,
-    SEQ_CMD_E1,
-    SEQ_CMD_E2,
-    SEQ_CMD_E3,
-    SEQ_CMD_E4,
-    SEQ_CMD_E5,
+    SEQ_CMD_VIBRATO = 0xE0,
+    SEQ_CMD_VIBRATO_ENABLE,
+    SEQ_CMD_VIBRATO_DISABLE,
+    SEQ_CMD_TREMOLO,
+    SEQ_CMD_TREMOLO_ENABLE,
+    SEQ_CMD_TREMOLO_DISABLE,
     SEQ_CMD_E6,
     SEQ_CMD_E7,
     SEQ_CMD_E8,
@@ -145,14 +145,14 @@ struct TrackData {
     s8 field_11;
     u8 track;
     u8 player;
-    u8 field_14;
-    u8 field_15;
-    u8 field_16;
-    u8 field_17;
-    u8 field_18;
-    u8 field_19;
-    u8 field_1A;
-    u8 field_1B;
+    u8 tremolo_intensity;
+    u8 tremolo_length;
+    u8 tremolo_delay;
+    u8 tremolo_timer;
+    u8 vibrato_intensity;
+    u8 vibrato_length;
+    u8 vibrato_delay;
+    u8 vibrato_timer;
     u8 field_1C[4];
 };
 
@@ -215,63 +215,63 @@ extern const u16 dWavePatterns[];
 
 struct InstrumentRegion* SoundEngineGetInstrument(s32 instrument, s32 note);
 
-void sub_819A694(struct TrackData* trackData) {
-    trackData->flags &= ~(TRACK_FLAGS_UNK1000 | TRACK_FLAGS_UNK2000);
-    trackData->field_17 = trackData->field_16;
+void SoundEngineInitTremolo(struct TrackData* trackData) {
+    trackData->flags &= ~(TRACK_FLAGS_TREMOLO_PLAYING | TRACK_FLAGS_TREMOLO_NEGATIVE);
+    trackData->tremolo_timer = trackData->tremolo_delay;
 }
 
-void sub_819A6A8(struct TrackData* trackData, void (*const* trackFunc)(struct TrackData*)) {
-    if (trackData->field_17 != 0) {
-        trackData->field_17 -= 1;
+void SoundEngineUpdateTremolo(struct TrackData* trackData, void (*const* trackFunc)(struct TrackData*)) {
+    if (trackData->tremolo_timer != 0) {
+        trackData->tremolo_timer -= 1;
         return;
     }
 
-    trackData->field_17 = trackData->field_15;
-    if (trackData->flags & TRACK_FLAGS_UNK1000) {
-        trackData->flags ^= TRACK_FLAGS_UNK2000;
+    trackData->tremolo_timer = trackData->tremolo_length;
+    if (trackData->flags & TRACK_FLAGS_TREMOLO_PLAYING) {
+        trackData->flags ^= TRACK_FLAGS_TREMOLO_NEGATIVE;
         trackFunc[CHANNEL_SET_VOLUME](trackData);
     } else {
-        trackData->flags |= TRACK_FLAGS_UNK1000;
+        trackData->flags |= TRACK_FLAGS_TREMOLO_PLAYING;
     }
 }
 
-s32 sub_819A6EC(struct TrackData* trackData) {
-    if (trackData->flags & TRACK_FLAGS_UNK1000) {
-        if (trackData->flags & TRACK_FLAGS_UNK2000) {
-            return -trackData->field_14;
+s32 SoundEngineGetTremolo(struct TrackData* trackData) {
+    if (trackData->flags & TRACK_FLAGS_TREMOLO_PLAYING) {
+        if (trackData->flags & TRACK_FLAGS_TREMOLO_NEGATIVE) {
+            return -trackData->tremolo_intensity;
         } else {
-            return trackData->field_14;
+            return trackData->tremolo_intensity;
         }
     }
     return 0;
 }
 
-void sub_819A718(struct TrackData* trackData) {
-    trackData->flags &= ~(TRACK_FLAGS_UNK0200 | TRACK_FLAGS_UNK0400);
-    trackData->field_1B = trackData->field_1A;
+void SoundEngineInitVibrato(struct TrackData* trackData) {
+    trackData->flags &= ~(TRACK_FLAGS_VIBRATO_PLAYING | TRACK_FLAGS_VIBRATO_NEGATIVE);
+    trackData->vibrato_timer = trackData->vibrato_delay;
 }
 
-void sub_819A72C(struct TrackData* trackData, void (*const* trackFunc)(struct TrackData*)) {
-    if (trackData->field_1B != 0) {
-        trackData->field_1B -= 1;
+void SoundEngineUpdateVibrato(struct TrackData* trackData, void (*const* trackFunc)(struct TrackData*)) {
+    if (trackData->vibrato_timer != 0) {
+        trackData->vibrato_timer -= 1;
         return;
     }
 
-    trackData->field_1B = trackData->field_19;
-    if (trackData->flags & TRACK_FLAGS_UNK0200) {
-        trackData->flags ^= TRACK_FLAGS_UNK0400;
+    trackData->vibrato_timer = trackData->vibrato_length;
+    if (trackData->flags & TRACK_FLAGS_VIBRATO_PLAYING) {
+        trackData->flags ^= TRACK_FLAGS_VIBRATO_NEGATIVE;
         trackFunc[CHANNEL_SET_PITCH](trackData);
     } else {
-        trackData->flags |= TRACK_FLAGS_UNK0200;
+        trackData->flags |= TRACK_FLAGS_VIBRATO_PLAYING;
     }
 }
 
-s32 sub_819A770(struct TrackData* trackData) {
-    if (trackData->flags & TRACK_FLAGS_UNK0200) {
-        if (trackData->flags & TRACK_FLAGS_UNK0400) {
-            return -trackData->field_18;
+s32 SoundEngineGetVibrato(struct TrackData* trackData) {
+    if (trackData->flags & TRACK_FLAGS_VIBRATO_PLAYING) {
+        if (trackData->flags & TRACK_FLAGS_VIBRATO_NEGATIVE) {
+            return -trackData->vibrato_intensity;
         } else {
-            return trackData->field_18;
+            return trackData->vibrato_intensity;
         }
     }
     return 0;
@@ -285,8 +285,8 @@ void PCMFuncPitch(struct TrackData* trackData) {
     noteFixed = trackData->note << 8;
     noteFixed += (2 * trackData->pitch * trackData->pitchRange);
     noteFixed += trackData->field_11;
-    if (trackData->flags & TRACK_FLAGS_UNK0100) {
-        noteFixed += sub_819A770(trackData);
+    if (trackData->flags & TRACK_FLAGS_VIBRATO) {
+        noteFixed += SoundEngineGetVibrato(trackData);
     }
 
     trackNoteFixed = &pcmChannels[trackData->track].noteFixed;
@@ -328,8 +328,8 @@ void PCMFuncVolume(struct TrackData* trackData) {
     }
 
     volume = trackData->volume;
-    if (trackData->flags & TRACK_FLAGS_UNK0800) {
-        volume += sub_819A6EC(trackData);
+    if (trackData->flags & TRACK_FLAGS_TREMOLO) {
+        volume += SoundEngineGetTremolo(trackData);
         if (volume < 0) {
             volume = 0;
         } else if (volume > 255) {
@@ -482,8 +482,8 @@ void PSGFuncPitch(struct TrackData* trackData) {
     noteFixed = trackData->note << 8;
     noteFixed += trackData->pitch * trackData->pitchRange;
     noteFixed += trackData->field_11;
-    if (trackData->flags & TRACK_FLAGS_UNK0100) {
-        noteFixed += sub_819A770(trackData);
+    if (trackData->flags & TRACK_FLAGS_VIBRATO) {
+        noteFixed += SoundEngineGetVibrato(trackData);
     }
 
     SOUND_INFO_PTR->psgChannels[trackData->track & 3].frequency = PCMGetFrequency(noteFixed);
@@ -824,7 +824,7 @@ void SoundEnginePlayTrack(struct TrackData* trackData, void* start) {
 void SoundEngineResetTrack(s32 track, struct TrackData* trackData) {
     if (!(trackData->flags & TRACK_FLAGS_INIT)) {
         if (trackData->flags & TRACK_FLAGS_PLAYING) {
-            TrackFunc[trackData->track][CHANNEL_SET_EXTEND](trackData);
+            TrackFunc[trackData->track][CHANNEL_SET_TIE](trackData);
         }
         trackData->flags |= TRACK_FLAGS_INIT;
     }
@@ -1001,11 +1001,11 @@ void SoundEngineParse(struct TrackData* trackData, void (*const* trackFunc)(stru
     u8 command;
 
     if (trackData->flags & TRACK_FLAGS_PLAYING) {
-        if (trackData->flags & TRACK_FLAGS_UNK0100) {
-            sub_819A72C(trackData, trackFunc);
+        if (trackData->flags & TRACK_FLAGS_VIBRATO) {
+            SoundEngineUpdateVibrato(trackData, trackFunc);
         }
-        if (trackData->flags & TRACK_FLAGS_UNK0800) {
-            sub_819A6A8(trackData, trackFunc);
+        if (trackData->flags & TRACK_FLAGS_TREMOLO) {
+            SoundEngineUpdateTremolo(trackData, trackFunc);
         }
     }
 
@@ -1028,9 +1028,9 @@ process_rest:
     }
 
 process_flags:
-    if ((trackData->flags & (TRACK_FLAGS_EXTEND | TRACK_FLAGS_PLAYING)) == TRACK_FLAGS_PLAYING) {
-        trackData->flags &= ~(TRACK_FLAGS_EXTEND | TRACK_FLAGS_PLAYING);
-        trackFunc[CHANNEL_SET_EXTEND](trackData);
+    if ((trackData->flags & (TRACK_FLAGS_TIE | TRACK_FLAGS_PLAYING)) == TRACK_FLAGS_PLAYING) {
+        trackData->flags &= ~(TRACK_FLAGS_TIE | TRACK_FLAGS_PLAYING);
+        trackFunc[CHANNEL_SET_TIE](trackData);
         if (trackData->flags & TRACK_FLAGS_UNK0020) {
             trackData->rest = trackData->trackStart[trackData->trackOffset++];
             goto process_rest;
@@ -1043,15 +1043,15 @@ process_command:
         default: // play note
             noteByte = trackData->trackStart[trackData->trackOffset++];
             trackData->note = noteByte & 0x7F;
-            if (trackData->flags & TRACK_FLAGS_EXTEND) {
+            if (trackData->flags & TRACK_FLAGS_TIE) {
                 trackFunc[CHANNEL_SET_PITCH](trackData);
-                trackData->flags &= ~TRACK_FLAGS_EXTEND;
+                trackData->flags &= ~TRACK_FLAGS_TIE;
             } else {
-                if (trackData->flags & TRACK_FLAGS_UNK0800) {
-                    sub_819A694(trackData);
+                if (trackData->flags & TRACK_FLAGS_TREMOLO) {
+                    SoundEngineInitTremolo(trackData);
                 }
-                if (trackData->flags & TRACK_FLAGS_UNK0100) {
-                    sub_819A718(trackData);
+                if (trackData->flags & TRACK_FLAGS_VIBRATO) {
+                    SoundEngineInitVibrato(trackData);
                 }
                 trackFunc[CHANNEL_SET_PITCH](trackData);
                 trackFunc[CHANNEL_SET_INSTRUMENT](trackData);
@@ -1059,7 +1059,7 @@ process_command:
             }
 
             if (command == 0) {
-                trackData->flags |= TRACK_FLAGS_EXTEND;
+                trackData->flags |= TRACK_FLAGS_TIE;
                 if (!(noteByte & 0x80)) {
                     goto process_command;
                 }
@@ -1071,27 +1071,27 @@ process_command:
                 trackData->rest = command;
             }
             goto process_rest;
-        case SEQ_CMD_E0: // unused
-            trackData->field_18 = trackData->trackStart[trackData->trackOffset++];
-            trackData->field_19 = trackData->trackStart[trackData->trackOffset++];
-            trackData->field_1A = trackData->trackStart[trackData->trackOffset++];
+        case SEQ_CMD_VIBRATO: // unused
+            trackData->vibrato_intensity = trackData->trackStart[trackData->trackOffset++];
+            trackData->vibrato_length = trackData->trackStart[trackData->trackOffset++];
+            trackData->vibrato_delay = trackData->trackStart[trackData->trackOffset++];
             goto process_command;
-        case SEQ_CMD_E1: // unused
-            trackData->flags |= TRACK_FLAGS_UNK0100;
+        case SEQ_CMD_VIBRATO_ENABLE: // unused
+            trackData->flags |= TRACK_FLAGS_VIBRATO;
             goto process_command;
-        case SEQ_CMD_E2: // unused
-            trackData->flags &= ~TRACK_FLAGS_UNK0100;
+        case SEQ_CMD_VIBRATO_DISABLE: // unused
+            trackData->flags &= ~TRACK_FLAGS_VIBRATO;
             goto process_command;
-        case SEQ_CMD_E3: // unused
-            trackData->field_14 = trackData->trackStart[trackData->trackOffset++];
-            trackData->field_15 = trackData->trackStart[trackData->trackOffset++];
-            trackData->field_16 = trackData->trackStart[trackData->trackOffset++];
+        case SEQ_CMD_TREMOLO: // unused
+            trackData->tremolo_intensity = trackData->trackStart[trackData->trackOffset++];
+            trackData->tremolo_length = trackData->trackStart[trackData->trackOffset++];
+            trackData->tremolo_delay = trackData->trackStart[trackData->trackOffset++];
             goto process_command;
-        case SEQ_CMD_E4: // unused
-            trackData->flags |= TRACK_FLAGS_UNK0800;
+        case SEQ_CMD_TREMOLO_ENABLE: // unused
+            trackData->flags |= TRACK_FLAGS_TREMOLO;
             goto process_command;
-        case SEQ_CMD_E5: // unused
-            trackData->flags &= ~TRACK_FLAGS_UNK0800;
+        case SEQ_CMD_TREMOLO_DISABLE: // unused
+            trackData->flags &= ~TRACK_FLAGS_TREMOLO;
             goto process_command;
         case SEQ_CMD_INSTRUMENT:
             trackData->instrument = trackData->trackStart[trackData->trackOffset++];
@@ -1124,10 +1124,10 @@ process_command:
         case SEQ_CMD_F7: // unused
             // TODO: is the goto fake?
             goto process_flags;
-            if ((trackData->flags & (TRACK_FLAGS_EXTEND | TRACK_FLAGS_PLAYING))
+            if ((trackData->flags & (TRACK_FLAGS_TIE | TRACK_FLAGS_PLAYING))
                 == TRACK_FLAGS_PLAYING) {
-                trackData->flags &= ~(TRACK_FLAGS_EXTEND | TRACK_FLAGS_PLAYING);
-                trackFunc[CHANNEL_SET_EXTEND](trackData);
+                trackData->flags &= ~(TRACK_FLAGS_TIE | TRACK_FLAGS_PLAYING);
+                trackFunc[CHANNEL_SET_TIE](trackData);
                 if (trackData->flags & TRACK_FLAGS_UNK0020) {
                     trackData->rest = trackData->trackStart[trackData->trackOffset++];
                     goto process_rest;
@@ -1169,7 +1169,7 @@ process_command:
             goto process_command;
         case SEQ_CMD_END:
             if (trackData->flags & TRACK_FLAGS_PLAYING) {
-                trackFunc[CHANNEL_SET_EXTEND](trackData);
+                trackFunc[CHANNEL_SET_TIE](trackData);
             }
             trackData->flags = 0;
             return;

@@ -80,8 +80,28 @@
 	.endif
 	.endm
 
-	.macro rest length:req
-	.byte 0xF6, \length
+	.macro vibrato intensity:req, length:req, delay:req
+	.byte 0xE0, \intensity, \length, \delay
+	.endm
+	
+	.macro vibrato_enable
+	.byte 0xE1
+	.endm
+
+	.macro vibrato_disable
+	.byte 0xE2
+	.endm
+
+	.macro tremolo intensity:req, length:req, delay:req
+	.byte 0xE3, \intensity, \length, \delay
+	.endm
+	
+	.macro tremolo_enable
+	.byte 0xE4
+	.endm
+
+	.macro tremolo_disable
+	.byte 0xE5
 	.endm
 
 	.macro instrument index:req
@@ -108,14 +128,18 @@
 	.byte 0xF5, \value
 	.endm
 
-	@ Beats per minute. Every track has its own tempo.
-	.macro tempo value:req
-	.byte 0xF9, \value
+	.macro rest length:req
+	.byte 0xF6, \length
 	.endm
 
 	.macro jump target:req
 	.byte 0xF8
 	.2byte \target - (. + 2)
+	.endm
+
+	@ Beats per minute. Every track has its own tempo.
+	.macro tempo value:req
+	.byte 0xF9, \value
 	.endm
 
 	.macro end_track
