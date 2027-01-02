@@ -12,7 +12,7 @@ song_10_track_1: @ Channel 2
 	@ Bar 1
 	tempo 138
 	rest 1
-	instrument 8
+	instrument inst_saxophone
 	pan 188
 	volume 120
 	note Gs4, 8
@@ -192,7 +192,7 @@ song_10_track_1_loop:
 	note Ds5, 8
 	rest 8
 	@ Bar 5
-	instrument 9
+	instrument inst_saxensemble
 	volume 120
 	note Cs3, 12
 	note Gs3, 10
@@ -213,7 +213,7 @@ song_10_track_1_loop:
 	volume 35
 	note Bn3, 6
 	rest 28
-	instrument 8
+	instrument inst_saxophone
 	volume 120
 	note Bn4, 8
 	volume 35
@@ -229,7 +229,7 @@ song_10_track_1_loop:
 	note As4, 8
 	rest 8
 	@ Bar 6
-	instrument 9
+	instrument inst_saxensemble
 	volume 120
 	note Cs3, 12
 	note Gs3, 10
@@ -250,7 +250,7 @@ song_10_track_1_loop:
 	volume 35
 	note Bn3, 6
 	rest 4
-	instrument 8
+	instrument inst_saxophone
 	volume 120
 	note Bn4, 8
 	volume 35
@@ -271,7 +271,7 @@ song_10_track_1_loop:
 	note Ds5, 8
 	rest 8
 	@ Bar 7
-	instrument 9
+	instrument inst_saxensemble
 	volume 120
 	note Cs3, 12
 	note Gs3, 10
@@ -322,7 +322,7 @@ song_10_track_1_loop:
 	volume 35
 	note Cs3, 6
 	rest 6
-	instrument 8
+	instrument inst_saxophone
 	volume 120
 	note Bn4, 8
 	volume 35
@@ -519,7 +519,7 @@ song_10_track_1_loop:
 	note Ds5, 8
 	rest 8
 	@ Bar 13
-	instrument 9
+	instrument inst_saxensemble
 	volume 120
 	note Cs3, 12
 	note Gs3, 10
@@ -540,7 +540,7 @@ song_10_track_1_loop:
 	volume 35
 	note Bn3, 6
 	rest 28
-	instrument 8
+	instrument inst_saxophone
 	volume 120
 	note Bn4, 8
 	volume 35
@@ -556,7 +556,7 @@ song_10_track_1_loop:
 	note As4, 8
 	rest 8
 	@ Bar 14
-	instrument 9
+	instrument inst_saxensemble
 	volume 120
 	note Cs3, 12
 	note Gs3, 10
@@ -577,7 +577,7 @@ song_10_track_1_loop:
 	volume 35
 	note Bn3, 6
 	rest 4
-	instrument 8
+	instrument inst_saxophone
 	volume 120
 	note Bn4, 8
 	volume 35
@@ -598,7 +598,7 @@ song_10_track_1_loop:
 	note Ds5, 8
 	rest 8
 	@ Bar 15
-	instrument 9
+	instrument inst_saxensemble
 	volume 120
 	note Cs3, 12
 	note Gs3, 10
@@ -649,7 +649,7 @@ song_10_track_1_loop:
 	volume 35
 	note Fn4, 6
 	rest 6
-	instrument 8
+	instrument inst_saxophone
 	volume 120
 	note Bn4, 8
 	volume 35
@@ -670,7 +670,7 @@ song_10_track_1_loop:
 	note Ds5, 8
 	rest 8
 	@ Bar 17
-	instrument 10
+	instrument inst_organ
 	volume 200
 	note Gs4, 8
 	volume 60
@@ -847,7 +847,7 @@ song_10_track_1_loop:
 	note Ds5, 8
 	rest 8
 	@ Bar 21
-	instrument 9
+	instrument inst_saxensemble
 	volume 120
 	note Cs3, 12
 	note Gs3, 10
@@ -868,7 +868,7 @@ song_10_track_1_loop:
 	volume 35
 	note Bn3, 6
 	rest 28
-	instrument 8
+	instrument inst_saxophone
 	volume 120
 	note Bn4, 8
 	volume 35
@@ -884,7 +884,7 @@ song_10_track_1_loop:
 	note As4, 8
 	rest 8
 	@ Bar 22
-	instrument 9
+	instrument inst_saxensemble
 	volume 120
 	note Cs3, 12
 	note Gs3, 10
@@ -905,7 +905,7 @@ song_10_track_1_loop:
 	volume 35
 	note Bn3, 6
 	rest 4
-	instrument 8
+	instrument inst_saxophone
 	volume 120
 	note Bn4, 8
 	volume 35
@@ -926,7 +926,7 @@ song_10_track_1_loop:
 	note Ds5, 8
 	rest 8
 	@ Bar 23
-	instrument 9
+	instrument inst_saxensemble
 	volume 120
 	note Cs3, 12
 	note Gs3, 10
@@ -977,7 +977,7 @@ song_10_track_1_loop:
 	volume 35
 	note Cs3, 6
 	rest 6
-	instrument 8
+	instrument inst_saxophone
 	volume 120
 	note Bn4, 8
 	volume 35
@@ -1090,7 +1090,7 @@ song_10_track_1_loop:
 song_10_track_2: @ Channel 3
 	@ Bar 1
 	tempo 138
-	instrument 8
+	instrument inst_saxophone
 	pan 68
 	volume 100
 	note Fn4, 8
@@ -1269,7 +1269,7 @@ song_10_track_2_loop:
 	note Fs4, 8
 	rest 8
 	@ Bar 5
-	instrument 9
+	instrument inst_saxensemble
 	volume 100
 	note Gs3, 12
 	note Fn4, 10
@@ -1290,7 +1290,7 @@ song_10_track_2_loop:
 	volume 25
 	note Gs4, 6
 	rest 28
-	instrument 8
+	instrument inst_saxophone
 	volume 100
 	note Fs4, 8
 	volume 25
@@ -1306,7 +1306,7 @@ song_10_track_2_loop:
 	note Fs4, 8
 	rest 8
 	@ Bar 6
-	instrument 9
+	instrument inst_saxensemble
 	volume 100
 	note Gs3, 12
 	note Fn4, 10
@@ -1327,7 +1327,7 @@ song_10_track_2_loop:
 	volume 25
 	note Gs4, 6
 	rest 4
-	instrument 8
+	instrument inst_saxophone
 	volume 100
 	note Fs4, 8
 	volume 25
@@ -1348,7 +1348,7 @@ song_10_track_2_loop:
 	note Fs4, 8
 	rest 8
 	@ Bar 7
-	instrument 9
+	instrument inst_saxensemble
 	volume 100
 	note Gs3, 12
 	note Fn4, 10
@@ -1399,7 +1399,7 @@ song_10_track_2_loop:
 	volume 25
 	note Gs3, 6
 	rest 6
-	instrument 8
+	instrument inst_saxophone
 	volume 100
 	note Fs4, 8
 	volume 25
@@ -1596,7 +1596,7 @@ song_10_track_2_loop:
 	note Fs4, 8
 	rest 8
 	@ Bar 13
-	instrument 9
+	instrument inst_saxensemble
 	volume 100
 	note Gs3, 12
 	note Fn4, 10
@@ -1617,7 +1617,7 @@ song_10_track_2_loop:
 	volume 25
 	note Gs4, 6
 	rest 28
-	instrument 8
+	instrument inst_saxophone
 	volume 100
 	note Fs4, 8
 	volume 25
@@ -1633,7 +1633,7 @@ song_10_track_2_loop:
 	note Fs4, 8
 	rest 8
 	@ Bar 14
-	instrument 9
+	instrument inst_saxensemble
 	volume 100
 	note Gs3, 12
 	note Fn4, 10
@@ -1654,7 +1654,7 @@ song_10_track_2_loop:
 	volume 25
 	note Gs4, 6
 	rest 4
-	instrument 8
+	instrument inst_saxophone
 	volume 100
 	note Fs4, 8
 	volume 25
@@ -1675,7 +1675,7 @@ song_10_track_2_loop:
 	note Fs4, 8
 	rest 8
 	@ Bar 15
-	instrument 9
+	instrument inst_saxensemble
 	volume 100
 	note Gs3, 12
 	note Fn4, 10
@@ -1726,7 +1726,7 @@ song_10_track_2_loop:
 	volume 25
 	note Cs5, 6
 	rest 6
-	instrument 8
+	instrument inst_saxophone
 	volume 100
 	note Fs4, 8
 	volume 25
@@ -1747,7 +1747,7 @@ song_10_track_2_loop:
 	note Fs4, 8
 	rest 8
 	@ Bar 17
-	instrument 10
+	instrument inst_organ
 	volume 180
 	note Fn4, 9
 	volume 40
@@ -1924,7 +1924,7 @@ song_10_track_2_loop:
 	note Fs4, 8
 	rest 7
 	@ Bar 21
-	instrument 9
+	instrument inst_saxensemble
 	volume 100
 	note Gs3, 12
 	note Fn4, 10
@@ -1945,7 +1945,7 @@ song_10_track_2_loop:
 	volume 25
 	note Gs4, 6
 	rest 28
-	instrument 8
+	instrument inst_saxophone
 	volume 100
 	note Fs4, 8
 	volume 25
@@ -1961,7 +1961,7 @@ song_10_track_2_loop:
 	note Fs4, 8
 	rest 8
 	@ Bar 22
-	instrument 9
+	instrument inst_saxensemble
 	volume 100
 	note Gs3, 12
 	note Fn4, 10
@@ -1982,7 +1982,7 @@ song_10_track_2_loop:
 	volume 25
 	note Gs4, 6
 	rest 4
-	instrument 8
+	instrument inst_saxophone
 	volume 100
 	note Fs4, 8
 	volume 25
@@ -2003,7 +2003,7 @@ song_10_track_2_loop:
 	note Fs4, 8
 	rest 8
 	@ Bar 23
-	instrument 9
+	instrument inst_saxensemble
 	volume 100
 	note Gs3, 12
 	note Fn4, 10
@@ -2054,7 +2054,7 @@ song_10_track_2_loop:
 	volume 25
 	note Gs3, 6
 	rest 6
-	instrument 8
+	instrument inst_saxophone
 	volume 100
 	note Fs4, 8
 	volume 25
@@ -2168,7 +2168,7 @@ song_10_track_3: @ Channel 4
 	@ Bar 1
 	tempo 138
 	pan 160
-	instrument 11
+	instrument inst_synthpluck
 	volume 120
 	note Cs2, 8
 	rest 4
@@ -2488,7 +2488,7 @@ song_10_track_3_loop:
 song_10_track_4: @ Channel 5
 	@ Bar 1
 	tempo 138
-	instrument 39
+	instrument inst_synthbass_plucked
 	volume 200
 	pan 125
 	note Cs4, 36
@@ -2662,7 +2662,7 @@ song_10_track_4_loop:
 song_10_track_5: @ Channel 6
 	@ Bar 1
 	tempo 138
-	instrument 7
+	instrument inst_electricpercussion
 	volume 200
 	pan 125
 	note Cn2, 24
@@ -2908,7 +2908,7 @@ song_10_track_6: @ Channel 7
 	@ Bar 2
 	rest 192
 	@ Bar 3
-	instrument 0
+	instrument inst_percussion
 	volume 60
 	pan 140
 song_10_track_6_loop:

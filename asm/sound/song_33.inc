@@ -12,7 +12,7 @@ song_33_track_1: @ Channel 2
 	@ Bar 1
 	tempo 158
 	rest 1
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 110
 	volume 140
 	note An4, 12
@@ -183,7 +183,7 @@ song_33_track_1: @ Channel 2
 song_33_track_2: @ Channel 3
 	@ Bar 1
 	tempo 158
-	instrument 28
+	instrument inst_orchestrahit
 	pan 150
 	volume 120
 	note An4, 22
@@ -255,7 +255,7 @@ song_33_track_2: @ Channel 3
 song_33_track_3: @ Channel 4
 	@ Bar 1
 	tempo 158
-	instrument 26
+	instrument inst_harpsichord
 	pan 110
 	volume 200
 	note An1, 12
@@ -491,7 +491,7 @@ song_33_track_3: @ Channel 4
 song_33_track_4: @ Channel 5
 	@ Bar 1
 	tempo 158
-	instrument 7
+	instrument inst_electricpercussion
 	volume 160
 	note Cn2, 48
 	note Cn2, 48
@@ -553,7 +553,7 @@ song_33_track_4: @ Channel 5
 song_33_track_5: @ Channel 6
 	@ Bar 1
 	tempo 158
-	instrument 7
+	instrument inst_electricpercussion
 	pan 140
 	volume 120
 	note Fn2, 24
@@ -673,7 +673,7 @@ song_33_track_5: @ Channel 6
 song_33_track_6: @ Channel 7
 	@ Bar 1
 	tempo 158
-	instrument 0
+	instrument inst_percussion
 	volume 130
 	note Dn3, 48
 	rest 144

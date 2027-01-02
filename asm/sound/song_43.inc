@@ -12,7 +12,7 @@ song_43_track_1: @ Channel 2
 	@ Bar 1
 	tempo 70
 	rest 72
-	instrument 15
+	instrument inst_strings
 	pan 160
 	volume 240
 	tie Dn3, 120
@@ -412,7 +412,7 @@ song_43_track_7: @ Channel 6
 	@ Bar 7
 	rest 192
 	@ Bar 8
-	instrument 0
+	instrument inst_percussion
 	volume 60
 	rest 156
 	note As4, 12
@@ -571,14 +571,14 @@ song_43_track_8: @ Channel 7
 	@ Bar 7
 	rest 192
 	@ Bar 8
-	instrument 0
+	instrument inst_percussion
 	rest 192
 	@ Bar 9
 song_43_track_8_loop:
 	rest 192
 	@ Bar 10
 	rest 96
-	instrument 0
+	instrument inst_percussion
 	volume 40
 	note Cn3, 96
 	@ Bar 11

@@ -10,7 +10,7 @@ song_45_track_1: @ Unused
 	rest 193
 	@ Bar 2
 	rest 168
-	instrument 21
+	instrument inst_panflute
 	volume 120
 	note Dn4, 12
 	volume 60
@@ -218,7 +218,7 @@ song_45_track_1_loop:
 song_45_track_2: @ Unused
 	@ Bar 1
 	tempo 96
-	instrument 3
+	instrument inst_synthbass
 	volume 255
 	note Gn3, 16
 	volume 120
@@ -595,7 +595,7 @@ song_45_track_3: @ Channel 4
 	@ Bar 1
 	tempo 106
 	rest 25
-	instrument 20
+	instrument inst_guitar
 	pan 100
 	volume 160
 	note Dn4, 12
@@ -1035,7 +1035,7 @@ song_45_track_3_loop:
 song_45_track_4: @ Channel 5
 	@ Bar 1
 	tempo 106
-	instrument 20
+	instrument inst_guitar
 	pan 150
 	volume 140
 	note Gn3, 18
@@ -1483,7 +1483,7 @@ song_45_track_4_loop:
 song_45_track_5: @ Channel 6
 	@ Bar 1
 	tempo 106
-	instrument 0
+	instrument inst_percussion
 	pan 160
 	volume 80
 	note Cn4, 24
@@ -1727,7 +1727,7 @@ song_45_track_6: @ Channel 7
 	@ Bar 1
 	tempo 106
 	rest 24
-	instrument 0
+	instrument inst_percussion
 	pan 140
 	volume 80
 	note En4, 24

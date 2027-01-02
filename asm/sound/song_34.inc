@@ -11,7 +11,7 @@
 song_34_track_1: @ Channel 2
 	@ Bar 1
 	tempo 76
-	instrument 23
+	instrument inst_tuba
 	volume 255
 	tie Cn4, 64
 	volume 120
@@ -46,7 +46,7 @@ song_34_track_2: @ Channel 3
 	rest 96
 song_34_track_2_loop:
 	rest 49
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 100
 	volume 120
 	note Fn4, 8
@@ -104,7 +104,7 @@ song_34_track_3: @ Channel 4
 	rest 96
 song_34_track_3_loop:
 	rest 48
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 150
 	volume 120
 	note Cs4, 8
@@ -161,7 +161,7 @@ song_34_track_4: @ Channel 5
 	tempo 76
 	rest 96
 song_34_track_4_loop:
-	instrument 16
+	instrument inst_timpani
 	rest 48
 	volume 40
 	note As3, 3
@@ -366,7 +366,7 @@ song_34_track_5: @ Channel 6
 	tempo 76
 	rest 96
 song_34_track_5_loop:
-	instrument 0
+	instrument inst_percussion
 	pan 100
 	volume 60
 	note Gs2, 12
@@ -485,7 +485,7 @@ song_34_track_6: @ Channel 7
 	tempo 76
 	rest 96
 song_34_track_6_loop:
-	instrument 0
+	instrument inst_percussion
 	pan 150
 	volume 80
 	note Fn3, 12

@@ -13,7 +13,7 @@ song_13_track_1: @ Channel 2
 	tempo 88
 	rest 1
 song_13_track_1_loop:
-	instrument 12
+	instrument inst_marimba
 	pan 140
 	volume 120
 	note Bn3, 12
@@ -312,7 +312,7 @@ song_13_track_2: @ Channel 3
 song_13_track_2_loop:
 	rest 192
 	@ Bar 2
-	instrument 12
+	instrument inst_marimba
 	pan 80
 	volume 130
 	note Bn3, 12
@@ -627,7 +627,7 @@ song_13_track_3: @ Channel 4
 	@ Bar 1
 	tempo 88
 song_13_track_3_loop:
-	instrument 12
+	instrument inst_marimba
 	pan 120
 	volume 140
 	note Gn3, 12
@@ -1097,7 +1097,7 @@ song_13_track_4: @ Channel 5
 	@ Bar 1
 	tempo 88
 song_13_track_4_loop:
-	instrument 23
+	instrument inst_tuba
 	volume 120
 	tie Gn3, 192
 	@ Bar 2
@@ -1135,7 +1135,7 @@ song_13_track_5: @ Channel 6
 	rest 1
 song_13_track_5_loop:
 	rest 7
-	instrument 12
+	instrument inst_marimba
 	pan 0
 	volume 60
 	note Bn3, 12
@@ -1222,7 +1222,7 @@ song_13_track_5_loop:
 	volume 120
 	rest 36
 	@ Bar 4
-	instrument 12
+	instrument inst_marimba
 	pan 0
 	volume 60
 	note Bn3, 12
@@ -1242,7 +1242,7 @@ song_13_track_5_loop:
 	note Cs4, 12
 	note Ds4, 12
 	@ Bar 5
-	instrument 1
+	instrument inst_piano
 	pan 160
 	volume 200
 	note Gn2, 8
@@ -1500,7 +1500,7 @@ song_13_track_5_loop:
 	volume 120
 	rest 40
 	@ Bar 11
-	instrument 12
+	instrument inst_marimba
 	pan 0
 	volume 60
 	note Cs4, 12
@@ -1546,7 +1546,7 @@ song_13_track_5_loop:
 	volume 120
 	rest 120
 	@ Bar 13
-	instrument 12
+	instrument inst_marimba
 	pan 0
 	volume 60
 	note Cs4, 12
@@ -1619,7 +1619,7 @@ song_13_track_6: @ Channel 7
 	tempo 88
 song_13_track_6_loop:
 	rest 8
-	instrument 12
+	instrument inst_marimba
 	pan 255
 	volume 60
 	note Gn3, 12
@@ -1654,7 +1654,7 @@ song_13_track_6_loop:
 	volume 30
 	note An3, 4
 	@ Bar 2
-	instrument 24
+	instrument inst_pizzicato
 	pan 70
 	volume 220
 	note Gn4, 12
@@ -1682,7 +1682,7 @@ song_13_track_6_loop:
 	note Fn4, 12
 	rest 24
 	@ Bar 3
-	instrument 12
+	instrument inst_marimba
 	pan 255
 	volume 60
 	note Bn4, 12
@@ -1707,7 +1707,7 @@ song_13_track_6_loop:
 	volume 30
 	note Bn4, 12
 	@ Bar 4
-	instrument 1
+	instrument inst_piano
 	pan 160
 	volume 200
 	note Gn2, 8
@@ -1733,7 +1733,7 @@ song_13_track_6_loop:
 	note Gn3, 8
 	rest 104
 	@ Bar 5
-	instrument 24
+	instrument inst_pizzicato
 	pan 70
 	volume 220
 	note Gn4, 12
@@ -1761,7 +1761,7 @@ song_13_track_6_loop:
 	note An3, 12
 	rest 24
 	@ Bar 6
-	instrument 1
+	instrument inst_piano
 	pan 160
 	volume 200
 	note Gn2, 8
@@ -1809,7 +1809,7 @@ song_13_track_6_loop:
 	volume 80
 	note Gn3, 8
 	rest 8
-	instrument 25
+	instrument inst_octavepizzicato
 	pan 70
 	volume 180
 	note Gn4, 12
@@ -1826,7 +1826,7 @@ song_13_track_6_loop:
 	volume 60
 	note Gn5, 12
 	@ Bar 8
-	instrument 1
+	instrument inst_piano
 	pan 160
 	volume 200
 	note Gn2, 8
@@ -1851,7 +1851,7 @@ song_13_track_6_loop:
 	volume 80
 	note Gn3, 8
 	rest 8
-	instrument 25
+	instrument inst_octavepizzicato
 	pan 70
 	volume 180
 	note Gn4, 12
@@ -1868,7 +1868,7 @@ song_13_track_6_loop:
 	volume 60
 	note Gn5, 12
 	@ Bar 9
-	instrument 1
+	instrument inst_piano
 	pan 160
 	volume 200
 	note Gn2, 8
@@ -1894,7 +1894,7 @@ song_13_track_6_loop:
 	note Gn3, 8
 	volume 200
 	rest 8
-	instrument 25
+	instrument inst_octavepizzicato
 	pan 70
 	volume 180
 	note Gn4, 12
@@ -1911,7 +1911,7 @@ song_13_track_6_loop:
 	volume 60
 	note Gn5, 12
 	@ Bar 10
-	instrument 1
+	instrument inst_piano
 	pan 160
 	volume 200
 	note Gn2, 8
@@ -1937,7 +1937,7 @@ song_13_track_6_loop:
 	note Gn3, 8
 	volume 200
 	rest 8
-	instrument 25
+	instrument inst_octavepizzicato
 	pan 70
 	volume 180
 	note Gn4, 12
@@ -1954,7 +1954,7 @@ song_13_track_6_loop:
 	volume 60
 	note Gn5, 12
 	@ Bar 11
-	instrument 24
+	instrument inst_pizzicato
 	pan 70
 	volume 220
 	note An4, 12
@@ -1983,7 +1983,7 @@ song_13_track_6_loop:
 	rest 24
 	@ Bar 12
 	rest 96
-	instrument 1
+	instrument inst_piano
 	pan 160
 	volume 200
 	note Gn2, 8
@@ -2009,7 +2009,7 @@ song_13_track_6_loop:
 	note Gn3, 8
 	rest 8
 	@ Bar 13
-	instrument 24
+	instrument inst_pizzicato
 	pan 70
 	volume 220
 	note An4, 12
@@ -2037,7 +2037,7 @@ song_13_track_6_loop:
 	note Bn3, 12
 	rest 24
 	@ Bar 14
-	instrument 1
+	instrument inst_piano
 	pan 160
 	volume 200
 	note Gn2, 8
@@ -2062,7 +2062,7 @@ song_13_track_6_loop:
 	volume 80
 	note Gn3, 8
 	rest 8
-	instrument 25
+	instrument inst_octavepizzicato
 	pan 70
 	volume 180
 	note Gn4, 12

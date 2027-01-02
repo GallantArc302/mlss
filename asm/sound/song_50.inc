@@ -12,7 +12,7 @@ song_50_track_1: @ Channel 2
 	@ Bar 1
 	tempo 136
 song_50_track_1_loop:
-	instrument 21
+	instrument inst_panflute
 	volume 100
 	note Cs4, 24
 	volume 40
@@ -72,14 +72,14 @@ song_50_track_2: @ Channel 3
 	@ Bar 1
 	tempo 136
 song_50_track_2_loop:
-	instrument 3
+	instrument inst_synthbass
 	volume 180
 	note Cs3, 12
 	rest 2
 	volume 80
 	note Cs3, 2
 	rest 8
-	instrument 11
+	instrument inst_synthpluck
 	volume 180
 	note Cs4, 2
 	rest 2
@@ -111,13 +111,13 @@ song_50_track_2_loop:
 	note Bn3, 2
 	rest 6
 	volume 180
-	instrument 3
+	instrument inst_synthbass
 	note Bn2, 16
 	rest 2
 	volume 80
 	note Bn2, 2
 	rest 4
-	instrument 11
+	instrument inst_synthpluck
 	volume 180
 	note Bn2, 2
 	rest 2
@@ -130,37 +130,37 @@ song_50_track_2_loop:
 	volume 80
 	note Bn3, 2
 	rest 6
-	instrument 3
+	instrument inst_synthbass
 	volume 180
 	note Bn2, 10
 	rest 2
 	note An2, 8
 	rest 4
-	instrument 11
+	instrument inst_synthpluck
 	note An3, 2
 	rest 2
 	volume 80
 	note An3, 2
 	rest 6
-	instrument 3
+	instrument inst_synthbass
 	volume 180
 	note Bn2, 8
 	rest 4
-	instrument 11
+	instrument inst_synthpluck
 	note Bn3, 2
 	rest 2
 	volume 80
 	note Bn3, 2
 	rest 6
 	@ Bar 2
-	instrument 3
+	instrument inst_synthbass
 	volume 180
 	note En3, 12
 	rest 2
 	volume 80
 	note En3, 2
 	rest 8
-	instrument 11
+	instrument inst_synthpluck
 	volume 180
 	note En4, 2
 	rest 2
@@ -191,14 +191,14 @@ song_50_track_2_loop:
 	volume 80
 	note Dn4, 2
 	rest 6
-	instrument 3
+	instrument inst_synthbass
 	volume 180
 	note Dn3, 16
 	rest 2
 	volume 80
 	note Dn3, 2
 	rest 4
-	instrument 11
+	instrument inst_synthpluck
 	volume 180
 	note Dn3, 2
 	rest 2
@@ -211,37 +211,37 @@ song_50_track_2_loop:
 	volume 80
 	note Dn4, 2
 	rest 6
-	instrument 3
+	instrument inst_synthbass
 	volume 180
 	note Dn3, 10
 	rest 2
 	note Cn3, 8
 	rest 4
-	instrument 11
+	instrument inst_synthpluck
 	note Cn4, 2
 	rest 2
 	volume 80
 	note Cn4, 2
 	rest 6
-	instrument 3
+	instrument inst_synthbass
 	volume 180
 	note Dn3, 8
 	rest 4
-	instrument 11
+	instrument inst_synthpluck
 	note Dn4, 2
 	rest 2
 	volume 80
 	note Dn4, 2
 	rest 6
 	@ Bar 3
-	instrument 3
+	instrument inst_synthbass
 	volume 180
 	note An3, 8
 	rest 2
 	volume 80
 	note An3, 2
 	rest 12
-	instrument 11
+	instrument inst_synthpluck
 	volume 180
 	note An4, 2
 	rest 2
@@ -272,14 +272,14 @@ song_50_track_2_loop:
 	volume 80
 	note Gn4, 2
 	rest 6
-	instrument 3
+	instrument inst_synthbass
 	volume 180
 	note Gn3, 16
 	rest 2
 	volume 80
 	note Gn3, 2
 	rest 4
-	instrument 11
+	instrument inst_synthpluck
 	volume 180
 	note Gn3, 2
 	rest 2
@@ -292,37 +292,37 @@ song_50_track_2_loop:
 	volume 80
 	note Gn4, 2
 	rest 6
-	instrument 3
+	instrument inst_synthbass
 	volume 180
 	note Gn3, 8
 	rest 4
 	note Fn3, 6
 	rest 6
-	instrument 11
+	instrument inst_synthpluck
 	note Fn4, 2
 	rest 2
 	volume 80
 	note Fn4, 2
 	rest 6
-	instrument 3
+	instrument inst_synthbass
 	volume 180
 	note Gn3, 6
 	rest 6
-	instrument 11
+	instrument inst_synthpluck
 	note Gn4, 2
 	rest 2
 	volume 80
 	note Gn4, 2
 	rest 6
 	@ Bar 4
-	instrument 3
+	instrument inst_synthbass
 	volume 180
 	note Ds3, 12
 	rest 2
 	volume 80
 	note Ds3, 2
 	rest 8
-	instrument 11
+	instrument inst_synthpluck
 	volume 180
 	note Ds4, 2
 	rest 2
@@ -353,14 +353,14 @@ song_50_track_2_loop:
 	volume 80
 	note Cs4, 2
 	rest 6
-	instrument 3
+	instrument inst_synthbass
 	volume 180
 	note Cs3, 16
 	rest 2
 	volume 80
 	note Cs3, 2
 	rest 4
-	instrument 11
+	instrument inst_synthpluck
 	volume 180
 	note Cs3, 2
 	rest 2
@@ -373,19 +373,19 @@ song_50_track_2_loop:
 	volume 80
 	note Cs4, 2
 	rest 6
-	instrument 3
+	instrument inst_synthbass
 	volume 180
 	note Cs3, 10
 	rest 2
 	note Bn2, 8
 	rest 4
-	instrument 11
+	instrument inst_synthpluck
 	note Bn3, 2
 	rest 10
-	instrument 3
+	instrument inst_synthbass
 	note Cs3, 8
 	rest 4
-	instrument 11
+	instrument inst_synthpluck
 	note Cs4, 2
 	rest 10
 	jump song_50_track_2_loop
@@ -395,7 +395,7 @@ song_50_track_3: @ Channel 4
 	@ Bar 1
 	tempo 136
 song_50_track_3_loop:
-	instrument 12
+	instrument inst_marimba
 	pan 200
 	volume 180
 	note Fn4, 13
@@ -521,7 +521,7 @@ song_50_track_4: @ Channel 5
 	tempo 136
 song_50_track_4_loop:
 	rest 18
-	instrument 12
+	instrument inst_marimba
 	pan 30
 	volume 100
 	note Fn4, 12
@@ -648,7 +648,7 @@ song_50_track_5: @ Channel 6
 	@ Bar 1
 	tempo 136
 song_50_track_5_loop:
-	instrument 7
+	instrument inst_electricpercussion
 	pan 80
 	volume 140
 	rest 13
@@ -725,7 +725,7 @@ song_50_track_6: @ Channel 7
 	@ Bar 1
 	tempo 136
 song_50_track_6_loop:
-	instrument 7
+	instrument inst_electricpercussion
 	pan 127
 	volume 160
 	note Cn2, 24

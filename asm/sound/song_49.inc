@@ -444,7 +444,7 @@ song_49_track_3: @ Channel 4
 	@ Bar 4
 	rest 192
 	@ Bar 5
-	instrument 36
+	instrument inst_organ_softest
 	pan 110
 	volume 80
 	tie En4, 24
@@ -573,7 +573,7 @@ song_49_track_4: @ Channel 5
 	@ Bar 4
 	rest 192
 	@ Bar 5
-	instrument 36
+	instrument inst_organ_softest
 	pan 150
 	volume 80
 	tie Cn4, 24
@@ -699,7 +699,7 @@ song_49_track_5: @ Channel 6
 	@ Bar 4
 	rest 192
 	@ Bar 5
-	instrument 36
+	instrument inst_organ_softest
 	pan 180
 	volume 80
 	tie An3, 24
@@ -1322,7 +1322,7 @@ song_49_track_7: @ Channel 8
 song_49_track_8: @ Channel 3
 	@ Bar 1
 	tempo 100
-	instrument 33
+	instrument inst_pickedbass
 	volume 180
 	tie An3, 24
 	volume 80

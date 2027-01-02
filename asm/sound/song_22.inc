@@ -272,7 +272,7 @@ song_22_track_1_loop:
 song_22_track_2: @ Channel 3
 	@ Bar 1
 	tempo 100
-	instrument 22
+	instrument inst_accordion
 	pan 140
 	volume 120
 	note Cn3, 12
@@ -539,7 +539,7 @@ song_22_track_3: @ Channel 4
 	@ Bar 3
 	rest 192
 	@ Bar 4
-	instrument 39
+	instrument inst_synthbass_plucked
 	volume 255
 	rest 168
 	note Ds3, 8
@@ -604,7 +604,7 @@ song_22_track_3: @ Channel 4
 	rest 96
 	@ Bar 7
 song_22_track_3_loop:
-	instrument 38
+	instrument inst_deepsynthbass
 	volume 180
 	note Cn4, 4
 	volume 80
@@ -1310,7 +1310,7 @@ song_22_track_4: @ Channel 5
 	@ Bar 1
 	tempo 100
 	rest 2
-	instrument 27
+	instrument inst_choir
 	pan 60
 	volume 20
 	tie As4, 12
@@ -1371,7 +1371,7 @@ song_22_track_4: @ Channel 5
 	@ Bar 5
 	rest 190
 	@ Bar 6
-	instrument 7
+	instrument inst_electricpercussion
 	pan 127
 	volume 160
 	rest 96
@@ -1510,7 +1510,7 @@ song_22_track_5: @ Channel 6
 	@ Bar 1
 	tempo 100
 	rest 1
-	instrument 27
+	instrument inst_choir
 	pan 140
 	volume 20
 	tie Fn4, 12
@@ -1572,7 +1572,7 @@ song_22_track_5: @ Channel 6
 	@ Bar 5
 	rest 192
 	@ Bar 6
-	instrument 7
+	instrument inst_electricpercussion
 	pan 100
 	volume 140
 	rest 108
@@ -1812,7 +1812,7 @@ song_22_track_5_loop:
 song_22_track_6: @ Channel 7
 	@ Bar 1
 	tempo 100
-	instrument 27
+	instrument inst_choir
 	pan 180
 	volume 20
 	tie Cn4, 12
@@ -1874,7 +1874,7 @@ song_22_track_6: @ Channel 7
 	@ Bar 5
 	rest 192
 	@ Bar 6
-	instrument 7
+	instrument inst_electricpercussion
 	pan 150
 	volume 60
 	rest 180

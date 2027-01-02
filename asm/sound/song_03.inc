@@ -12,7 +12,7 @@ song_03_track_1: @ Channel 2
 	@ Bar 1
 	tempo 105
 	rest 1
-	instrument 1
+	instrument inst_piano
 	volume 80
 	note Gn4, 12
 	volume 40
@@ -238,7 +238,7 @@ song_03_track_1: @ Channel 2
 song_03_track_2: @ Channel 3
 	@ Bar 1
 	tempo 105
-	instrument 3
+	instrument inst_synthbass
 	volume 220
 	note Gn3, 12
 	volume 60
@@ -521,7 +521,7 @@ song_03_track_3: @ Channel 4
 	@ Bar 1
 	tempo 105
 	pan 188
-	instrument 1
+	instrument inst_piano
 	volume 80
 	note Fn4, 12
 	volume 40
@@ -1152,7 +1152,7 @@ song_03_track_6: @ Channel 5
 	@ Bar 1
 	tempo 105
 	pan 140
-	instrument 19
+	instrument inst_clarinet
 	volume 80
 	note Gn4, 16
 	note Fs4, 8
@@ -1350,7 +1350,7 @@ song_03_track_6: @ Channel 5
 song_03_track_7: @ Channel 6
 	@ Bar 1
 	tempo 105
-	instrument 0
+	instrument inst_percussion
 	volume 130
 	note Fn2, 24
 	note Fn2, 24
@@ -1471,7 +1471,7 @@ song_03_track_8: @ Channel 7
 	tempo 105
 	rest 145
 	pan 68
-	instrument 0
+	instrument inst_percussion
 	volume 70
 	note As2, 24
 	note Gs2, 24

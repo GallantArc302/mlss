@@ -11,7 +11,7 @@
 song_35_track_1: @ Channel 2
 	@ Bar 1
 	tempo 86
-	instrument 1
+	instrument inst_piano
 	pan 100
 	volume 180
 	tie Cn2, 10
@@ -540,7 +540,7 @@ song_35_track_1_loop:
 song_35_track_2: @ Channel 3
 	@ Bar 1
 	tempo 86
-	instrument 16
+	instrument inst_timpani
 	pan 150
 	volume 180
 	note Cn3, 12
@@ -1085,7 +1085,7 @@ song_35_track_7: @ Channel 6
 	@ Bar 1
 	tempo 86
 	rest 168
-	instrument 27
+	instrument inst_choir
 	pan 180
 	volume 60
 	note Gn4, 6
@@ -1180,7 +1180,7 @@ song_35_track_7_loop:
 song_35_track_8: @ Channel 7
 	@ Bar 1
 	tempo 86
-	instrument 27
+	instrument inst_choir
 	pan 60
 	volume 60
 	rest 167

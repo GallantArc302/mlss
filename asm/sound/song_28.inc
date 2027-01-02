@@ -12,7 +12,7 @@ song_28_track_1: @ Channel 2
 	@ Bar 1
 	tempo 112
 	rest 1
-	instrument 9
+	instrument inst_saxensemble
 	pan 110
 	volume 80
 	tie Ds5, 12
@@ -432,7 +432,7 @@ song_28_track_1_loop:
 	note Gn4, 48
 	note Gn4, 48
 	@ Bar 33
-	instrument 9
+	instrument inst_saxensemble
 	pan 110
 	volume 80
 	tie Ds5, 12
@@ -583,7 +583,7 @@ song_28_track_1_loop:
 song_28_track_2: @ Channel 3
 	@ Bar 1
 	tempo 112
-	instrument 9
+	instrument inst_saxensemble
 	volume 100
 	tie As4, 12
 	volume 40
@@ -966,7 +966,7 @@ song_28_track_2_loop:
 	note As4, 48
 	note As4, 48
 	@ Bar 33
-	instrument 9
+	instrument inst_saxensemble
 	pan 110
 	volume 80
 	note As4, 12
@@ -1044,7 +1044,7 @@ song_28_track_2_loop:
 song_28_track_3: @ Channel 4
 	@ Bar 1
 	tempo 112
-	instrument 3
+	instrument inst_synthbass
 	volume 220
 	tie Ds3, 192
 	@ Bar 2
@@ -1888,7 +1888,7 @@ song_28_track_4: @ Channel 5
 	rest 192
 	@ Bar 8
 	rest 144
-	instrument 19
+	instrument inst_clarinet
 	pan 140
 	volume 100
 	rest 24
@@ -1930,7 +1930,7 @@ song_28_track_4: @ Channel 5
 	note Gs4, 48
 	note Gn4, 48
 	note Fn4, 24
-	instrument 19
+	instrument inst_clarinet
 	pan 140
 	volume 100
 	note Gs5, 8
@@ -1968,7 +1968,7 @@ song_28_track_4: @ Channel 5
 	note Fs4, 48
 	note Fn4, 48
 	note Ds4, 24
-	instrument 21
+	instrument inst_panflute
 	pan 140
 	volume 100
 	note As5, 8
@@ -2004,7 +2004,7 @@ song_28_track_4_loop:
 	note As4, 48
 	note Gs4, 48
 	note Gn4, 24
-	instrument 21
+	instrument inst_panflute
 	pan 140
 	volume 100
 	note Gs5, 8
@@ -2050,7 +2050,7 @@ song_28_track_4_loop:
 	note As4, 48
 	note Gs4, 48
 	note Gn4, 24
-	instrument 21
+	instrument inst_panflute
 	pan 140
 	volume 100
 	note As5, 8
@@ -2086,7 +2086,7 @@ song_28_track_4_loop:
 	note As4, 48
 	note Gs4, 48
 	note Gn4, 24
-	instrument 21
+	instrument inst_panflute
 	pan 140
 	volume 100
 	note Gs5, 8
@@ -2132,7 +2132,7 @@ song_28_track_4_loop:
 	note As4, 48
 	note As4, 48
 	note As4, 24
-	instrument 21
+	instrument inst_panflute
 	pan 140
 	volume 100
 	note As5, 8
@@ -2185,7 +2185,7 @@ song_28_track_5: @ Channel 6
 	@ Bar 1
 	tempo 112
 	rest 1
-	instrument 0
+	instrument inst_percussion
 	pan 127
 	volume 100
 	note Dn3, 96
@@ -2298,7 +2298,7 @@ song_28_track_5_loop:
 song_28_track_6: @ Channel 7
 	@ Bar 1
 	tempo 112
-	instrument 0
+	instrument inst_percussion
 	pan 127
 	volume 100
 	note En2, 12

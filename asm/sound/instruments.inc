@@ -265,8 +265,8 @@ dInstruments: @ 0821D1CC
 	instrument_offset instruments_end
 
 instrument_000: @ Sample
-	drum An1, 36, 255, 255, 255, 248
-	drum Bn1, 35, 255, 255, 255, 248
+	drum An1, smpl_tom_low, 255, 255, 255, 248
+	drum Bn1, smpl_tom_high, 255, 255, 255, 248
 	drum Cn2, 100, 255, 255, 255, 248
 	drum En2, 145, 224, 255, 255, 127
 	drum Fn2, 102, 240, 255, 255, 127
@@ -284,30 +284,30 @@ instrument_000: @ Sample
 	drum En4, 144, 200, 248, 255, 200
 	drum Fn4, 146, 240, 255, 255, 200
 	drum Gn4, 147, 240, 255, 255, 200
-	drum An4, 2, 255, 255, 255, 127
+	drum An4, smpl_vibraslap, 255, 255, 255, 127
 
 instrument_001: @ Sample
-	all_keys 1, 255, 248, 224, 127
+	all_keys smpl_piano, 255, 248, 224, 127
 
 instrument_002: @ Sample
-	all_keys 3, 255, 255, 255, 248
+	all_keys smpl_rotaryorgan, 255, 255, 255, 248
 
 instrument_003: @ Sample, wave
-	all_keys 4, 248, 248, 255, 127
+	all_keys smpl_synthbass, 248, 248, 255, 127
 
 instrument_004: @ Unused
-	drum CnM1, 5, 255, 248, 255, 248
-	drum CsM1, 6, 255, 255, 255, 248
+	drum CnM1, smpl_kick, 255, 248, 255, 248
+	drum CsM1, smpl_snare, 255, 255, 255, 248
 
 instrument_005: @ Sample
-	all_keys 0, 248, 255, 255, 224
+	all_keys smpl_celesta, 248, 255, 255, 224
 
 instrument_006: @ Sample
-	all_keys 15, 255, 255, 255, 127
+	all_keys smpl_frenchhorn, 255, 255, 255, 127
 
 instrument_007: @ Sample
-	drum An1, 36, 255, 255, 255, 248
-	drum Bn1, 35, 255, 255, 255, 248
+	drum An1, smpl_tom_low, 255, 255, 255, 248
+	drum Bn1, smpl_tom_high, 255, 255, 255, 248
 	drum Cn2, 101, 255, 248, 255, 248
 	drum En2, 145, 224, 255, 255, 127
 	drum Fn2, 105, 240, 255, 255, 127
@@ -325,64 +325,64 @@ instrument_007: @ Sample
 	drum En4, 144, 248, 255, 255, 200
 	drum Fn4, 146, 240, 255, 255, 200
 	drum Gn4, 147, 240, 255, 255, 200
-	drum An4, 2, 255, 255, 255, 127
+	drum An4, smpl_vibraslap, 255, 255, 255, 127
 
 instrument_008: @ Sample
-	all_keys 19, 248, 255, 255, 127
+	all_keys smpl_saxophone, 248, 255, 255, 127
 
 instrument_009: @ Sample
-	all_keys 20, 248, 255, 255, 127
+	all_keys smpl_saxensemble, 248, 255, 255, 127
 
 instrument_010: @ Sample
-	all_keys 21, 248, 255, 255, 127
+	all_keys smpl_organ, 248, 255, 255, 127
 
 instrument_011: @ Sample
-	all_keys 22, 200, 255, 255, 127
+	all_keys smpl_organ, 200, 255, 255, 127
 
 instrument_012: @ Sample
-	all_keys 14, 248, 255, 255, 127
+	all_keys smpl_marimba, 248, 255, 255, 127
 
 instrument_013: @ Sample
-	all_keys 18, 200, 127, 127, 127
+	all_keys smpl_brass, 200, 127, 127, 127
 
 instrument_014: @ Sample
-	all_keys 17, 200, 127, 127, 127
+	all_keys smpl_steeldrum, 200, 127, 127, 127
 
 instrument_015: @ Sample
-	all_keys 23, 16, 250, 250, 16
+	all_keys smpl_strings_high, 16, 250, 250, 16
 
 instrument_016: @ Sample
-	all_keys 24, 250, 255, 255, 127
+	all_keys smpl_timpani, 250, 255, 255, 127
 
 instrument_017: @ Sample
-	all_keys 25, 255, 255, 255, 127
+	all_keys smpl_sitar, 255, 255, 255, 127
 
 instrument_018: @ Sample
-	all_keys 26, 16, 250, 250, 16
+	all_keys smpl_hornensemble, 16, 250, 250, 16
 
 instrument_019: @ Sample
-	all_keys 7, 224, 255, 255, 127
+	all_keys smpl_clarinet, 224, 255, 255, 127
 
 instrument_020: @ Sample
-	all_keys 8, 248, 224, 250, 64
+	all_keys smpl_guitar, 248, 224, 250, 64
 
 instrument_021: @ Sample
-	all_keys 9, 248, 255, 255, 127
+	all_keys smpl_panflute, 248, 255, 255, 127
 
 instrument_022: @ Sample
-	all_keys 27, 224, 224, 255, 127
+	all_keys smpl_accordion, 224, 224, 255, 127
 
 instrument_023: @ Sample
-	all_keys 28, 224, 255, 255, 127
+	all_keys smpl_tuba, 224, 255, 255, 127
 
 instrument_024: @ Sample
-	all_keys 29, 255, 255, 255, 224
+	all_keys smpl_pizzicato, 255, 255, 255, 224
 
 instrument_025: @ Sample
-	all_keys 30, 250, 224, 250, 224
+	all_keys smpl_pizzicato_octave, 250, 224, 250, 224
 
 instrument_026: @ Sample
-	all_keys 31, 255, 248, 224, 127
+	all_keys smpl_harpsichord, 255, 248, 224, 127
 
 instrument_027: @ Sample
 	all_keys 218, 224, 255, 255, 127
@@ -397,30 +397,30 @@ instrument_030: @ Sample
 	all_keys 221, 255, 255, 255, 224
 
 instrument_031: @ Sample
-	all_keys 34, 255, 255, 255, 224
+	all_keys smpl_guitarcut, 255, 255, 255, 224
 
 instrument_032: @ Sample
-	all_keys 37, 255, 255, 224, 224
+	all_keys smpl_flute, 255, 255, 224, 224
 
 instrument_033: @ Sample
-	all_keys 39, 255, 255, 255, 224
+	all_keys smpl_pickedbass, 255, 255, 255, 224
 
 instrument_034: @ Sample
-	all_keys 8, 224, 255, 255, 64
+	all_keys smpl_guitar, 224, 255, 255, 64
 
 instrument_035: @ Sample
-	all_keys 21, 248, 127, 224, 64
+	all_keys smpl_organ, 248, 127, 224, 64
 
 instrument_036: @ Sample
-	all_keys 21, 127, 224, 224, 127
+	all_keys smpl_organ, 127, 224, 224, 127
 
 instrument_037:
 
 instrument_038: @ Sample
-	all_keys 16, 250, 127, 127, 127
+	all_keys smpl_deepsynthbass, 250, 127, 127, 127
 
 instrument_039: @ Sample
-	all_keys 11, 250, 127, 127, 127
+	all_keys smpl_synthbass_2, 250, 127, 127, 127
 
 instrument_040:
 instrument_041:
@@ -433,13 +433,13 @@ instrument_047:
 instrument_048:
 
 instrument_049: @ Sample
-	all_keys 23, 248, 255, 255, 248
+	all_keys smpl_strings_high, 248, 255, 255, 248
 
 instrument_050: @ Sample
-	all_keys 32, 224, 255, 255, 248
+	all_keys smpl_strings_low, 224, 255, 255, 248
 
 instrument_051: @ Sample
-	all_keys 32, 16, 255, 255, 16
+	all_keys smpl_strings_low, 16, 255, 255, 16
 
 instrument_052:
 instrument_053:
@@ -464,8 +464,8 @@ instrument_071:
 instrument_072:
 
 instrument_073: @ Sample
-	key_zone CnM1, Bn3, 12, 224, 127, 127, 127
-	key_zone Cn4, Gn9, 13, 248, 224, 224, 127
+	key_zone CnM1, Bn3, smpl_flute_low, 224, 127, 127, 127
+	key_zone Cn4, Gn9, smpl_flute_high, 248, 224, 224, 127
 
 instrument_074: @ Sample
 	all_keys 226, 255, 255, 255, 255
@@ -523,19 +523,19 @@ instrument_107: @ Sample
 	all_keys 234, 255, 255, 255, 127
 
 instrument_108: @ Sample
-	all_keys 38, 255, 255, 255, 127
+	all_keys smpl_eruption, 255, 255, 255, 127
 
 instrument_109: @ Sample
-	all_keys 10, 250, 127, 127, 127
+	all_keys smpl_vibraphone, 250, 127, 127, 127
 
 instrument_110: @ Sample
-	all_keys 10, 96, 224, 224, 127
+	all_keys smpl_vibraphone, 96, 224, 224, 127
 
 instrument_111: @ Square
-	all_keys 2, 200, 255, 224, 127
+	all_keys smpl_vibraslap, 200, 255, 224, 127
 
 instrument_112: @ Sample
-	all_keys 33, 248, 255, 255, 248
+	all_keys smpl_cheer, 248, 255, 255, 248
 
 instrument_113: @ Sample
 	all_keys 225, 255, 255, 255, 255

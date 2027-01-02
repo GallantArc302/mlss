@@ -12,7 +12,7 @@ song_16_track_1: @ Channel 2
 	@ Bar 1
 	tempo 200
 	rest 1
-	instrument 10
+	instrument inst_organ
 	pan 104
 	volume 120
 	note Gn4, 8
@@ -305,7 +305,7 @@ song_16_track_1: @ Channel 2
 	note Cn6, 12
 	@ Bar 17
 	volume 120
-	instrument 2
+	instrument inst_rotaryorgan
 	volume 140
 	note Dn4, 36
 	note Cn4, 12
@@ -564,7 +564,7 @@ song_16_track_1: @ Channel 2
 	volume 140
 	rest 36
 	@ Bar 42
-	instrument 10
+	instrument inst_organ
 	rest 24
 	note Gn4, 12
 	volume 60
@@ -592,7 +592,7 @@ song_16_track_1: @ Channel 2
 song_16_track_2: @ Channel 3
 	@ Bar 1
 	tempo 200
-	instrument 10
+	instrument inst_organ
 	pan 148
 	volume 140
 	note Cn3, 8
@@ -885,7 +885,7 @@ song_16_track_2: @ Channel 3
 	note Dn3, 12
 	@ Bar 17
 	volume 140
-	instrument 2
+	instrument inst_rotaryorgan
 	volume 160
 	note Gn2, 36
 	note Gn2, 12
@@ -1144,7 +1144,7 @@ song_16_track_2: @ Channel 3
 	volume 160
 	rest 36
 	@ Bar 42
-	instrument 10
+	instrument inst_organ
 	rest 24
 	note Dn4, 12
 	volume 80
@@ -1170,7 +1170,7 @@ song_16_track_2: @ Channel 3
 song_16_track_3: @ Channel 4
 	@ Bar 1
 	tempo 200
-	instrument 3
+	instrument inst_synthbass
 	volume 240
 	note Cn3, 12
 	rest 12
@@ -1760,7 +1760,7 @@ song_16_track_4: @ Channel 5
 	@ Bar 1
 	tempo 200
 	rest 25
-	instrument 11
+	instrument inst_synthpluck
 	pan 80
 	volume 180
 	note Gn4, 12
@@ -3026,7 +3026,7 @@ song_16_track_5: @ Channel 9
 song_16_track_6: @ Channel 6
 	@ Bar 1
 	tempo 200
-	instrument 0
+	instrument inst_percussion
 	volume 160
 	note Cn2, 24
 	rest 24
@@ -3414,7 +3414,7 @@ song_16_track_7: @ Channel 7
 	@ Bar 1
 	tempo 200
 	rest 1
-	instrument 7
+	instrument inst_electricpercussion
 	volume 70
 	note Gs2, 24
 	note Gs2, 24

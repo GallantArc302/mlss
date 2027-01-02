@@ -11,7 +11,7 @@
 song_37_track_1: @ Channel 2
 	@ Bar 1
 	tempo 176
-	instrument 22
+	instrument inst_accordion
 	pan 120
 	volume 140
 	tie An3, 12
@@ -271,7 +271,7 @@ song_37_track_1_loop:
 	note Fs4, 12
 	volume 120
 	rest 32
-	instrument 22
+	instrument inst_accordion
 	pan 120
 	volume 140
 	note Fs3, 6
@@ -535,7 +535,7 @@ song_37_track_1_loop:
 	note Bn4, 8
 	@ Bar 25
 	volume 120
-	instrument 10
+	instrument inst_organ
 	pan 140
 	volume 140
 	tie Cn4, 12
@@ -756,7 +756,7 @@ song_37_track_1_loop:
 	volume 60
 	note En4, 24
 	volume 140
-	instrument 22
+	instrument inst_accordion
 	pan 120
 	volume 140
 	note Gs3, 24
@@ -804,7 +804,7 @@ song_37_track_1_loop:
 song_37_track_2: @ Channel 3
 	@ Bar 1
 	tempo 176
-	instrument 26
+	instrument inst_harpsichord
 	volume 220
 	tie An1, 12
 	volume 80
@@ -1959,7 +1959,7 @@ song_37_track_2_loop:
 song_37_track_3: @ Channel 4
 	@ Bar 1
 	tempo 176
-	instrument 8
+	instrument inst_saxophone
 	pan 100
 	volume 80
 	rest 24
@@ -2811,7 +2811,7 @@ song_37_track_3_loop:
 	note Bn3, 4
 	@ Bar 25
 	volume 80
-	instrument 10
+	instrument inst_organ
 	pan 127
 	volume 120
 	tie An2, 12
@@ -3031,7 +3031,7 @@ song_37_track_3_loop:
 	note Cn5, 24
 	@ Bar 35
 	rest 24
-	instrument 8
+	instrument inst_saxophone
 	pan 100
 	volume 80
 	tie An3, 8
@@ -3109,7 +3109,7 @@ song_37_track_3_loop:
 song_37_track_4: @ Channel 5
 	@ Bar 1
 	tempo 176
-	instrument 0
+	instrument inst_percussion
 	pan 110
 	volume 80
 	note En2, 24
@@ -3598,7 +3598,7 @@ song_37_track_4_loop:
 song_37_track_5: @ Channel 6
 	@ Bar 1
 	tempo 176
-	instrument 0
+	instrument inst_percussion
 	pan 130
 	volume 80
 	rest 24
@@ -3800,7 +3800,7 @@ song_37_track_6_loop:
 	rest 192
 	@ Bar 9
 	rest 24
-	instrument 16
+	instrument inst_timpani
 	pan 127
 	volume 140
 	note En3, 48

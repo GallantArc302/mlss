@@ -12,7 +12,7 @@ song_39_track_1: @ Channel 2
 	@ Bar 1
 	tempo 126
 	rest 1
-	instrument 9
+	instrument inst_saxensemble
 	pan 110
 	volume 80
 	tie En5, 24
@@ -376,7 +376,7 @@ song_39_track_1_loop:
 song_39_track_2: @ Channel 3
 	@ Bar 1
 	tempo 126
-	instrument 9
+	instrument inst_saxensemble
 	pan 130
 	volume 80
 	tie Cn5, 24
@@ -422,7 +422,7 @@ song_39_track_2: @ Channel 3
 	@ Bar 5
 	volume 80
 song_39_track_2_loop:
-	instrument 9
+	instrument inst_saxensemble
 	pan 110
 	volume 80
 	tie Cn4, 8
@@ -651,7 +651,7 @@ song_39_track_2_loop:
 song_39_track_3: @ Channel 4
 	@ Bar 1
 	tempo 126
-	instrument 9
+	instrument inst_saxensemble
 	volume 140
 	tie Cn2, 132
 	volume 60
@@ -687,7 +687,7 @@ song_39_track_3: @ Channel 4
 	note Gn1, 24
 	@ Bar 5
 song_39_track_3_loop:
-	instrument 23
+	instrument inst_tuba
 	volume 180
 	tie Cn4, 16
 	volume 60
@@ -1036,7 +1036,7 @@ song_39_track_4: @ Channel 5
 	@ Bar 3
 	rest 192
 	@ Bar 4
-	instrument 0
+	instrument inst_percussion
 	volume 220
 	note Cn2, 48
 	note Cn2, 48
@@ -1130,7 +1130,7 @@ song_39_track_5: @ Channel 6
 	@ Bar 1
 	tempo 126
 	rest 1
-	instrument 0
+	instrument inst_percussion
 	pan 110
 	volume 100
 	note En2, 24
@@ -1463,7 +1463,7 @@ song_39_track_6: @ Channel 7
 	@ Bar 1
 	tempo 126
 	rest 1
-	instrument 0
+	instrument inst_percussion
 	pan 150
 	volume 100
 	note Dn3, 96

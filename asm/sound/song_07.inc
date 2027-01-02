@@ -385,7 +385,7 @@ song_07_track_2: @ Channel 1
 	tempo 182
 	volume 160
 	pan 128
-	instrument 39
+	instrument inst_synthbass_plucked
 	note Ds3, 22
 	rest 26
 	note Ds3, 22
@@ -1210,7 +1210,7 @@ song_07_track_6: @ Channel 5
 	@ Bar 1
 	tempo 182
 	pan 128
-	instrument 0
+	instrument inst_percussion
 	volume 120
 	note Cn2, 48
 	note Fn2, 24
@@ -1385,7 +1385,7 @@ song_07_track_7: @ Channel 6
 	@ Bar 1
 	tempo 182
 	pan 128
-	instrument 12
+	instrument inst_marimba
 	volume 100
 	rest 192
 	@ Bar 2
@@ -1692,7 +1692,7 @@ song_07_track_8: @ Channel 7
 	@ Bar 1
 	tempo 182
 	pan 68
-	instrument 0
+	instrument inst_percussion
 	volume 60
 	note Gs2, 12
 	rest 12

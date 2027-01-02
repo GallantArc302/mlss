@@ -8,7 +8,7 @@
 song_01_track_1: @ Channel 2
 	@ Bar 1
 	tempo 168
-	instrument 12
+	instrument inst_marimba
 	volume 150
 	note Fs4, 24
 	note Fs4, 24
@@ -64,7 +64,7 @@ song_01_track_1: @ Channel 2
 	rest 48
 	@ Bar 5
 song_01_track_1_loop:
-	instrument 12
+	instrument inst_marimba
 	note Dn5, 16
 	rest 32
 	note An4, 8
@@ -193,7 +193,7 @@ song_01_track_1_loop:
 	note Fs5, 8
 	note Gn5, 8
 	note Fs5, 32
-	instrument 12
+	instrument inst_marimba
 	note Cs6, 48
 	note Dn6, 48
 	@ Bar 19
@@ -225,7 +225,7 @@ song_01_track_1_loop:
 song_01_track_2: @ Channel 3
 	@ Bar 1
 	tempo 168
-	instrument 12
+	instrument inst_marimba
 	pan 200
 	volume 100
 	note Dn4, 25
@@ -282,7 +282,7 @@ song_01_track_2: @ Channel 3
 	rest 47
 	@ Bar 5
 song_01_track_2_loop:
-	instrument 12
+	instrument inst_marimba
 	rest 49
 	note Fs4, 8
 	rest 72
@@ -388,7 +388,7 @@ song_01_track_2_loop:
 	@ Bar 18
 	note En5, 48
 	note Dn5, 48
-	instrument 12
+	instrument inst_marimba
 	note An5, 48
 	note Bn5, 48
 	@ Bar 19
@@ -418,7 +418,7 @@ song_01_track_2_loop:
 song_01_track_3: @ Channel 4
 	@ Bar 1
 	tempo 168
-	instrument 12
+	instrument inst_marimba
 	volume 100
 	note Cn4, 24
 	note Cn4, 24
@@ -467,7 +467,7 @@ song_01_track_3: @ Channel 4
 	note Cs4, 24
 	volume 80
 	rest 48
-	instrument 39
+	instrument inst_synthbass_plucked
 	volume 180
 	note An2, 48
 	rest 48
@@ -546,7 +546,7 @@ song_01_track_3_loop:
 	note Dn4, 32
 	rest 16
 	@ Bar 13
-	instrument 39
+	instrument inst_synthbass_plucked
 	note Gn3, 96
 	note Gs3, 96
 	@ Bar 14
@@ -563,7 +563,7 @@ song_01_track_3_loop:
 	note Bn3, 96
 	note An3, 96
 	@ Bar 19
-	instrument 39
+	instrument inst_synthbass_plucked
 	note En3, 16
 	rest 32
 	note En4, 8
@@ -587,7 +587,7 @@ song_01_track_3_loop:
 song_01_track_4: @ Channel 5
 	@ Bar 1
 	tempo 168
-	instrument 0
+	instrument inst_percussion
 	volume 80
 	rest 192
 	@ Bar 2
@@ -669,7 +669,7 @@ song_01_track_4_loop:
 song_01_track_5: @ Channel 6
 	@ Bar 1
 	tempo 168
-	instrument 0
+	instrument inst_percussion
 	pan 60
 	volume 60
 	rest 192

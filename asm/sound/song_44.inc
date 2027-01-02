@@ -11,7 +11,7 @@
 song_44_track_1: @ Channel 2
 	@ Bar 1
 	tempo 126
-	instrument 35
+	instrument inst_organ_soft
 	pan 120
 	volume 140
 	note Cn4, 24
@@ -555,7 +555,7 @@ song_44_track_1_loop:
 song_44_track_2: @ Channel 3
 	@ Bar 1
 	tempo 126
-	instrument 3
+	instrument inst_synthbass
 	pan 100
 	volume 180
 	note Cn3, 24
@@ -640,7 +640,7 @@ song_44_track_2_loop:
 	note As2, 24
 	note Bn2, 24
 	@ Bar 10
-	instrument 31
+	instrument inst_guitarcut
 	pan 100
 	volume 120
 	note As3, 11
@@ -875,7 +875,7 @@ song_44_track_2_loop:
 	note Fs3, 3
 	rest 10
 	@ Bar 26
-	instrument 3
+	instrument inst_synthbass
 	pan 100
 	volume 180
 	note As2, 12
@@ -1032,7 +1032,7 @@ song_44_track_3: @ Channel 4
 	@ Bar 1
 	tempo 126
 	rest 4
-	instrument 35
+	instrument inst_organ_soft
 	pan 160
 	volume 80
 	note Cn2, 24
@@ -1064,7 +1064,7 @@ song_44_track_3: @ Channel 4
 	@ Bar 4
 song_44_track_3_loop:
 	rest 4
-	instrument 35
+	instrument inst_organ_soft
 	pan 160
 	volume 80
 	note Fs2, 24
@@ -1086,7 +1086,7 @@ song_44_track_3_loop:
 	note Fs2, 20
 	@ Bar 6
 	rest 1
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 80
 	volume 120
 	tie Fn4, 10
@@ -1170,7 +1170,7 @@ song_44_track_3_loop:
 	note Fn4, 8
 	volume 120
 	rest 71
-	instrument 1
+	instrument inst_piano
 	pan 130
 	volume 200
 	rest 24
@@ -1585,7 +1585,7 @@ song_44_track_3_loop:
 	@ Bar 28
 	rest 192
 	@ Bar 29
-	instrument 10
+	instrument inst_organ
 	pan 80
 	volume 100
 	note An3, 12
@@ -1632,7 +1632,7 @@ song_44_track_3_loop:
 	rest 24
 	@ Bar 32
 	rest 4
-	instrument 35
+	instrument inst_organ_soft
 	pan 160
 	volume 80
 	note Fs1, 24
@@ -1695,7 +1695,7 @@ song_44_track_4: @ Channel 5
 	@ Bar 1
 	tempo 126
 	rest 2
-	instrument 30
+	instrument inst_churchorgan
 	pan 120
 	volume 80
 	note Cn4, 24
@@ -1745,7 +1745,7 @@ song_44_track_4_loop:
 	note Bn3, 24
 	note Fs4, 22
 	@ Bar 6
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 150
 	volume 120
 	tie As4, 10
@@ -1826,7 +1826,7 @@ song_44_track_4_loop:
 	note As4, 8
 	volume 120
 	rest 72
-	instrument 0
+	instrument inst_percussion
 	pan 127
 	volume 220
 	rest 12
@@ -2194,7 +2194,7 @@ song_44_track_4_loop:
 	@ Bar 31
 	note Cn2, 24
 	rest 2
-	instrument 30
+	instrument inst_churchorgan
 	volume 80
 	note Ds4, 24
 	note Cs4, 24
@@ -2264,7 +2264,7 @@ song_44_track_5: @ Channel 6
 	@ Bar 1
 	tempo 126
 	rest 12
-	instrument 35
+	instrument inst_organ_soft
 	pan 150
 	volume 60
 	note Cn4, 24
@@ -2314,7 +2314,7 @@ song_44_track_5_loop:
 	note Bn3, 24
 	note Fs4, 12
 	@ Bar 6
-	instrument 1
+	instrument inst_piano
 	pan 60
 	volume 80
 	tie As5, 8
@@ -2581,7 +2581,7 @@ song_44_track_5_loop:
 	@ Bar 10
 	volume 80
 	rest 1
-	instrument 26
+	instrument inst_harpsichord
 	pan 124
 	volume 120
 	tie As1, 18
@@ -2991,7 +2991,7 @@ song_44_track_5_loop:
 	@ Bar 27
 	rest 192
 	@ Bar 28
-	instrument 1
+	instrument inst_piano
 	pan 60
 	volume 80
 	tie An5, 8
@@ -3188,7 +3188,7 @@ song_44_track_5_loop:
 	@ Bar 31
 	volume 80
 	rest 12
-	instrument 35
+	instrument inst_organ_soft
 	pan 150
 	volume 60
 	note As3, 24
@@ -3269,7 +3269,7 @@ song_44_track_6_loop:
 	rest 192
 	@ Bar 5
 	rest 168
-	instrument 0
+	instrument inst_percussion
 	volume 60
 	pan 250
 	note Gs2, 12
@@ -3365,7 +3365,7 @@ song_44_track_6_loop:
 	note Gs2, 12
 	@ Bar 10
 	rest 12
-	instrument 35
+	instrument inst_organ_soft
 	pan 150
 	volume 60
 	note As3, 12
@@ -3676,7 +3676,7 @@ song_44_track_6_loop:
 	@ Bar 27
 	rest 192
 	@ Bar 28
-	instrument 0
+	instrument inst_percussion
 	volume 60
 	pan 0
 	note Cn4, 12

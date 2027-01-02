@@ -11,7 +11,7 @@ song_04_track_1: @ Channel 2
 	tempo 200
 	rest 1
 	pan 130
-	instrument 12
+	instrument inst_marimba
 	volume 180
 	note En5, 24
 	note En5, 24
@@ -494,7 +494,7 @@ song_04_track_2: @ Channel 3
 	@ Bar 1
 	tempo 200
 	pan 220
-	instrument 12
+	instrument inst_marimba
 	volume 100
 	note Fs4, 24
 	note Fs4, 24
@@ -966,7 +966,7 @@ song_04_track_3: @ Channel 4
 	@ Bar 1
 	tempo 200
 	pan 128
-	instrument 39
+	instrument inst_synthbass_plucked
 	volume 180
 	note Dn3, 24
 	note Dn3, 24
@@ -1454,7 +1454,7 @@ song_04_track_3: @ Channel 4
 song_04_track_4: @ Channel 5
 	@ Bar 1
 	tempo 200
-	instrument 7
+	instrument inst_electricpercussion
 	volume 100
 	note Fn2, 24
 	note Fn2, 24
@@ -1951,7 +1951,7 @@ song_04_track_5: @ Channel 6
 	rest 192
 	@ Bar 2
 	rest 25
-	instrument 0
+	instrument inst_percussion
 	volume 40
 	note Gs2, 24
 	note Gs2, 24
@@ -2486,7 +2486,7 @@ song_04_track_6: @ Channel 7
 	tempo 200
 	rest 1
 	pan 60
-	instrument 12
+	instrument inst_marimba
 	volume 80
 	note Cn5, 24
 	note Cn5, 24

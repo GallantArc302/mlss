@@ -11,7 +11,7 @@
 song_48_track_1: @ Channel 2
 	@ Bar 1
 	tempo 90
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 120
 	volume 80
 	rest 24
@@ -85,7 +85,7 @@ song_48_track_1: @ Channel 2
 	rest 24
 	note As4, 24
 	rest 96
-	instrument 23
+	instrument inst_tuba
 	pan 140
 	volume 120
 	note As4, 12
@@ -179,7 +179,7 @@ song_48_track_1: @ Channel 2
 	rest 60
 	rest 120
 	@ Bar 15
-	instrument 9
+	instrument inst_saxensemble
 	pan 120
 	volume 10
 	tie Fn4, 6
@@ -209,7 +209,7 @@ song_48_track_1: @ Channel 2
 song_48_track_2: @ Channel 3
 	@ Bar 1
 	tempo 90
-	instrument 33
+	instrument inst_pickedbass
 	volume 200
 	tie As4, 10
 	volume 100
@@ -439,7 +439,7 @@ song_48_track_2: @ Channel 3
 	rest 48
 	rest 120
 	@ Bar 15
-	instrument 9
+	instrument inst_saxensemble
 	pan 150
 	volume 10
 	tie Cs4, 6
@@ -469,7 +469,7 @@ song_48_track_2: @ Channel 3
 song_48_track_3: @ Channel 4
 	@ Bar 1
 	tempo 90
-	instrument 7
+	instrument inst_electricpercussion
 	pan 60
 	volume 140
 	note Gs2, 24
@@ -723,7 +723,7 @@ song_48_track_3: @ Channel 4
 song_48_track_4: @ Channel 5
 	@ Bar 1
 	tempo 90
-	instrument 7
+	instrument inst_electricpercussion
 	volume 160
 	note Cn2, 48
 	volume 180
@@ -889,7 +889,7 @@ song_48_track_5: @ Channel 6
 	@ Bar 14
 	rest 120
 	@ Bar 15
-	instrument 9
+	instrument inst_saxensemble
 	pan 60
 	volume 10
 	tie As3, 6

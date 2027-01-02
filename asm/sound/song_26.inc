@@ -167,7 +167,7 @@ song_26_track_4: @ Channel 5
 	@ Bar 1
 	tempo 190
 	rest 24
-	instrument 23
+	instrument inst_tuba
 	pan 130
 	volume 140
 	note Cn5, 24
@@ -216,7 +216,7 @@ song_26_track_4: @ Channel 5
 song_26_track_5: @ Channel 6
 	@ Bar 1
 	tempo 190
-	instrument 16
+	instrument inst_timpani
 	volume 30
 	note Gn3, 6
 	volume 60
@@ -270,7 +270,7 @@ song_26_track_6: @ Channel 7
 	tempo 190
 	rest 24
 	rest 1
-	instrument 0
+	instrument inst_percussion
 	volume 120
 	note En2, 6
 	note En2, 6

@@ -961,7 +961,7 @@ song_47_track_4: @ Channel 3
 	tempo 116
 	rest 192
 	@ Bar 2
-	instrument 12
+	instrument inst_marimba
 	pan 150
 	volume 80
 	rest 74
@@ -1056,7 +1056,7 @@ song_47_track_5: @ Channel 4
 	tempo 116
 	rest 192
 	@ Bar 2
-	instrument 12
+	instrument inst_marimba
 	pan 80
 	volume 80
 	rest 72
@@ -1366,7 +1366,7 @@ song_47_track_7: @ Channel 6
 	@ Bar 4
 	rest 192
 	@ Bar 5
-	instrument 27
+	instrument inst_choir
 	volume 40
 	note As4, 192
 	@ Bar 6
@@ -1435,7 +1435,7 @@ song_47_track_8: @ Channel 7
 	@ Bar 4
 	rest 192
 	@ Bar 5
-	instrument 27
+	instrument inst_choir
 	volume 40
 	note Dn4, 192
 	@ Bar 6

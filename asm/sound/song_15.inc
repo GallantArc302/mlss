@@ -12,7 +12,7 @@ song_15_track_1: @ Channel 2
 	@ Bar 1
 	tempo 80
 	rest 1
-	instrument 26
+	instrument inst_harpsichord
 	pan 144
 	volume 140
 	note Dn4, 12
@@ -508,7 +508,7 @@ song_15_track_1: @ Channel 2
 song_15_track_2: @ Channel 3
 	@ Bar 1
 	tempo 80
-	instrument 26
+	instrument inst_harpsichord
 	volume 100
 	tie Dn2, 16
 	volume 40
@@ -754,7 +754,7 @@ song_15_track_3: @ Channel 4
 	rest 192
 	@ Bar 9
 	rest 12
-	instrument 26
+	instrument inst_harpsichord
 	pan 80
 	volume 140
 	tie An3, 8
@@ -1233,7 +1233,7 @@ song_15_track_4: @ Channel 5
 	@ Bar 1
 	tempo 80
 	rest 2
-	instrument 22
+	instrument inst_accordion
 	pan 160
 	volume 100
 	note An4, 192
@@ -1324,7 +1324,7 @@ song_15_track_5: @ Channel 6
 	@ Bar 1
 	tempo 80
 	rest 1
-	instrument 22
+	instrument inst_accordion
 	pan 60
 	volume 120
 	tie Dn4, 94
@@ -1458,7 +1458,7 @@ song_15_track_6: @ Channel 7
 	@ Bar 1
 	tempo 80
 	rest 48
-	instrument 0
+	instrument inst_percussion
 	volume 140
 	note En2, 12
 	volume 40

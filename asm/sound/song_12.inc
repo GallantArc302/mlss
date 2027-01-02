@@ -18,7 +18,7 @@ song_12_track_1_loop:
 	rest 190
 	rest 168
 	@ Bar 4
-	instrument 21
+	instrument inst_panflute
 	volume 100
 	note As4, 12
 	note Gn5, 12
@@ -341,7 +341,7 @@ song_12_track_2: @ Channel 3
 	@ Bar 1
 	tempo 110
 	pan 130
-	instrument 3
+	instrument inst_synthbass
 	volume 220
 	note As2, 36
 	note Fn3, 6
@@ -795,7 +795,7 @@ song_12_track_3: @ Channel 4
 	tempo 110
 	rest 1
 	pan 100
-	instrument 20
+	instrument inst_guitar
 	volume 120
 	note As2, 24
 	note Cn3, 12
@@ -1226,7 +1226,7 @@ song_12_track_4: @ Channel 5
 	tempo 110
 	rest 1
 	pan 60
-	instrument 12
+	instrument inst_marimba
 	volume 120
 	note Fn4, 12
 	volume 40
@@ -2151,7 +2151,7 @@ song_12_track_5: @ Channel 6
 	@ Bar 1
 	tempo 110
 	pan 240
-	instrument 12
+	instrument inst_marimba
 	volume 120
 	note Dn4, 12
 	volume 40
@@ -2907,7 +2907,7 @@ song_12_track_6: @ Channel 7
 	@ Bar 1
 	tempo 110
 	rest 1
-	instrument 0
+	instrument inst_percussion
 	volume 80
 	note Cn4, 12
 	volume 110

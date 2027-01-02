@@ -10,7 +10,7 @@
 song_23_track_1: @ Channel 2
 	@ Bar 1
 	tempo 145
-	instrument 24
+	instrument inst_pizzicato
 	pan 140
 	volume 140
 	note Cn4, 24
@@ -103,7 +103,7 @@ song_23_track_1: @ Channel 2
 	volume 60
 	note Dn3, 12
 	@ Bar 9
-	instrument 24
+	instrument inst_pizzicato
 	pan 140
 	volume 140
 	note Cn4, 12
@@ -276,7 +276,7 @@ song_23_track_2: @ Channel 3
 	@ Bar 1
 	tempo 145
 	rest 1
-	instrument 24
+	instrument inst_pizzicato
 	pan 90
 	volume 160
 	note Gn4, 24
@@ -351,7 +351,7 @@ song_23_track_2: @ Channel 3
 	note Dn5, 24
 	note En5, 24
 	@ Bar 7
-	instrument 15
+	instrument inst_strings
 	volume 140
 	note Dn5, 24
 	note Cn5, 24
@@ -368,7 +368,7 @@ song_23_track_2: @ Channel 3
 	volume 60
 	note Fs3, 12
 	@ Bar 9
-	instrument 24
+	instrument inst_pizzicato
 	volume 160
 	note Gn4, 24
 	volume 40
@@ -442,7 +442,7 @@ song_23_track_2: @ Channel 3
 	note Bn4, 24
 	note Cn5, 24
 	@ Bar 15
-	instrument 15
+	instrument inst_strings
 	volume 140
 	note Dn5, 24
 	note Cn5, 24
@@ -485,7 +485,7 @@ song_23_track_2: @ Channel 3
 	rest 180
 	@ Bar 18
 	rest 48
-	instrument 24
+	instrument inst_pizzicato
 	volume 160
 	note En4, 24
 	note Gn4, 24
@@ -555,7 +555,7 @@ song_23_track_2: @ Channel 3
 	note En4, 24
 	note Cn4, 24
 	@ Bar 24
-	instrument 15
+	instrument inst_strings
 	volume 140
 	note Dn4, 192
 	@ Bar 25
@@ -571,7 +571,7 @@ song_23_track_2: @ Channel 3
 	volume 30
 	note Bn3, 12
 	rest 24
-	instrument 24
+	instrument inst_pizzicato
 	volume 160
 	note En4, 24
 	note Gn4, 24
@@ -641,7 +641,7 @@ song_23_track_2: @ Channel 3
 	note En4, 24
 	note Cn4, 24
 	@ Bar 34
-	instrument 15
+	instrument inst_strings
 	volume 140
 	note Dn4, 192
 	@ Bar 35
@@ -679,7 +679,7 @@ song_23_track_2: @ Channel 3
 	volume 20
 	note Cn5, 12
 	rest 108
-	instrument 24
+	instrument inst_pizzicato
 	volume 160
 	note Gn4, 24
 	note Gn4, 24
@@ -690,7 +690,7 @@ song_23_track_2: @ Channel 3
 song_23_track_3: @ Channel 4
 	@ Bar 1
 	tempo 145
-	instrument 24
+	instrument inst_pizzicato
 	pan 140
 	volume 180
 	note En4, 24
@@ -782,7 +782,7 @@ song_23_track_3: @ Channel 4
 	volume 60
 	note An2, 12
 	@ Bar 9
-	instrument 24
+	instrument inst_pizzicato
 	volume 180
 	note En4, 24
 	volume 60
@@ -856,7 +856,7 @@ song_23_track_3: @ Channel 4
 	note Fs4, 24
 	note Fs4, 24
 	@ Bar 15
-	instrument 15
+	instrument inst_strings
 	volume 160
 	note An4, 72
 	tie Fs4, 48
@@ -905,7 +905,7 @@ song_23_track_3: @ Channel 4
 	rest 180
 	@ Bar 18
 	rest 48
-	instrument 24
+	instrument inst_pizzicato
 	volume 180
 	note Cn4, 24
 	note En4, 24
@@ -975,7 +975,7 @@ song_23_track_3: @ Channel 4
 	note Cn4, 24
 	note An3, 24
 	@ Bar 24
-	instrument 15
+	instrument inst_strings
 	volume 160
 	note An3, 192
 	@ Bar 25
@@ -991,7 +991,7 @@ song_23_track_3: @ Channel 4
 	volume 30
 	note Gn3, 12
 	rest 24
-	instrument 24
+	instrument inst_pizzicato
 	volume 180
 	note Cn4, 24
 	note En4, 24
@@ -1061,7 +1061,7 @@ song_23_track_3: @ Channel 4
 	note Cn4, 24
 	note An3, 24
 	@ Bar 34
-	instrument 15
+	instrument inst_strings
 	volume 160
 	note An3, 192
 	@ Bar 35
@@ -1099,7 +1099,7 @@ song_23_track_3: @ Channel 4
 	volume 20
 	note En4, 12
 	rest 108
-	instrument 24
+	instrument inst_pizzicato
 	volume 180
 	note Gn4, 24
 	note Fs4, 24
@@ -1110,7 +1110,7 @@ song_23_track_3: @ Channel 4
 song_23_track_4: @ Channel 5
 	@ Bar 1
 	tempo 145
-	instrument 25
+	instrument inst_octavepizzicato
 	pan 100
 	volume 180
 	note Cn4, 24
@@ -1202,7 +1202,7 @@ song_23_track_4: @ Channel 5
 	volume 220
 	note Dn3, 120
 	@ Bar 9
-	instrument 25
+	instrument inst_octavepizzicato
 	volume 180
 	note Cn4, 24
 	rest 168
@@ -1355,7 +1355,7 @@ song_23_track_4: @ Channel 5
 	note Cs3, 24
 	note Cn3, 24
 	@ Bar 37
-	instrument 25
+	instrument inst_octavepizzicato
 	volume 180
 	rest 120
 	note Cn3, 24
@@ -1372,7 +1372,7 @@ song_23_track_5: @ Channel 6
 	rest 192
 	@ Bar 2
 	rest 121
-	instrument 5
+	instrument inst_celesta
 	pan 80
 	volume 100
 	note Cn6, 12

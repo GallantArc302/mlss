@@ -12,7 +12,7 @@
 song_40_track_1: @ Channel 2
 	@ Bar 1
 	tempo 123
-	instrument 33
+	instrument inst_pickedbass
 	volume 200
 	tie En3, 96
 	volume 140
@@ -678,7 +678,7 @@ song_40_track_2: @ Channel 3
 	@ Bar 1
 	tempo 123
 	rest 4
-	instrument 34
+	instrument inst_guitar_softer
 	pan 80
 	volume 120
 	note En4, 192
@@ -890,7 +890,7 @@ song_40_track_2: @ Channel 3
 song_40_track_3: @ Channel 1
 	@ Bar 1
 	tempo 123
-	instrument 34
+	instrument inst_guitar_softer
 	pan 120
 	volume 120
 	note Bn3, 192
@@ -1127,7 +1127,7 @@ song_40_track_3: @ Channel 1
 song_40_track_4: @ Channel 5
 	@ Bar 1
 	tempo 123
-	instrument 1
+	instrument inst_piano
 	pan 100
 	volume 120
 	tie Gs4, 80
@@ -2244,7 +2244,7 @@ song_40_track_4: @ Channel 5
 	note Gs4, 16
 	@ Bar 67
 	volume 120
-	instrument 34
+	instrument inst_guitar_softer
 	pan 160
 	volume 120
 	note Cs4, 96
@@ -2257,7 +2257,7 @@ song_40_track_4: @ Channel 5
 	@ Bar 70
 	note En4, 192
 	@ Bar 71
-	instrument 1
+	instrument inst_piano
 	pan 130
 	volume 120
 	tie En4, 32
@@ -2459,7 +2459,7 @@ song_40_track_5: @ Channel 6
 	@ Bar 1
 	tempo 123
 	rest 8
-	instrument 34
+	instrument inst_guitar_softer
 	pan 60
 	volume 120
 	note Gs4, 192
@@ -2496,7 +2496,7 @@ song_40_track_5: @ Channel 6
 	@ Bar 15
 	rest 192
 	@ Bar 16
-	instrument 0
+	instrument inst_percussion
 	pan 127
 	volume 180
 	rest 48
@@ -2888,7 +2888,7 @@ song_40_track_5: @ Channel 6
 song_40_track_6: @ Channel 7
 	@ Bar 1
 	tempo 123
-	instrument 0
+	instrument inst_percussion
 	pan 140
 	volume 80
 	note Gs2, 32
@@ -3213,7 +3213,7 @@ song_40_track_7: @ Channel 4
 	@ Bar 1
 	tempo 123
 	rest 1
-	instrument 32
+	instrument inst_flute1
 	bend_range 90
 	volume 100
 	rest 192

@@ -8,7 +8,7 @@
 song_02_track_1: @ Channel 2
 	@ Bar 1
 	tempo 138
-	instrument 13
+	instrument inst_brass
 	volume 60
 	note Gs4, 8
 	rest 16
@@ -86,7 +86,7 @@ song_02_track_1: @ Channel 2
 	note Ds5, 8
 	rest 16
 	@ Bar 5
-	instrument 6
+	instrument inst_frenchhorn
 	volume 180
 	note Cs3, 12
 	note Gs3, 10
@@ -99,7 +99,7 @@ song_02_track_1: @ Channel 2
 	rest 2
 	note Bn3, 14
 	rest 34
-	instrument 13
+	instrument inst_brass
 	volume 60
 	note Bn4, 8
 	rest 16
@@ -108,7 +108,7 @@ song_02_track_1: @ Channel 2
 	note As4, 8
 	rest 16
 	@ Bar 6
-	instrument 6
+	instrument inst_frenchhorn
 	volume 180
 	note Cs3, 12
 	note Gs3, 10
@@ -121,7 +121,7 @@ song_02_track_1: @ Channel 2
 	rest 2
 	note Bn3, 14
 	rest 10
-	instrument 13
+	instrument inst_brass
 	volume 60
 	note Bn4, 8
 	rest 16
@@ -132,7 +132,7 @@ song_02_track_1: @ Channel 2
 	note Ds5, 8
 	rest 16
 	@ Bar 7
-	instrument 6
+	instrument inst_frenchhorn
 	volume 180
 	note Cs3, 12
 	note Gs3, 10
@@ -160,7 +160,7 @@ song_02_track_1: @ Channel 2
 	rest 2
 	note Cs3, 60
 	rest 12
-	instrument 13
+	instrument inst_brass
 	volume 60
 	note Bn4, 8
 	rest 16
@@ -248,7 +248,7 @@ song_02_track_1_loop:
 	note Ds5, 8
 	rest 16
 	@ Bar 13
-	instrument 6
+	instrument inst_frenchhorn
 	volume 180
 	note Cs3, 12
 	note Gs3, 10
@@ -261,7 +261,7 @@ song_02_track_1_loop:
 	rest 2
 	note Bn3, 14
 	rest 34
-	instrument 13
+	instrument inst_brass
 	volume 60
 	note Bn4, 8
 	rest 16
@@ -270,7 +270,7 @@ song_02_track_1_loop:
 	note As4, 8
 	rest 16
 	@ Bar 14
-	instrument 6
+	instrument inst_frenchhorn
 	volume 180
 	note Cs3, 12
 	note Gs3, 10
@@ -283,7 +283,7 @@ song_02_track_1_loop:
 	rest 2
 	note Bn3, 14
 	rest 10
-	instrument 13
+	instrument inst_brass
 	volume 60
 	note Bn4, 8
 	rest 16
@@ -294,7 +294,7 @@ song_02_track_1_loop:
 	note Ds5, 8
 	rest 16
 	@ Bar 15
-	instrument 6
+	instrument inst_frenchhorn
 	volume 180
 	note Cs3, 12
 	note Gs3, 10
@@ -322,7 +322,7 @@ song_02_track_1_loop:
 	rest 2
 	note Fn4, 60
 	rest 12
-	instrument 13
+	instrument inst_brass
 	volume 60
 	note Bn4, 8
 	rest 16
@@ -333,7 +333,7 @@ song_02_track_1_loop:
 	note Ds5, 8
 	rest 16
 	@ Bar 17
-	instrument 12
+	instrument inst_marimba
 	volume 180
 	note Gs4, 8
 	rest 16
@@ -411,7 +411,7 @@ song_02_track_1_loop:
 	note Ds5, 8
 	rest 16
 	@ Bar 21
-	instrument 6
+	instrument inst_frenchhorn
 	volume 180
 	note Cs3, 12
 	note Gs3, 10
@@ -424,7 +424,7 @@ song_02_track_1_loop:
 	rest 2
 	note Bn3, 14
 	rest 34
-	instrument 13
+	instrument inst_brass
 	volume 60
 	note Bn4, 8
 	rest 16
@@ -433,7 +433,7 @@ song_02_track_1_loop:
 	note As4, 8
 	rest 16
 	@ Bar 22
-	instrument 6
+	instrument inst_frenchhorn
 	volume 180
 	note Cs3, 12
 	note Gs3, 10
@@ -446,7 +446,7 @@ song_02_track_1_loop:
 	rest 2
 	note Bn3, 14
 	rest 10
-	instrument 13
+	instrument inst_brass
 	volume 60
 	note Bn4, 8
 	rest 16
@@ -457,7 +457,7 @@ song_02_track_1_loop:
 	note Ds5, 8
 	rest 16
 	@ Bar 23
-	instrument 6
+	instrument inst_frenchhorn
 	volume 180
 	note Cs3, 12
 	note Gs3, 10
@@ -485,7 +485,7 @@ song_02_track_1_loop:
 	rest 2
 	note Cs3, 60
 	rest 12
-	instrument 13
+	instrument inst_brass
 	volume 60
 	note Bn4, 8
 	rest 16
@@ -501,7 +501,7 @@ song_02_track_1_loop:
 song_02_track_2: @ Channel 3
 	@ Bar 1
 	tempo 138
-	instrument 13
+	instrument inst_brass
 	pan 240
 	volume 80
 	note Fn4, 9
@@ -580,7 +580,7 @@ song_02_track_2: @ Channel 3
 	note Fs4, 8
 	rest 16
 	@ Bar 5
-	instrument 6
+	instrument inst_frenchhorn
 	pan 15
 	volume 140
 	note Gs3, 12
@@ -594,7 +594,7 @@ song_02_track_2: @ Channel 3
 	rest 2
 	note Gs4, 14
 	rest 34
-	instrument 13
+	instrument inst_brass
 	pan 240
 	volume 80
 	note Fs4, 8
@@ -604,7 +604,7 @@ song_02_track_2: @ Channel 3
 	note Fs4, 8
 	rest 16
 	@ Bar 6
-	instrument 6
+	instrument inst_frenchhorn
 	pan 15
 	volume 140
 	note Gs3, 12
@@ -618,7 +618,7 @@ song_02_track_2: @ Channel 3
 	rest 2
 	note Gs4, 14
 	rest 10
-	instrument 13
+	instrument inst_brass
 	pan 240
 	volume 80
 	note Fs4, 8
@@ -630,7 +630,7 @@ song_02_track_2: @ Channel 3
 	note Fs4, 8
 	rest 16
 	@ Bar 7
-	instrument 6
+	instrument inst_frenchhorn
 	pan 15
 	volume 140
 	note Gs3, 12
@@ -659,7 +659,7 @@ song_02_track_2: @ Channel 3
 	rest 2
 	note Gs3, 60
 	rest 12
-	instrument 13
+	instrument inst_brass
 	pan 240
 	volume 80
 	note Fs4, 8
@@ -748,7 +748,7 @@ song_02_track_2_loop:
 	note Fs4, 8
 	rest 16
 	@ Bar 13
-	instrument 6
+	instrument inst_frenchhorn
 	pan 15
 	volume 140
 	note Gs3, 12
@@ -762,7 +762,7 @@ song_02_track_2_loop:
 	rest 2
 	note Gs4, 14
 	rest 34
-	instrument 13
+	instrument inst_brass
 	pan 240
 	volume 80
 	note Fs4, 8
@@ -772,7 +772,7 @@ song_02_track_2_loop:
 	note Fs4, 8
 	rest 16
 	@ Bar 14
-	instrument 6
+	instrument inst_frenchhorn
 	pan 15
 	volume 140
 	note Gs3, 12
@@ -786,7 +786,7 @@ song_02_track_2_loop:
 	rest 2
 	note Gs4, 14
 	rest 10
-	instrument 13
+	instrument inst_brass
 	pan 240
 	volume 80
 	note Fs4, 8
@@ -798,7 +798,7 @@ song_02_track_2_loop:
 	note Fs4, 8
 	rest 16
 	@ Bar 15
-	instrument 6
+	instrument inst_frenchhorn
 	pan 15
 	volume 140
 	note Gs3, 12
@@ -827,7 +827,7 @@ song_02_track_2_loop:
 	rest 2
 	note Cs5, 60
 	rest 12
-	instrument 13
+	instrument inst_brass
 	pan 240
 	volume 80
 	note Fs4, 8
@@ -839,7 +839,7 @@ song_02_track_2_loop:
 	note Fs4, 8
 	rest 16
 	@ Bar 17
-	instrument 12
+	instrument inst_marimba
 	pan 200
 	volume 140
 	note Fn4, 8
@@ -918,7 +918,7 @@ song_02_track_2_loop:
 	note Fs4, 8
 	rest 16
 	@ Bar 21
-	instrument 6
+	instrument inst_frenchhorn
 	pan 15
 	volume 140
 	note Gs3, 12
@@ -932,7 +932,7 @@ song_02_track_2_loop:
 	rest 2
 	note Gs4, 14
 	rest 34
-	instrument 13
+	instrument inst_brass
 	pan 240
 	volume 80
 	note Fs4, 8
@@ -942,7 +942,7 @@ song_02_track_2_loop:
 	note Fs4, 8
 	rest 16
 	@ Bar 22
-	instrument 6
+	instrument inst_frenchhorn
 	pan 15
 	volume 140
 	note Gs3, 12
@@ -956,7 +956,7 @@ song_02_track_2_loop:
 	rest 2
 	note Gs4, 14
 	rest 10
-	instrument 13
+	instrument inst_brass
 	pan 240
 	volume 80
 	note Fs4, 8
@@ -968,7 +968,7 @@ song_02_track_2_loop:
 	note Fs4, 8
 	rest 16
 	@ Bar 23
-	instrument 6
+	instrument inst_frenchhorn
 	pan 15
 	volume 140
 	note Gs3, 12
@@ -997,7 +997,7 @@ song_02_track_2_loop:
 	rest 2
 	note Gs3, 60
 	rest 12
-	instrument 13
+	instrument inst_brass
 	pan 240
 	volume 80
 	note Fs4, 8
@@ -1014,7 +1014,7 @@ song_02_track_2_loop:
 song_02_track_3: @ Channel 4
 	@ Bar 1
 	tempo 138
-	instrument 38
+	instrument inst_deepsynthbass
 	volume 180
 	note Cs5, 36
 	note Cs4, 36
@@ -1142,7 +1142,7 @@ song_02_track_3_loop:
 song_02_track_4: @ Channel 5
 	@ Bar 1
 	tempo 138
-	instrument 7
+	instrument inst_electricpercussion
 	volume 40
 	note Cn2, 48
 	note Cn2, 48
@@ -1754,7 +1754,7 @@ song_02_track_4_loop:
 song_02_track_5: @ Channel 6
 	@ Bar 1
 	tempo 138
-	instrument 7
+	instrument inst_electricpercussion
 	pan 80
 	volume 80
 	note En4, 9

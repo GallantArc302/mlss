@@ -12,7 +12,7 @@ song_19_track_1: @ Channel 2
 	@ Bar 1
 	tempo 60
 	rest 1
-	instrument 15
+	instrument inst_strings
 	pan 80
 	volume 20
 	tie Gn4, 24
@@ -71,7 +71,7 @@ song_19_track_1: @ Channel 2
 song_19_track_2: @ Channel 3
 	@ Bar 1
 	tempo 60
-	instrument 15
+	instrument inst_strings
 	pan 160
 	volume 40
 	tie Gn3, 24

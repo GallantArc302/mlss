@@ -14,7 +14,7 @@ song_08_track_1: @ Channel 2
 	rest 192
 	@ Bar 2
 	pan 100
-	instrument 19
+	instrument inst_clarinet
 	volume 180
 	rest 192
 	@ Bar 3
@@ -452,14 +452,14 @@ song_08_track_2: @ Channel 3
 	@ Bar 1
 	tempo 108
 	rest 144
-	instrument 0
+	instrument inst_percussion
 	volume 60
 	note Cn3, 48
 	@ Bar 2
 	rest 144
 	note Cn3, 48
 	@ Bar 3
-	instrument 23
+	instrument inst_tuba
 song_08_track_2_loop:
 	volume 240
 	note Cs4, 12
@@ -644,7 +644,7 @@ song_08_track_3_loop:
 	rest 192
 	@ Bar 11
 	pan 180
-	instrument 22
+	instrument inst_accordion
 	volume 40
 	tie Gs5, 28
 	volume 20
@@ -788,7 +788,7 @@ song_08_track_4: @ Channel 5
 	tempo 108
 	rest 2
 	pan 254
-	instrument 7
+	instrument inst_electricpercussion
 	volume 60
 	note En2, 24
 	note En2, 24
@@ -831,7 +831,7 @@ song_08_track_4: @ Channel 5
 	volume 40
 	note En2, 2
 	@ Bar 3
-	instrument 12
+	instrument inst_marimba
 	volume 240
 song_08_track_4_loop:
 	rest 50
@@ -1268,14 +1268,14 @@ song_08_track_5: @ Channel 6
 	tempo 108
 	rest 144
 	pan 8
-	instrument 0
+	instrument inst_percussion
 	volume 120
 	note Dn3, 48
 	@ Bar 2
 	rest 144
 	note Dn3, 48
 	@ Bar 3
-	instrument 12
+	instrument inst_marimba
 song_08_track_5_loop:
 	volume 200
 	rest 49
@@ -1710,7 +1710,7 @@ song_08_track_5_loop:
 song_08_track_6: @ Channel 7
 	@ Bar 1
 	tempo 108
-	instrument 7
+	instrument inst_electricpercussion
 	volume 100
 	note En2, 24
 	note En2, 24

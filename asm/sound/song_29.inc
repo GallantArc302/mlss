@@ -17,7 +17,7 @@ song_29_track_1_loop:
 	rest 192
 	@ Bar 3
 	rest 25
-	instrument 10
+	instrument inst_organ
 	pan 110
 	volume 140
 	note Fn5, 12
@@ -225,7 +225,7 @@ song_29_track_2: @ Channel 3
 	@ Bar 1
 	tempo 80
 	rest 25
-	instrument 10
+	instrument inst_organ
 	pan 140
 	volume 160
 	note Fn4, 12
@@ -516,7 +516,7 @@ song_29_track_2_loop:
 song_29_track_3: @ Channel 4
 	@ Bar 1
 	tempo 80
-	instrument 10
+	instrument inst_organ
 	pan 160
 	volume 180
 	tie Fn3, 24
@@ -696,7 +696,7 @@ song_29_track_3_loop:
 song_29_track_4: @ Channel 5
 	@ Bar 1
 	tempo 80
-	instrument 10
+	instrument inst_organ
 	volume 220
 	tie Fn2, 23
 	volume 120
@@ -895,7 +895,7 @@ song_29_track_5_loop:
 	rest 192
 	@ Bar 3
 	rest 26
-	instrument 30
+	instrument inst_churchorgan
 	pan 180
 	volume 80
 	note Fn5, 12
@@ -1103,7 +1103,7 @@ song_29_track_6: @ Channel 7
 	@ Bar 1
 	tempo 80
 	rest 26
-	instrument 30
+	instrument inst_churchorgan
 	pan 40
 	volume 80
 	note Fn4, 12

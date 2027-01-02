@@ -15,7 +15,7 @@ song_24_track_1: @ Channel 2
 	rest 168
 	@ Bar 2
 	tempo 108
-	instrument 25
+	instrument inst_octavepizzicato
 	volume 230
 	tie Fn3, 32
 	volume 100
@@ -987,7 +987,7 @@ song_24_track_2_loop:
 	tie Fn2, 168
 	note Fn2, 168
 	@ Bar 23
-	instrument 27
+	instrument inst_choir
 	pan 80
 	volume 40
 	tie Fn4, 21
@@ -1021,7 +1021,7 @@ song_24_track_3: @ Channel 4
 	rest 168
 	rest 156
 	@ Bar 2
-	instrument 16
+	instrument inst_timpani
 	pan 140
 	volume 180
 	note Fn3, 4
@@ -1044,7 +1044,7 @@ song_24_track_3_loop:
 	rest 1
 	note Fn2, 24
 	rest 48
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 80
 	volume 120
 	tie Gs4, 4
@@ -1084,7 +1084,7 @@ song_24_track_3_loop:
 	tie Gs4, 4
 	volume 40
 	note Gs4, 8
-	instrument 16
+	instrument inst_timpani
 	pan 140
 	volume 180
 	note Fn3, 8
@@ -1093,7 +1093,7 @@ song_24_track_3_loop:
 	@ Bar 8
 	note Fn2, 24
 	rest 48
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 80
 	volume 120
 	tie Gs4, 4
@@ -1133,7 +1133,7 @@ song_24_track_3_loop:
 	tie Gs4, 4
 	volume 40
 	note Gs4, 8
-	instrument 16
+	instrument inst_timpani
 	pan 140
 	volume 180
 	note Fn3, 8
@@ -1164,7 +1164,7 @@ song_24_track_3_loop:
 	volume 40
 	note Cn2, 12
 	rest 48
-	instrument 16
+	instrument inst_timpani
 	pan 140
 	volume 180
 	note Fn3, 8
@@ -1195,7 +1195,7 @@ song_24_track_3_loop:
 	note Cn2, 12
 	rest 48
 	@ Bar 13
-	instrument 16
+	instrument inst_timpani
 	pan 140
 	volume 180
 	note Fn3, 8
@@ -1203,7 +1203,7 @@ song_24_track_3_loop:
 	note Fn3, 8
 	note Fn2, 24
 	rest 48
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 80
 	volume 120
 	tie Gs4, 4
@@ -1243,7 +1243,7 @@ song_24_track_3_loop:
 	tie Gs4, 4
 	volume 40
 	note Gs4, 8
-	instrument 16
+	instrument inst_timpani
 	pan 100
 	volume 120
 	note Fn3, 8
@@ -1252,7 +1252,7 @@ song_24_track_3_loop:
 	@ Bar 15
 	note Fn2, 24
 	rest 48
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 80
 	volume 120
 	note Gs4, 4
@@ -1285,7 +1285,7 @@ song_24_track_3_loop:
 	volume 40
 	note Gs4, 8
 	volume 120
-	instrument 16
+	instrument inst_timpani
 	pan 140
 	volume 180
 	note Fn3, 8
@@ -1294,7 +1294,7 @@ song_24_track_3_loop:
 	note Ds2, 24
 	rest 48
 	@ Bar 17
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 80
 	volume 120
 	tie Gn4, 4
@@ -1334,7 +1334,7 @@ song_24_track_3_loop:
 	tie Gn4, 4
 	volume 40
 	note Gn4, 8
-	instrument 16
+	instrument inst_timpani
 	pan 140
 	volume 180
 	note Ds3, 8
@@ -1342,7 +1342,7 @@ song_24_track_3_loop:
 	note Ds3, 8
 	note Fn2, 24
 	rest 48
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 80
 	volume 120
 	tie Gs4, 4
@@ -1383,7 +1383,7 @@ song_24_track_3_loop:
 	tie Gs4, 4
 	volume 40
 	note Gs4, 8
-	instrument 16
+	instrument inst_timpani
 	pan 140
 	volume 180
 	note Fn3, 8
@@ -1393,7 +1393,7 @@ song_24_track_3_loop:
 	rest 12
 	note Fn2, 24
 	rest 12
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 80
 	volume 120
 	tie Gs4, 4
@@ -1422,7 +1422,7 @@ song_24_track_3_loop:
 	note Fn2, 12
 	note Cn2, 24
 	rest 48
-	instrument 16
+	instrument inst_timpani
 	pan 140
 	volume 180
 	note Fn3, 8
@@ -1433,7 +1433,7 @@ song_24_track_3_loop:
 	rest 12
 	note Fn2, 24
 	rest 12
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 80
 	volume 120
 	tie Gs4, 4
@@ -1461,7 +1461,7 @@ song_24_track_3_loop:
 	note Fn2, 12
 	note Cn2, 24
 	rest 48
-	instrument 16
+	instrument inst_timpani
 	pan 140
 	volume 180
 	note Fn3, 8
@@ -1530,7 +1530,7 @@ song_24_track_4: @ Channel 5
 song_24_track_4_loop:
 	rest 1
 	rest 72
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 150
 	volume 120
 	tie Fn4, 4
@@ -1656,7 +1656,7 @@ song_24_track_4_loop:
 	rest 72
 	@ Bar 13
 	rest 72
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 150
 	volume 120
 	tie Fn4, 4
@@ -1851,7 +1851,7 @@ song_24_track_4_loop:
 	rest 72
 	@ Bar 22
 	rest 72
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 150
 	volume 120
 	note Fn4, 3
@@ -1973,7 +1973,7 @@ song_24_track_5: @ Channel 6
 	@ Bar 2
 	tempo 108
 	rest 1
-	instrument 7
+	instrument inst_electricpercussion
 	pan 130
 	volume 100
 	note Fn2, 24
@@ -2214,7 +2214,7 @@ song_24_track_6: @ Channel 7
 	@ Bar 2
 	tempo 108
 	rest 12
-	instrument 0
+	instrument inst_percussion
 	volume 180
 	note Cn2, 12
 	note Cn2, 12

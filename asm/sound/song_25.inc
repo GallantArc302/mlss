@@ -14,7 +14,7 @@ song_25_track_1: @ Channel 2
 	rest 192
 	@ Bar 2
 	rest 1
-	instrument 12
+	instrument inst_marimba
 	pan 100
 	volume 160
 	rest 136
@@ -29,7 +29,7 @@ song_25_track_1: @ Channel 2
 	@ Bar 3
 song_25_track_1_loop:
 	rest 1
-	instrument 1
+	instrument inst_piano
 	pan 100
 	volume 160
 	note Cn5, 16
@@ -202,7 +202,7 @@ song_25_track_1_loop:
 	note En5, 12
 	volume 80
 	note En5, 12
-	instrument 12
+	instrument inst_marimba
 	pan 140
 	volume 140
 	note Cn6, 8
@@ -216,7 +216,7 @@ song_25_track_1_loop:
 	note Cn6, 8
 	rest 32
 	@ Bar 9
-	instrument 1
+	instrument inst_piano
 	pan 140
 	volume 160
 	rest 24
@@ -260,7 +260,7 @@ song_25_track_1_loop:
 	volume 80
 	note Cn5, 8
 	rest 24
-	instrument 12
+	instrument inst_marimba
 	pan 140
 	volume 160
 	note En4, 6
@@ -272,7 +272,7 @@ song_25_track_1_loop:
 	note Cn5, 8
 	rest 32
 	@ Bar 11
-	instrument 1
+	instrument inst_piano
 	pan 140
 	volume 160
 	note Cn5, 16
@@ -322,7 +322,7 @@ song_25_track_1_loop:
 	volume 80
 	note En5, 8
 	rest 16
-	instrument 12
+	instrument inst_marimba
 	pan 140
 	volume 160
 	note Cn5, 8
@@ -337,7 +337,7 @@ song_25_track_1_loop:
 	rest 8
 	note En5, 8
 	@ Bar 13
-	instrument 1
+	instrument inst_piano
 	pan 140
 	volume 160
 	note Cn5, 16
@@ -392,7 +392,7 @@ song_25_track_1_loop:
 	volume 80
 	note Gn5, 8
 	rest 24
-	instrument 12
+	instrument inst_marimba
 	pan 140
 	volume 160
 	note Bn4, 6
@@ -411,7 +411,7 @@ song_25_track_2: @ Channel 3
 	tempo 78
 	rest 192
 	@ Bar 2
-	instrument 12
+	instrument inst_marimba
 	pan 100
 	rest 136
 	volume 140
@@ -425,7 +425,7 @@ song_25_track_2: @ Channel 3
 	rest 32
 	@ Bar 3
 song_25_track_2_loop:
-	instrument 1
+	instrument inst_piano
 	pan 100
 	volume 140
 	note Gn4, 16
@@ -617,7 +617,7 @@ song_25_track_2_loop:
 	note Cn5, 12
 	volume 60
 	note Cn5, 12
-	instrument 12
+	instrument inst_marimba
 	pan 100
 	volume 140
 	note Fn5, 8
@@ -631,7 +631,7 @@ song_25_track_2_loop:
 	note Fn5, 8
 	rest 32
 	@ Bar 9
-	instrument 1
+	instrument inst_piano
 	pan 100
 	volume 140
 	rest 24
@@ -680,7 +680,7 @@ song_25_track_2_loop:
 	volume 60
 	note En4, 8
 	rest 24
-	instrument 12
+	instrument inst_marimba
 	pan 100
 	volume 140
 	note Cn4, 6
@@ -692,7 +692,7 @@ song_25_track_2_loop:
 	note Gn4, 8
 	rest 32
 	@ Bar 11
-	instrument 1
+	instrument inst_piano
 	pan 100
 	volume 140
 	note Gs4, 16
@@ -741,7 +741,7 @@ song_25_track_2_loop:
 	volume 60
 	note Cn5, 8
 	rest 16
-	instrument 12
+	instrument inst_marimba
 	pan 100
 	volume 140
 	note Gn4, 8
@@ -756,7 +756,7 @@ song_25_track_2_loop:
 	rest 8
 	note Cn5, 8
 	@ Bar 13
-	instrument 1
+	instrument inst_piano
 	pan 100
 	volume 140
 	note Gs4, 16
@@ -810,7 +810,7 @@ song_25_track_2_loop:
 	volume 60
 	note Bn4, 8
 	rest 24
-	instrument 12
+	instrument inst_marimba
 	pan 100
 	volume 140
 	note Gn4, 6
@@ -828,7 +828,7 @@ song_25_track_2_loop:
 song_25_track_3: @ Channel 4
 	@ Bar 1
 	tempo 78
-	instrument 39
+	instrument inst_synthbass_plucked
 	volume 255
 	note Cn3, 16
 	volume 120
@@ -1287,7 +1287,7 @@ song_25_track_3_loop:
 song_25_track_4: @ Channel 5
 	@ Bar 1
 	tempo 78
-	instrument 22
+	instrument inst_accordion
 	pan 100
 	volume 70
 	tie Gn4, 12
@@ -2211,7 +2211,7 @@ song_25_track_6: @ Channel 6
 	@ Bar 1
 	tempo 78
 	rest 1
-	instrument 0
+	instrument inst_percussion
 	volume 160
 	note Cn2, 24
 	volume 100
@@ -2431,7 +2431,7 @@ song_25_track_6_loop:
 song_25_track_7: @ Channel 7
 	@ Bar 1
 	tempo 78
-	instrument 0
+	instrument inst_percussion
 	pan 140
 	volume 70
 	rest 24

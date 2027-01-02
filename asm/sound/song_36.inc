@@ -11,7 +11,7 @@
 song_36_track_1: @ Channel 2
 	@ Bar 1
 	tempo 186
-	instrument 9
+	instrument inst_saxensemble
 	pan 120
 	volume 120
 	tie Cn4, 20
@@ -387,7 +387,7 @@ song_36_track_1: @ Channel 2
 	@ Bar 17
 	volume 120
 	rest 1
-	instrument 1
+	instrument inst_piano
 	pan 100
 	volume 80
 	rest 96
@@ -557,7 +557,7 @@ song_36_track_1: @ Channel 2
 song_36_track_2: @ Channel 3
 	@ Bar 1
 	tempo 186
-	instrument 3
+	instrument inst_synthbass
 	volume 220
 	tie Cn3, 12
 	volume 80
@@ -1755,7 +1755,7 @@ song_36_track_3: @ Channel 4
 	tempo 186
 	rest 193
 	@ Bar 2
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 100
 	volume 120
 	rest 48
@@ -2200,7 +2200,7 @@ song_36_track_4: @ Channel 5
 	tempo 186
 	rest 192
 	@ Bar 2
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 150
 	volume 120
 	rest 48
@@ -2434,7 +2434,7 @@ song_36_track_4: @ Channel 5
 	@ Bar 17
 	volume 120
 	rest 96
-	instrument 1
+	instrument inst_piano
 	pan 120
 	volume 180
 	tie Cn4, 96
@@ -2597,7 +2597,7 @@ song_36_track_4: @ Channel 5
 	rest 192
 	@ Bar 34
 	rest 48
-	instrument 29
+	instrument inst_mutedtrumpet
 	pan 150
 	volume 120
 	tie Cs4, 8
@@ -2661,7 +2661,7 @@ song_36_track_4: @ Channel 5
 song_36_track_5: @ Channel 6
 	@ Bar 1
 	tempo 186
-	instrument 7
+	instrument inst_electricpercussion
 	volume 180
 	note Cn2, 24
 	rest 24
@@ -2993,7 +2993,7 @@ song_36_track_6: @ Channel 7
 	@ Bar 1
 	tempo 186
 	rest 49
-	instrument 0
+	instrument inst_percussion
 	pan 120
 	volume 80
 	note Dn4, 12

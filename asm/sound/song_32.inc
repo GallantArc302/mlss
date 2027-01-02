@@ -12,7 +12,7 @@ song_32_track_1: @ Channel 2
 	@ Bar 1
 	tempo 70
 	rest 1
-	instrument 30
+	instrument inst_churchorgan
 	pan 120
 	volume 140
 	note Gn4, 24
@@ -70,7 +70,7 @@ song_32_track_1: @ Channel 2
 song_32_track_2: @ Channel 3
 	@ Bar 1
 	tempo 70
-	instrument 30
+	instrument inst_churchorgan
 	pan 130
 	volume 120
 	tie As3, 144
@@ -124,7 +124,7 @@ song_32_track_3: @ Channel 4
 	@ Bar 1
 	tempo 70
 	rest 1
-	instrument 10
+	instrument inst_organ
 	pan 150
 	volume 120
 	tie An2, 144
@@ -157,7 +157,7 @@ song_32_track_3: @ Channel 4
 song_32_track_4: @ Channel 5
 	@ Bar 1
 	tempo 70
-	instrument 10
+	instrument inst_organ
 	pan 100
 	volume 180
 	tie An1, 144
@@ -191,7 +191,7 @@ song_32_track_5: @ Channel 6
 	@ Bar 1
 	tempo 70
 	rest 1
-	instrument 27
+	instrument inst_choir
 	pan 180
 	volume 70
 	tie As4, 144
@@ -224,7 +224,7 @@ song_32_track_5: @ Channel 6
 song_32_track_6: @ Channel 7
 	@ Bar 1
 	tempo 70
-	instrument 27
+	instrument inst_choir
 	pan 80
 	volume 70
 	tie Gn4, 144

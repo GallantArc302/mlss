@@ -21,7 +21,7 @@ song_21_track_1_loop:
 	rest 192
 	@ Bar 5
 	rest 1
-	instrument 9
+	instrument inst_saxensemble
 	pan 140
 	volume 80
 	note Cs4, 12
@@ -351,7 +351,7 @@ song_21_track_1_loop:
 song_21_track_2: @ Channel 3
 	@ Bar 1
 	tempo 112
-	instrument 38
+	instrument inst_deepsynthbass
 	volume 255
 	note Cs5, 96
 	rest 36
@@ -726,7 +726,7 @@ song_21_track_3: @ Channel 4
 	@ Bar 1
 	tempo 112
 	rest 1
-	instrument 14
+	instrument inst_steeldrum
 	pan 80
 	volume 110
 	note Fn3, 24
@@ -896,7 +896,7 @@ song_21_track_3_loop:
 song_21_track_4: @ Channel 5
 	@ Bar 1
 	tempo 112
-	instrument 14
+	instrument inst_steeldrum
 	pan 140
 	volume 110
 	note Cs3, 24
@@ -1065,7 +1065,7 @@ song_21_track_4_loop:
 song_21_track_5: @ Channel 6
 	@ Bar 1
 	tempo 112
-	instrument 7
+	instrument inst_electricpercussion
 	volume 80
 	note Cn4, 12
 	note Gn3, 12
@@ -1346,7 +1346,7 @@ song_21_track_5_loop:
 song_21_track_6: @ Channel 7
 	@ Bar 1
 	tempo 112
-	instrument 7
+	instrument inst_electricpercussion
 	volume 60
 	note Cn3, 6
 	rest 18

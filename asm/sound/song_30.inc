@@ -595,7 +595,7 @@ song_30_track_4: @ Channel 5
 	tempo 116
 	rest 192
 	@ Bar 2
-	instrument 12
+	instrument inst_marimba
 	pan 150
 	volume 80
 	rest 74
@@ -690,7 +690,7 @@ song_30_track_5: @ Channel 6
 	tempo 116
 	rest 192
 	@ Bar 2
-	instrument 12
+	instrument inst_marimba
 	pan 80
 	volume 80
 	rest 72

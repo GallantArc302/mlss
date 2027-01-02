@@ -12,7 +12,7 @@ song_41_track_1: @ Channel 2
 	@ Bar 1
 	tempo 132
 	rest 12
-	instrument 0
+	instrument inst_percussion
 	pan 130
 	volume 70
 	note En4, 12
@@ -84,7 +84,7 @@ song_41_track_1: @ Channel 2
 	rest 24
 	@ Bar 5
 song_41_track_1_loop:
-	instrument 24
+	instrument inst_pizzicato
 	pan 127
 	volume 140
 	note Fs5, 12
@@ -151,7 +151,7 @@ song_41_track_1_loop:
 	note Fs5, 12
 	volume 140
 	rest 48
-	instrument 12
+	instrument inst_marimba
 	pan 100
 	volume 100
 	note An3, 12
@@ -187,7 +187,7 @@ song_41_track_1_loop:
 	note Cs4, 12
 	note An3, 12
 	@ Bar 9
-	instrument 24
+	instrument inst_pizzicato
 	pan 127
 	volume 140
 	note Fs5, 12
@@ -254,7 +254,7 @@ song_41_track_1_loop:
 	note Fs5, 12
 	volume 140
 	rest 48
-	instrument 12
+	instrument inst_marimba
 	pan 100
 	volume 120
 	note An3, 12
@@ -290,7 +290,7 @@ song_41_track_1_loop:
 	note Cs4, 12
 	note An3, 12
 	@ Bar 13
-	instrument 24
+	instrument inst_pizzicato
 	pan 127
 	volume 140
 	note Bn4, 12
@@ -359,7 +359,7 @@ song_41_track_1_loop:
 	note Fs5, 12
 	volume 140
 	rest 48
-	instrument 12
+	instrument inst_marimba
 	pan 100
 	volume 120
 	note Bn3, 12
@@ -372,7 +372,7 @@ song_41_track_1_loop:
 	note Fs4, 12
 	note Bn4, 12
 	@ Bar 16
-	instrument 24
+	instrument inst_pizzicato
 	pan 127
 	volume 140
 	note Ds5, 12
@@ -389,7 +389,7 @@ song_41_track_1_loop:
 	note Cs5, 12
 	volume 40
 	note Cs5, 12
-	instrument 12
+	instrument inst_marimba
 	pan 100
 	volume 120
 	note As3, 12
@@ -400,7 +400,7 @@ song_41_track_1_loop:
 	note Cs4, 12
 	note As3, 12
 	@ Bar 17
-	instrument 24
+	instrument inst_pizzicato
 	pan 127
 	volume 140
 	note Bn4, 24
@@ -410,7 +410,7 @@ song_41_track_1_loop:
 	note Fs5, 12
 	volume 140
 	rest 48
-	instrument 12
+	instrument inst_marimba
 	pan 100
 	volume 120
 	note Bn3, 12
@@ -423,7 +423,7 @@ song_41_track_1_loop:
 	note Fs4, 12
 	note Bn4, 12
 	@ Bar 18
-	instrument 24
+	instrument inst_pizzicato
 	pan 127
 	volume 140
 	note Ds5, 12
@@ -441,7 +441,7 @@ song_41_track_1_loop:
 	volume 40
 	note Cs5, 12
 	volume 140
-	instrument 12
+	instrument inst_marimba
 	pan 100
 	volume 120
 	note As3, 12
@@ -507,7 +507,7 @@ song_41_track_1_loop:
 	rest 12
 	@ Bar 26
 	rest 132
-	instrument 0
+	instrument inst_percussion
 	pan 130
 	volume 40
 	note En4, 6
@@ -521,7 +521,7 @@ song_41_track_1_loop:
 song_41_track_2: @ Channel 3
 	@ Bar 1
 	tempo 132
-	instrument 10
+	instrument inst_organ
 	pan 130
 	volume 80
 	tie Bn3, 12
@@ -644,7 +644,7 @@ song_41_track_2: @ Channel 3
 	note Cs4, 24
 	@ Bar 5
 song_41_track_2_loop:
-	instrument 12
+	instrument inst_marimba
 	pan 150
 	volume 120
 	note Fs4, 12
@@ -1022,7 +1022,7 @@ song_41_track_2_loop:
 	note Cs4, 24
 	rest 12
 	@ Bar 26
-	instrument 10
+	instrument inst_organ
 	pan 130
 	volume 80
 	tie Cs4, 12
@@ -1054,7 +1054,7 @@ song_41_track_2_loop:
 song_41_track_3: @ Channel 4
 	@ Bar 1
 	tempo 132
-	instrument 38
+	instrument inst_deepsynthbass
 	volume 240
 	tie Bn3, 12
 	volume 100
@@ -1902,7 +1902,7 @@ song_41_track_4: @ Channel 5
 	@ Bar 1
 	tempo 132
 	rest 1
-	instrument 10
+	instrument inst_organ
 	pan 80
 	volume 120
 	tie Ds4, 12
@@ -2706,7 +2706,7 @@ song_41_track_4_loop:
 song_41_track_5: @ Channel 6
 	@ Bar 1
 	tempo 132
-	instrument 0
+	instrument inst_percussion
 	volume 180
 	note Cn2, 12
 	rest 12
@@ -3138,7 +3138,7 @@ song_41_track_6: @ Channel 7
 	@ Bar 1
 	tempo 132
 	rest 1
-	instrument 0
+	instrument inst_percussion
 	pan 120
 	volume 80
 	note Cn4, 12

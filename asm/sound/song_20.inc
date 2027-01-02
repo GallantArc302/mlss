@@ -754,7 +754,7 @@ song_20_track_4: @ Channel 5
 	@ Bar 1
 	tempo 80
 	rest 1
-	instrument 20
+	instrument inst_guitar
 	pan 80
 	volume 160
 	note Cn4, 12
@@ -1014,7 +1014,7 @@ song_20_track_4_loop:
 song_20_track_5: @ Channel 6
 	@ Bar 1
 	tempo 80
-	instrument 20
+	instrument inst_guitar
 	pan 160
 	volume 160
 	note Fs3, 12

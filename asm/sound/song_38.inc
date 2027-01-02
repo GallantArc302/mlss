@@ -17,7 +17,7 @@ song_38_track_1: @ Channel 2
 	@ Bar 3
 song_38_track_1_loop:
 	rest 49
-	instrument 10
+	instrument inst_organ
 	pan 100
 	volume 120
 	note Fn4, 48
@@ -197,7 +197,7 @@ song_38_track_2: @ Channel 3
 	@ Bar 3
 song_38_track_2_loop:
 	rest 48
-	instrument 10
+	instrument inst_organ
 	pan 150
 	volume 120
 	note As3, 48
@@ -361,7 +361,7 @@ song_38_track_2_loop:
 song_38_track_3: @ Channel 4
 	@ Bar 1
 	tempo 123
-	instrument 1
+	instrument inst_piano
 	pan 100
 	volume 120
 	tie Cn2, 10
@@ -495,7 +495,7 @@ song_38_track_3: @ Channel 4
 	@ Bar 3
 	volume 120
 song_38_track_3_loop:
-	instrument 1
+	instrument inst_piano
 	pan 100
 	volume 120
 	tie Cn2, 10
@@ -1798,7 +1798,7 @@ song_38_track_3_loop:
 	note Cs2, 2
 	@ Bar 23
 	volume 120
-	instrument 15
+	instrument inst_strings
 	pan 80
 	volume 160
 	tie Fn3, 192
@@ -1822,7 +1822,7 @@ song_38_track_3_loop:
 song_38_track_4: @ Channel 5
 	@ Bar 1
 	tempo 123
-	instrument 1
+	instrument inst_piano
 	pan 150
 	volume 120
 	tie Cn2, 10
@@ -1956,7 +1956,7 @@ song_38_track_4: @ Channel 5
 	@ Bar 3
 	volume 120
 song_38_track_4_loop:
-	instrument 1
+	instrument inst_piano
 	pan 140
 	volume 120
 	tie Cn2, 10
@@ -3283,7 +3283,7 @@ song_38_track_4_loop:
 song_38_track_5: @ Channel 6
 	@ Bar 1
 	tempo 123
-	instrument 7
+	instrument inst_electricpercussion
 	volume 180
 	note Cn2, 48
 	note Cn2, 48
@@ -3498,7 +3498,7 @@ song_38_track_6: @ Channel 7
 	@ Bar 1
 	tempo 123
 	rest 1
-	instrument 0
+	instrument inst_percussion
 	pan 127
 	volume 100
 	note Fn2, 12

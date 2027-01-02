@@ -12,7 +12,7 @@ song_05_track_1: @ Channel 2
 	@ Bar 1
 	tempo 120
 	rest 1
-	instrument 1
+	instrument inst_piano
 	volume 100
 	pan 192
 	note Cn5, 16
@@ -294,7 +294,7 @@ song_05_track_1_loop:
 song_05_track_2: @ Channel 3
 	@ Bar 1
 	tempo 120
-	instrument 1
+	instrument inst_piano
 	volume 100
 	pan 64
 	note An4, 12
@@ -560,7 +560,7 @@ song_05_track_3: @ Channel 4
 	@ Bar 1
 	tempo 120
 	rest 1
-	instrument 1
+	instrument inst_piano
 	volume 100
 	pan 192
 	note Fn4, 16
@@ -842,7 +842,7 @@ song_05_track_3_loop:
 song_05_track_4: @ Unused
 	@ Bar 1
 	tempo 120
-	instrument 1
+	instrument inst_piano
 	volume 100
 	pan 64
 	note Dn4, 12
@@ -1107,7 +1107,7 @@ song_05_track_4_loop:
 song_05_track_5: @ Channel 6
 	@ Bar 1
 	tempo 120
-	instrument 39
+	instrument inst_synthbass_plucked
 	volume 180
 	pan 128
 	note Dn4, 32
@@ -1506,7 +1506,7 @@ song_05_track_9: @ Channel 5
 	@ Bar 1
 	tempo 120
 	rest 24
-	instrument 7
+	instrument inst_electricpercussion
 	volume 100
 	note En4, 24
 	rest 24

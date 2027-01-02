@@ -15,7 +15,7 @@ song_14_track_1: @ Channel 2
 	rest 144
 	@ Bar 2
 	rest 12
-	instrument 22
+	instrument inst_accordion
 	pan 140
 	volume 160
 	note En3, 12
@@ -98,7 +98,7 @@ song_14_track_1_loop:
 	note An3, 14
 	volume 160
 	rest 12
-	instrument 12
+	instrument inst_marimba
 	pan 90
 	volume 200
 	note En3, 10
@@ -281,7 +281,7 @@ song_14_track_1_loop:
 	note An3, 12
 	volume 60
 	note An3, 12
-	instrument 22
+	instrument inst_accordion
 	pan 140
 	volume 160
 	note Gs3, 12
@@ -320,7 +320,7 @@ song_14_track_1_loop:
 	note Bn3, 12
 	note An3, 12
 	@ Bar 10
-	instrument 12
+	instrument inst_marimba
 	pan 90
 	volume 150
 	note Gs3, 3
@@ -397,7 +397,7 @@ song_14_track_1_loop:
 	note Bn3, 24
 	rest 24
 	rest 12
-	instrument 22
+	instrument inst_accordion
 	pan 140
 	volume 160
 	note En3, 12
@@ -422,7 +422,7 @@ song_14_track_2: @ Channel 3
 	@ Bar 1
 	tempo 56
 	rest 1
-	instrument 25
+	instrument inst_octavepizzicato
 	volume 250
 	tie An3, 13
 	volume 100
@@ -594,7 +594,7 @@ song_14_track_3: @ Channel 4
 	@ Bar 1
 	tempo 56
 	rest 23
-	instrument 15
+	instrument inst_strings
 	pan 80
 	volume 220
 	note Ds4, 24
@@ -796,7 +796,7 @@ song_14_track_4: @ Channel 5
 	@ Bar 1
 	tempo 56
 	rest 22
-	instrument 15
+	instrument inst_strings
 	pan 200
 	volume 200
 	note Bn3, 24
@@ -922,7 +922,7 @@ song_14_track_5: @ Channel 6
 	@ Bar 1
 	tempo 56
 	rest 25
-	instrument 0
+	instrument inst_percussion
 	pan 130
 	volume 80
 	note Gn3, 12
@@ -1212,7 +1212,7 @@ song_14_track_6: @ Channel 7
 	@ Bar 1
 	tempo 56
 	rest 24
-	instrument 0
+	instrument inst_percussion
 	pan 80
 	volume 20
 	note En4, 2

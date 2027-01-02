@@ -15,7 +15,7 @@ song_09_track_1: @ Channel 2
 	@ Bar 2
 	rest 96
 	pan 208
-	instrument 18
+	instrument inst_hornensemble
 	volume 180
 	note As4, 95
 	@ Bar 3
@@ -109,7 +109,7 @@ song_09_track_2: @ Channel 3
 	@ Bar 2
 	rest 96
 	pan 48
-	instrument 18
+	instrument inst_hornensemble
 	volume 120
 	note Fn4, 96
 	@ Bar 3
@@ -621,7 +621,7 @@ song_09_track_4_loop:
 	@ Bar 6
 	rest 48
 	pan 60
-	instrument 17
+	instrument inst_sitar
 	volume 80
 	note As3, 24
 	note Bn3, 24
@@ -718,7 +718,7 @@ song_09_track_5: @ Channel 6
 	tempo 138
 	rest 1
 	pan 180
-	instrument 0
+	instrument inst_percussion
 	volume 100
 	note En2, 48
 	note En2, 8
@@ -1110,7 +1110,7 @@ song_09_track_5_loop:
 song_09_track_6: @ Channel 7
 	@ Bar 1
 	tempo 138
-	instrument 16
+	instrument inst_timpani
 	volume 160
 	note As3, 48
 	note Ds3, 24
@@ -1310,7 +1310,7 @@ song_09_track_6_loop:
 song_09_track_7: @ Channel 4
 	@ Bar 1
 	tempo 138
-	instrument 0
+	instrument inst_percussion
 	volume 140
 	note Cn2, 16
 	note Cn2, 16

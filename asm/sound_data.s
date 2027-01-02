@@ -4905,7 +4905,7 @@ sound_effect_134_track_2: @ Channel 11
 
 sound_effect_135_track_1: @ Channel 10
 	tempo 90
-	instrument 3
+	instrument inst_wave4
 	volume 70
 	bend_range 24
 	pitch_bend 0
@@ -5982,7 +5982,7 @@ sound_effect_146_track_2: @ Channel 11
 	track_offset sound_effect_147_track_1
 
 sound_effect_147_track_1: @ Channel 10
-	instrument 3
+	instrument inst_wave4
 	volume 160
 	bend_range 24
 	pitch_bend 0
@@ -6151,7 +6151,7 @@ sound_effect_147_track_1: @ Channel 10
 	end_track
 
 sound_effect_147_track_2: @ Unused
-	instrument 3
+	instrument inst_wave4
 	volume 120
 	bend_range 48
 	pitch_bend 0
@@ -6652,7 +6652,7 @@ sound_effect_153_track_1: @ Channel 10
 	track_offset sound_effect_154_track_1
 
 sound_effect_154_track_1: @ Channel 10
-	instrument 3
+	instrument inst_wave4
 	volume 180
 	note En4, 4
 	rest 2
@@ -6895,7 +6895,7 @@ sound_effect_159_track_1: @ Channel 10
 
 sound_effect_160_track_1: @ Channel 10
 	tempo 130
-	instrument 3
+	instrument inst_wave4
 	volume 200
 	bend_range 32
 	pitch_bend 0
@@ -7037,7 +7037,7 @@ sound_effect_162_track_2: @ Channel 11
 	track_offset sound_effect_163_track_1
 
 sound_effect_163_track_1: @ Channel 10
-	instrument 3
+	instrument inst_wave4
 	bend_range 48
 	volume 160
 	pitch_bend 0
@@ -9769,7 +9769,7 @@ sound_effect_217_track_1: @ Channel 10
 	track_offset sound_effect_214_track_1
 
 sound_effect_214_track_1: @ Channel 10
-	instrument 3
+	instrument inst_wave4
 	volume 160
 	rest 24
 	bend_range 48
@@ -10265,7 +10265,7 @@ sound_effect_265_track_1: @ Channel 1
 	track_offset sound_effect_266_track_1
 
 sound_effect_266_track_1: @ Channel 10
-	instrument 3
+	instrument inst_wave4
 	volume 160
 	note An6, 4
 	note En7, 4
@@ -10341,7 +10341,7 @@ sound_effect_267_track_1: @ Channel 10
 	track_offset sound_effect_268_track_2
 
 sound_effect_268_track_1: @ Channel 10
-	instrument 3
+	instrument inst_wave4
 	bend_range 64
 	volume 120
 	pitch_bend 0
@@ -11098,7 +11098,7 @@ sound_effect_280_track_2: @ Channel 11
 	track_offset sound_effect_281_track_1
 
 sound_effect_281_track_1: @ Channel 10
-	instrument 3
+	instrument inst_wave4
 	volume 200
 	note Fn3, 2
 	note Bn3, 2
@@ -11384,7 +11384,7 @@ sound_effect_286_track_1: @ Channel 10
 	track_offset sound_effect_287_track_1
 
 sound_effect_287_track_1: @ Channel 10
-	instrument 3
+	instrument inst_wave4
 	bend_range 64
 	volume 100
 	pitch_bend 32
@@ -11445,7 +11445,7 @@ sound_effect_287_track_2: @ Unused
 	track_offset sound_effect_288_track_1
 
 sound_effect_288_track_1: @ Channel 10
-	instrument 3
+	instrument inst_wave4
 	bend_range 64
 	volume 100
 	pitch_bend 0
@@ -11940,7 +11940,7 @@ sound_effect_259_track_1: @ Channel 1
 	track_offset sound_effect_300_track_1
 
 sound_effect_300_track_1: @ Channel 10
-	instrument 3
+	instrument inst_wave4
 	bend_range 48
 	volume 180
 	pitch_bend 0
@@ -12548,7 +12548,7 @@ sound_effect_309_track_1: @ Channel 10
 	track_offset sound_effect_310_track_1
 
 sound_effect_310_track_1: @ Channel 10
-	instrument 3
+	instrument inst_wave4
 	volume 160
 	bend_range 24
 	pitch_bend 0
@@ -12620,7 +12620,7 @@ sound_effect_310_track_1: @ Channel 10
 	track_offset sound_effect_304_track_1
 
 sound_effect_304_track_1: @ Channel 10
-	instrument 3
+	instrument inst_wave4
 	volume 160
 	bend_range 48
 	pitch_bend 0
@@ -13011,7 +13011,7 @@ sound_effect_334_track_1: @ Channel 1
 	track_offset sound_effect_339_track_2
 
 sound_effect_339_track_1: @ Channel 10
-	instrument 3
+	instrument inst_wave4
 	bend_range 48
 	volume 160
 	pitch_bend 56
@@ -13735,7 +13735,7 @@ sound_effect_346_track_1: @ Channel 1
 
 sound_effect_342_track_1: @ Channel 10
 	tempo 150
-	instrument 3
+	instrument inst_wave4
 	volume 70
 	bend_range 24
 	pitch_bend 0
@@ -13977,7 +13977,7 @@ sound_effect_351_track_1: @ Channel 1
 	track_offset sound_effect_352_track_1
 
 sound_effect_352_track_1: @ Channel 1
-	instrument 12
+	instrument inst_marimba
 	volume 100
 	note An7, 3
 	note Gs7, 3
@@ -14015,7 +14015,7 @@ sound_effect_352_track_1: @ Channel 1
 	track_offset sound_effect_353_track_1
 
 sound_effect_353_track_1: @ Channel 1
-	instrument 32
+	instrument inst_flute1
 	bend_range 80
 	volume 100
 	pitch_bend 0
@@ -14085,7 +14085,7 @@ sound_effect_353_track_1: @ Channel 1
 	track_offset sound_effect_354_track_1
 
 sound_effect_354_track_1: @ Channel 1
-	instrument 32
+	instrument inst_flute1
 	bend_range 50
 	volume 100
 	pitch_bend 0

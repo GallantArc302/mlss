@@ -16,7 +16,7 @@ song_27_track_1: @ Channel 2
 	rest 192
 	@ Bar 3
 	rest 1
-	instrument 9
+	instrument inst_saxensemble
 	pan 110
 	volume 80
 	tie Ds5, 12
@@ -103,7 +103,7 @@ song_27_track_2: @ Channel 3
 	@ Bar 2
 	rest 192
 	@ Bar 3
-	instrument 9
+	instrument inst_saxensemble
 	pan 140
 	volume 80
 	tie As4, 12
@@ -190,7 +190,7 @@ song_27_track_3: @ Channel 4
 	@ Bar 2
 	rest 192
 	@ Bar 3
-	instrument 3
+	instrument inst_synthbass
 	volume 200
 	tie Ds3, 192
 	@ Bar 4
@@ -216,7 +216,7 @@ song_27_track_4: @ Channel 5
 	rest 192
 	@ Bar 2
 	rest 144
-	instrument 0
+	instrument inst_percussion
 	volume 120
 	note Dn3, 48
 	@ Bar 3
@@ -234,7 +234,7 @@ song_27_track_4: @ Channel 5
 song_27_track_5: @ Channel 6
 	@ Bar 1
 	tempo 112
-	instrument 0
+	instrument inst_percussion
 	volume 140
 	note En2, 24
 	note En2, 24
@@ -270,7 +270,7 @@ song_27_track_5: @ Channel 6
 	note Cn2, 48
 	@ Bar 3
 	rest 1
-	instrument 9
+	instrument inst_saxensemble
 	pan 180
 	volume 80
 	tie As3, 12
@@ -362,7 +362,7 @@ song_27_track_6: @ Channel 7
 	@ Bar 2
 	rest 192
 	@ Bar 3
-	instrument 9
+	instrument inst_saxensemble
 	pan 80
 	volume 80
 	tie Ds3, 12

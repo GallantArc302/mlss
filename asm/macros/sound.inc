@@ -177,3 +177,142 @@
 	.macro drum key:req, sample:req, attack:req, decay:req, sustain:req, release:req
 	key_zone \key, \key, (\sample) | 0x8000, \attack, \decay, \sustain, \release
 	.endm
+
+
+
+@ Sample Names
+	.equiv smpl_celesta, 0
+	.equiv smpl_piano, 1
+	.equiv smpl_vibraslap, 2
+	.equiv smpl_rotaryorgan, 3
+	.equiv smpl_synthbass, 4
+	.equiv smpl_kick, 5
+	.equiv smpl_snare, 6
+	.equiv smpl_clarinet, 7
+	.equiv smpl_guitar, 8
+	.equiv smpl_panflute, 9
+	.equiv smpl_vibraphone, 10
+	.equiv smpl_synthbass_2, 11 @ duplicate
+	.equiv smpl_flute_low, 12
+	.equiv smpl_flute_high, 13
+	.equiv smpl_marimba, 14
+	.equiv smpl_frenchhorn, 15
+	.equiv smpl_deepsynthbass, 16
+	.equiv smpl_steeldrum, 17
+	.equiv smpl_brass, 18
+	.equiv smpl_saxophone, 19
+	.equiv smpl_saxensemble, 20
+	.equiv smpl_organ, 21
+	.equiv smpl_synthpluck, 22
+	.equiv smpl_strings_high, 23
+	.equiv smpl_timpani, 24
+	.equiv smpl_sitar, 25
+	.equiv smpl_hornensemble, 26
+	.equiv smpl_accordion, 27
+	.equiv smpl_tuba, 28
+	.equiv smpl_pizzicato, 29
+	.equiv smpl_pizzicato_octave, 30
+	.equiv smpl_harpsichord, 31
+	.equiv smpl_strings_low, 32
+	.equiv smpl_cheer, 33
+	.equiv smpl_guitarcut, 34
+	.equiv smpl_tom_high, 35
+	.equiv smpl_tom_low, 36
+	.equiv smpl_flute, 37
+	.equiv smpl_eruption, 38
+	.equiv smpl_pickedbass, 39
+
+@ Instrument Names
+	.equiv inst_percussion, 0
+	.equiv inst_piano, 1
+	.equiv inst_rotaryorgan, 2
+	.equiv inst_synthbass, 3
+	.equiv inst_wave4, 3 @ Wave
+	.equiv inst_kicksnare, 4 @ Unused
+	.equiv inst_celesta, 5
+	.equiv inst_frenchhorn, 6
+	.equiv inst_electricpercussion, 7
+	.equiv inst_saxophone, 8
+	.equiv inst_saxensemble, 9
+	.equiv inst_organ, 10
+	.equiv inst_synthpluck, 11
+	.equiv inst_marimba, 12
+	.equiv inst_brass, 13
+	.equiv inst_steeldrum, 14
+	.equiv inst_strings, 15
+	.equiv inst_timpani, 16
+	.equiv inst_sitar, 17
+	.equiv inst_hornensemble, 18
+	.equiv inst_clarinet, 19
+	.equiv inst_guitar, 20
+	.equiv inst_panflute, 21
+	.equiv inst_accordion, 22
+	.equiv inst_tuba, 23
+	.equiv inst_pizzicato, 24
+	.equiv inst_octavepizzicato, 25
+	.equiv inst_harpsichord, 26
+	.equiv inst_choir, 27
+	.equiv inst_orchestrahit, 28
+	.equiv inst_mutedtrumpet, 29
+	.equiv inst_churchorgan, 30
+	.equiv inst_guitarcut, 31
+	.equiv inst_flute1, 32
+	.equiv inst_pickedbass, 33
+	.equiv inst_guitar_softer, 34
+	.equiv inst_organ_soft, 35
+	.equiv inst_organ_softest, 36
+	.equiv inst_deepsynthbass, 38
+	.equiv inst_synthbass_plucked, 39
+
+@ Song Names
+	.equiv song_none, 0
+	.equiv song_unused_placeholder, 1
+	.equiv song_battle_unused, 2
+	.equiv song_minigame, 3
+	.equiv song_borderjump, 4
+	.equiv song_starstachesmash, 5
+	.equiv song_unused_tomatoadventure1, 6
+	.equiv song_unused_tomatoadventure2, 7
+	.equiv song_stardustfields, 8
+	.equiv song_hoohoomountain, 9
+	.equiv song_battle, 10
+	.equiv song_battlewin, 11
+	.equiv song_beanbeanfields, 12
+	.equiv song_chucklehuckwoods, 13
+	.equiv song_seabed, 14
+	.equiv song_beanbeancastle, 15
+	.equiv song_battleboss, 16
+	.equiv song_woohoohooniversity, 17
+	.equiv song_teeheevalley, 18
+	.equiv song_jokesend, 19
+	.equiv song_littlefungitown, 20
+	.equiv song_ohooasis, 21
+	.equiv song_underground, 22
+	.equiv song_peachscastle, 23
+	.equiv song_bowserscastle, 24
+	.equiv song_marioshouse, 25
+	.equiv song_specialitem, 26
+	.equiv song_intro, 27
+	.equiv song_princepeasley, 28
+	.equiv song_cackletta, 29
+	.equiv song_fileselect, 30
+	.equiv song_hoohoovillage, 31
+	.equiv song_devistation, 32
+	.equiv song_fawful, 33
+	.equiv song_koopacruiser, 34
+	.equiv song_danger, 35
+	.equiv song_popple, 36
+	.equiv song_cacklettaboss, 37
+	.equiv song_bowletta, 38
+	.equiv song_ending, 39
+	.equiv song_credits, 40
+	.equiv song_title, 41
+	.equiv song_chateaudechucklehuck, 42
+	.equiv song_woohoohooniversity_unused, 43
+	.equiv song_cacklettafinal, 44
+	.equiv song_teeheevalley_unused, 45
+	.equiv song_hoohoovillage_unused, 46
+	.equiv song_fileselect_unused, 47
+	.equiv song_egadd, 48
+	.equiv song_luigismansion, 49
+	.equiv song_win, 50

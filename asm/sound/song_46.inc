@@ -8,7 +8,7 @@ song_46_track_1: @ Unused
 	@ Bar 1
 	tempo 160
 	rest 1
-	instrument 19
+	instrument inst_clarinet
 	volume 120
 	note Ds4, 24
 	note En4, 20
@@ -185,7 +185,7 @@ song_46_track_2: @ Unused
 	@ Bar 1
 	tempo 160
 	rest 1
-	instrument 15
+	instrument inst_strings
 	volume 80
 	tie Fs4, 192
 	@ Bar 2
@@ -193,7 +193,7 @@ song_46_track_2: @ Unused
 	@ Bar 3
 song_46_track_2_loop:
 	rest 1
-	instrument 24
+	instrument inst_pizzicato
 	volume 120
 	note Gs4, 24
 	note As4, 24
@@ -210,13 +210,13 @@ song_46_track_2_loop:
 	note Fs4, 48
 	rest 72
 	@ Bar 5
-	instrument 15
+	instrument inst_strings
 	volume 80
 	tie Fs4, 192
 	@ Bar 6
 	note Fs4, 192
 	@ Bar 7
-	instrument 24
+	instrument inst_pizzicato
 	volume 120
 	note Gs4, 24
 	note As4, 24
@@ -233,13 +233,13 @@ song_46_track_2_loop:
 	note Bn4, 48
 	rest 72
 	@ Bar 9
-	instrument 15
+	instrument inst_strings
 	volume 80
 	tie Fs4, 192
 	@ Bar 10
 	note Fs4, 192
 	@ Bar 11
-	instrument 24
+	instrument inst_pizzicato
 	volume 120
 	note Gs4, 24
 	note As4, 24
@@ -256,13 +256,13 @@ song_46_track_2_loop:
 	note Fs4, 48
 	rest 72
 	@ Bar 13
-	instrument 15
+	instrument inst_strings
 	volume 80
 	tie Fs4, 192
 	@ Bar 14
 	note Fs4, 192
 	@ Bar 15
-	instrument 24
+	instrument inst_pizzicato
 	volume 120
 	note Gs4, 24
 	note As4, 24
@@ -388,7 +388,7 @@ song_46_track_2_loop:
 	note Bn3, 24
 	rest 72
 	@ Bar 33
-	instrument 15
+	instrument inst_strings
 	volume 80
 	tie Fs4, 192
 	@ Bar 34
@@ -399,14 +399,14 @@ song_46_track_2_loop:
 song_46_track_3: @ Channel 4
 	@ Bar 1
 	tempo 145
-	instrument 15
+	instrument inst_strings
 	volume 80
 	note Bn3, 192
 	@ Bar 2
 	note Ds4, 192
 	@ Bar 3
 song_46_track_3_loop:
-	instrument 24
+	instrument inst_pizzicato
 	volume 120
 	note En4, 48
 	rest 24
@@ -419,13 +419,13 @@ song_46_track_3_loop:
 	note Cs4, 48
 	rest 72
 	@ Bar 5
-	instrument 15
+	instrument inst_strings
 	volume 80
 	note Bn3, 192
 	@ Bar 6
 	note Ds4, 192
 	@ Bar 7
-	instrument 24
+	instrument inst_pizzicato
 	volume 120
 	note En4, 48
 	rest 24
@@ -438,13 +438,13 @@ song_46_track_3_loop:
 	note Ds4, 48
 	rest 72
 	@ Bar 9
-	instrument 15
+	instrument inst_strings
 	volume 80
 	note Bn3, 192
 	@ Bar 10
 	note Ds4, 192
 	@ Bar 11
-	instrument 24
+	instrument inst_pizzicato
 	volume 120
 	note En4, 48
 	rest 24
@@ -457,13 +457,13 @@ song_46_track_3_loop:
 	note Cs4, 48
 	rest 72
 	@ Bar 13
-	instrument 15
+	instrument inst_strings
 	volume 80
 	note Bn3, 192
 	@ Bar 14
 	note Ds4, 192
 	@ Bar 15
-	instrument 24
+	instrument inst_pizzicato
 	volume 120
 	note En4, 47
 	rest 24
@@ -475,7 +475,7 @@ song_46_track_3_loop:
 	rest 24
 	note Ds4, 48
 	rest 48
-	instrument 0
+	instrument inst_percussion
 	volume 60
 	note En4, 8
 	note En4, 8
@@ -640,7 +640,7 @@ song_46_track_3_loop:
 	note En4, 8
 	note En4, 8
 	note En4, 8
-	instrument 15
+	instrument inst_strings
 	volume 80
 	note Bn3, 192
 	@ Bar 33
@@ -651,7 +651,7 @@ song_46_track_3_loop:
 song_46_track_4: @ Channel 5
 	@ Bar 1
 	tempo 145
-	instrument 25
+	instrument inst_octavepizzicato
 	volume 200
 	note Bn3, 48
 	rest 96
@@ -823,7 +823,7 @@ song_46_track_5: @ Channel 6
 	@ Bar 1
 	tempo 145
 	rest 1
-	instrument 1
+	instrument inst_piano
 	volume 120
 	rest 24
 	note Bn3, 12
@@ -862,14 +862,14 @@ song_46_track_5_loop:
 	note Fs3, 12
 	rest 12
 	note Fs3, 24
-	instrument 12
+	instrument inst_marimba
 	volume 120
 	rest 24
 	note As4, 24
 	note Cs5, 24
 	rest 24
 	@ Bar 5
-	instrument 1
+	instrument inst_piano
 	volume 120
 	rest 24
 	note Bn3, 12
@@ -907,14 +907,14 @@ song_46_track_5_loop:
 	note Fs3, 12
 	rest 12
 	note Fs3, 24
-	instrument 12
+	instrument inst_marimba
 	volume 120
 	rest 24
 	note Bn4, 24
 	note Ds5, 24
 	rest 24
 	@ Bar 9
-	instrument 1
+	instrument inst_piano
 	volume 120
 	rest 24
 	note Bn3, 12
@@ -952,14 +952,14 @@ song_46_track_5_loop:
 	note Fs3, 12
 	rest 12
 	note Fs3, 24
-	instrument 12
+	instrument inst_marimba
 	volume 120
 	rest 24
 	note As4, 24
 	note Cs5, 24
 	rest 24
 	@ Bar 13
-	instrument 1
+	instrument inst_piano
 	volume 120
 	rest 24
 	note Bn3, 12
@@ -997,7 +997,7 @@ song_46_track_5_loop:
 	note Fs3, 12
 	rest 12
 	note Fs3, 24
-	instrument 12
+	instrument inst_marimba
 	volume 120
 	rest 24
 	note Bn4, 24
@@ -1091,7 +1091,7 @@ song_46_track_5_loop:
 	note Bn4, 24
 	rest 168
 	@ Bar 33
-	instrument 1
+	instrument inst_piano
 	volume 120
 	rest 24
 	note Bn3, 12
@@ -1118,7 +1118,7 @@ song_46_track_5_loop:
 song_46_track_6: @ Channel 7
 	@ Bar 1
 	tempo 145
-	instrument 1
+	instrument inst_piano
 	volume 120
 	note Bn2, 18
 	rest 6
@@ -1171,14 +1171,14 @@ song_46_track_6_loop:
 	note Cs3, 12
 	rest 12
 	note Cs3, 24
-	instrument 12
+	instrument inst_marimba
 	volume 120
 	rest 24
 	note Cs5, 24
 	note Fs5, 24
 	rest 24
 	@ Bar 5
-	instrument 1
+	instrument inst_piano
 	volume 120
 	note Bn2, 18
 	rest 6
@@ -1230,14 +1230,14 @@ song_46_track_6_loop:
 	note En3, 12
 	rest 12
 	note Ds3, 24
-	instrument 12
+	instrument inst_marimba
 	volume 120
 	rest 24
 	note Ds5, 24
 	note Bn5, 24
 	rest 24
 	@ Bar 9
-	instrument 1
+	instrument inst_piano
 	volume 120
 	note Bn2, 18
 	rest 6
@@ -1289,14 +1289,14 @@ song_46_track_6_loop:
 	note Cs3, 12
 	rest 12
 	note Cs3, 24
-	instrument 12
+	instrument inst_marimba
 	volume 120
 	rest 24
 	note Cs5, 24
 	note Fs5, 24
 	rest 24
 	@ Bar 13
-	instrument 1
+	instrument inst_piano
 	volume 120
 	note Bn2, 18
 	rest 6
@@ -1348,7 +1348,7 @@ song_46_track_6_loop:
 	note En3, 12
 	rest 12
 	note Ds3, 24
-	instrument 12
+	instrument inst_marimba
 	volume 120
 	rest 24
 	note Ds5, 24
@@ -1442,7 +1442,7 @@ song_46_track_6_loop:
 	note Ds5, 24
 	rest 168
 	@ Bar 33
-	instrument 1
+	instrument inst_piano
 	volume 120
 	note Bn2, 18
 	rest 6

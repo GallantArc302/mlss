@@ -161,7 +161,7 @@ song_17_track_2_loop:
 	note Cn4, 23
 	@ Bar 9
 	rest 4
-	instrument 12
+	instrument inst_marimba
 	pan 200
 	volume 30
 	note Fn3, 8
@@ -214,7 +214,7 @@ song_17_track_2_loop:
 	note Fs4, 23
 	@ Bar 11
 	rest 4
-	instrument 12
+	instrument inst_marimba
 	pan 200
 	volume 30
 	note Gn3, 8
@@ -327,7 +327,7 @@ song_17_track_3_loop:
 	volume 60
 	note As2, 24
 	@ Bar 9
-	instrument 25
+	instrument inst_octavepizzicato
 	pan 240
 	volume 120
 	rest 6
@@ -355,7 +355,7 @@ song_17_track_3_loop:
 	volume 160
 	note Cn3, 24
 	@ Bar 11
-	instrument 25
+	instrument inst_octavepizzicato
 	pan 240
 	volume 160
 	rest 6
@@ -405,7 +405,7 @@ song_17_track_4: @ Channel 5
 	@ Bar 1
 	tempo 120
 	rest 4
-	instrument 12
+	instrument inst_marimba
 	pan 200
 	volume 20
 	note Gn3, 8
@@ -651,7 +651,7 @@ song_17_track_4_loop:
 	note En3, 8
 	note An3, 4
 	@ Bar 9
-	instrument 25
+	instrument inst_octavepizzicato
 	volume 240
 	note Ds3, 48
 	note En3, 48
@@ -659,7 +659,7 @@ song_17_track_4_loop:
 	rest 48
 	@ Bar 10
 	rest 4
-	instrument 12
+	instrument inst_marimba
 	pan 200
 	volume 40
 	note Fn3, 8
@@ -691,7 +691,7 @@ song_17_track_4_loop:
 	note Fn3, 8
 	note As3, 4
 	@ Bar 11
-	instrument 25
+	instrument inst_octavepizzicato
 	volume 240
 	note Fn3, 48
 	note Fs3, 48
@@ -699,7 +699,7 @@ song_17_track_4_loop:
 	rest 48
 	@ Bar 12
 	rest 4
-	instrument 12
+	instrument inst_marimba
 	pan 200
 	volume 30
 	note Gn3, 8
@@ -796,7 +796,7 @@ song_17_track_4_loop:
 song_17_track_5: @ Channel 6
 	@ Bar 1
 	tempo 120
-	instrument 12
+	instrument inst_marimba
 	pan 80
 	volume 60
 	note Gn3, 8
@@ -1225,7 +1225,7 @@ song_17_track_6: @ Channel 7
 	@ Bar 1
 	tempo 120
 	rest 4
-	instrument 15
+	instrument inst_strings
 	pan 180
 	volume 10
 	tie Cn6, 96
