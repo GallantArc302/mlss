@@ -703,7 +703,7 @@ song_35_track_3: @ Channel 4
 	@ Bar 1
 	tempo 86
 	rest 169
-	instrument 50
+	instrument inst_deepstrings
 	pan 80
 	volume 140
 	tie Gn4, 6
@@ -799,7 +799,7 @@ song_35_track_4: @ Channel 5
 	@ Bar 1
 	tempo 86
 	rest 169
-	instrument 50
+	instrument inst_deepstrings
 	pan 160
 	volume 140
 	tie Ds4, 6

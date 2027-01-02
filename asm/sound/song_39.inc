@@ -607,7 +607,7 @@ song_39_track_2_loop:
 	@ Bar 13
 	volume 80
 	rest 120
-	instrument 49
+	instrument inst_strings
 	pan 80
 	volume 140
 	note An3, 24

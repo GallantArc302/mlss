@@ -796,7 +796,7 @@ song_49_track_5: @ Channel 6
 song_49_track_6: @ Channel 7
 	@ Bar 1
 	tempo 100
-	instrument 50
+	instrument inst_deepstrings
 	volume 240
 	tie An3, 24
 	volume 120

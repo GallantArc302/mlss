@@ -12,7 +12,7 @@ song_17_track_1: @ Channel 2
 	@ Bar 1
 	tempo 120
 	rest 2
-	instrument 49
+	instrument inst_strings
 	pan 60
 	volume 10
 	tie Cn6, 48
@@ -124,7 +124,7 @@ song_17_track_2: @ Channel 3
 	@ Bar 1
 	tempo 120
 	rest 1
-	instrument 51
+	instrument inst_deepstrings_soft
 	pan 80
 	volume 220
 	tie Gn4, 192
@@ -194,7 +194,7 @@ song_17_track_2_loop:
 	note As3, 4
 	@ Bar 10
 	rest 1
-	instrument 51
+	instrument inst_deepstrings_soft
 	pan 80
 	volume 128
 	tie Fs4, 24
@@ -246,7 +246,7 @@ song_17_track_2_loop:
 	note Cn4, 4
 	@ Bar 12
 	rest 1
-	instrument 51
+	instrument inst_deepstrings_soft
 	pan 80
 	volume 120
 	tie Gs4, 24
@@ -290,7 +290,7 @@ song_17_track_2_loop:
 song_17_track_3: @ Channel 4
 	@ Bar 1
 	tempo 120
-	instrument 51
+	instrument inst_deepstrings_soft
 	pan 200
 	volume 254
 	note Gn3, 192
@@ -336,7 +336,7 @@ song_17_track_3_loop:
 	note Fn3, 48
 	rest 42
 	@ Bar 10
-	instrument 51
+	instrument inst_deepstrings_soft
 	pan 200
 	volume 140
 	tie Cn3, 24
@@ -364,7 +364,7 @@ song_17_track_3_loop:
 	note Gn3, 48
 	rest 42
 	@ Bar 12
-	instrument 51
+	instrument inst_deepstrings_soft
 	pan 200
 	volume 140
 	tie Dn3, 24
@@ -1225,7 +1225,7 @@ song_17_track_6: @ Channel 7
 	@ Bar 1
 	tempo 120
 	rest 4
-	instrument inst_strings
+	instrument inst_strings_soft
 	pan 180
 	volume 10
 	tie Cn6, 96

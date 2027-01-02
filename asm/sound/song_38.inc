@@ -1798,7 +1798,7 @@ song_38_track_3_loop:
 	note Cs2, 2
 	@ Bar 23
 	volume 120
-	instrument inst_strings
+	instrument inst_strings_soft
 	pan 80
 	volume 160
 	tie Fn3, 192
@@ -3259,7 +3259,7 @@ song_38_track_4_loop:
 	note Cs2, 2
 	@ Bar 23
 	volume 120
-	instrument 51
+	instrument inst_deepstrings_soft
 	pan 150
 	volume 160
 	tie Fn2, 192

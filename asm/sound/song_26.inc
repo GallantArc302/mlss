@@ -13,7 +13,7 @@ song_26_track_1: @ Channel 2
 	tempo 190
 	rest 24
 	rest 1
-	instrument 49
+	instrument inst_strings
 	pan 110
 	volume 180
 	note Gn4, 24
@@ -65,7 +65,7 @@ song_26_track_2: @ Channel 3
 	tempo 190
 	rest 24
 	rest 1
-	instrument 49
+	instrument inst_strings
 	pan 180
 	volume 160
 	note En4, 24
@@ -116,7 +116,7 @@ song_26_track_3: @ Channel 4
 	@ Bar 1
 	tempo 190
 	rest 24
-	instrument 49
+	instrument inst_strings
 	pan 60
 	volume 160
 	note Cn4, 24

@@ -185,7 +185,7 @@ song_46_track_2: @ Unused
 	@ Bar 1
 	tempo 160
 	rest 1
-	instrument inst_strings
+	instrument inst_strings_soft
 	volume 80
 	tie Fs4, 192
 	@ Bar 2
@@ -210,7 +210,7 @@ song_46_track_2_loop:
 	note Fs4, 48
 	rest 72
 	@ Bar 5
-	instrument inst_strings
+	instrument inst_strings_soft
 	volume 80
 	tie Fs4, 192
 	@ Bar 6
@@ -233,7 +233,7 @@ song_46_track_2_loop:
 	note Bn4, 48
 	rest 72
 	@ Bar 9
-	instrument inst_strings
+	instrument inst_strings_soft
 	volume 80
 	tie Fs4, 192
 	@ Bar 10
@@ -256,7 +256,7 @@ song_46_track_2_loop:
 	note Fs4, 48
 	rest 72
 	@ Bar 13
-	instrument inst_strings
+	instrument inst_strings_soft
 	volume 80
 	tie Fs4, 192
 	@ Bar 14
@@ -388,7 +388,7 @@ song_46_track_2_loop:
 	note Bn3, 24
 	rest 72
 	@ Bar 33
-	instrument inst_strings
+	instrument inst_strings_soft
 	volume 80
 	tie Fs4, 192
 	@ Bar 34
@@ -399,7 +399,7 @@ song_46_track_2_loop:
 song_46_track_3: @ Channel 4
 	@ Bar 1
 	tempo 145
-	instrument inst_strings
+	instrument inst_strings_soft
 	volume 80
 	note Bn3, 192
 	@ Bar 2
@@ -419,7 +419,7 @@ song_46_track_3_loop:
 	note Cs4, 48
 	rest 72
 	@ Bar 5
-	instrument inst_strings
+	instrument inst_strings_soft
 	volume 80
 	note Bn3, 192
 	@ Bar 6
@@ -438,7 +438,7 @@ song_46_track_3_loop:
 	note Ds4, 48
 	rest 72
 	@ Bar 9
-	instrument inst_strings
+	instrument inst_strings_soft
 	volume 80
 	note Bn3, 192
 	@ Bar 10
@@ -457,7 +457,7 @@ song_46_track_3_loop:
 	note Cs4, 48
 	rest 72
 	@ Bar 13
-	instrument inst_strings
+	instrument inst_strings_soft
 	volume 80
 	note Bn3, 192
 	@ Bar 14
@@ -640,7 +640,7 @@ song_46_track_3_loop:
 	note En4, 8
 	note En4, 8
 	note En4, 8
-	instrument inst_strings
+	instrument inst_strings_soft
 	volume 80
 	note Bn3, 192
 	@ Bar 33

@@ -657,7 +657,7 @@ song_24_track_1_loop:
 song_24_track_2: @ Channel 3
 	@ Bar 1
 	tempo 42
-	instrument 50
+	instrument inst_deepstrings
 	pan 150
 	volume 180
 	note Cn4, 12
@@ -691,7 +691,7 @@ song_24_track_2: @ Channel 3
 	volume 20
 	note Fn3, 12
 song_24_track_2_loop:
-	instrument 49
+	instrument inst_strings
 	pan 120
 	volume 120
 	rest 12
@@ -782,7 +782,7 @@ song_24_track_2_loop:
 	volume 60
 	note Fn5, 12
 	volume 140
-	instrument 50
+	instrument inst_deepstrings
 	pan 150
 	volume 180
 	tie Fn2, 168
@@ -796,7 +796,7 @@ song_24_track_2_loop:
 	volume 60
 	note Fn2, 12
 	volume 140
-	instrument 49
+	instrument inst_strings
 	pan 120
 	volume 120
 	note Gn4, 12
@@ -977,7 +977,7 @@ song_24_track_2_loop:
 	volume 60
 	note Fn4, 12
 	volume 140
-	instrument 50
+	instrument inst_deepstrings
 	pan 150
 	volume 180
 	tie Fn2, 168
@@ -1494,7 +1494,7 @@ song_24_track_4: @ Channel 5
 	@ Bar 1
 	tempo 42
 	rest 1
-	instrument 49
+	instrument inst_strings
 	pan 80
 	volume 180
 	note Cn3, 12

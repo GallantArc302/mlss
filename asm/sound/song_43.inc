@@ -12,7 +12,7 @@ song_43_track_1: @ Channel 2
 	@ Bar 1
 	tempo 70
 	rest 72
-	instrument inst_strings
+	instrument inst_strings_soft
 	pan 160
 	volume 240
 	tie Dn3, 120
@@ -51,7 +51,7 @@ song_43_track_2: @ Channel 3
 	@ Bar 1
 	tempo 70
 	rest 48
-	instrument 51
+	instrument inst_deepstrings_soft
 	pan 0
 	volume 240
 	tie Fs3, 144
@@ -130,7 +130,7 @@ song_43_track_3_loop:
 song_43_track_4: @ Channel 4
 	@ Bar 1
 	tempo 70
-	instrument 51
+	instrument inst_deepstrings_soft
 	pan 255
 	volume 255
 	tie Cn3, 192

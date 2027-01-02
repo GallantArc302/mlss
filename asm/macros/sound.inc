@@ -299,7 +299,7 @@
 	.equiv inst_marimba, 12
 	.equiv inst_brass, 13
 	.equiv inst_steeldrum, 14
-	.equiv inst_strings, 15
+	.equiv inst_strings_soft, 15
 	.equiv inst_timpani, 16
 	.equiv inst_sitar, 17
 	.equiv inst_hornensemble, 18
@@ -321,8 +321,14 @@
 	.equiv inst_guitar_softer, 34
 	.equiv inst_organ_soft, 35
 	.equiv inst_organ_softest, 36
+	@ No 37
 	.equiv inst_deepsynthbass, 38
 	.equiv inst_synthbass_plucked, 39
+	@ No 40-48
+	.equiv inst_strings, 49
+	.equiv inst_deepstrings, 50
+	.equiv inst_deepstrings_soft, 51
+	@ No 52-72
 
 @ Song Names
 	.equiv song_none, 0

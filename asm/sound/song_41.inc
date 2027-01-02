@@ -452,7 +452,7 @@ song_41_track_1_loop:
 	note Cs4, 12
 	note As3, 12
 	@ Bar 19
-	instrument 49
+	instrument inst_strings
 	pan 100
 	volume 100
 	note Bn4, 192
@@ -968,7 +968,7 @@ song_41_track_2_loop:
 	note As3, 12
 	note Fs3, 12
 	@ Bar 19
-	instrument 49
+	instrument inst_strings
 	pan 150
 	volume 100
 	note Ds4, 192

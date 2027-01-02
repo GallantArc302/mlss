@@ -594,7 +594,7 @@ song_14_track_3: @ Channel 4
 	@ Bar 1
 	tempo 56
 	rest 23
-	instrument inst_strings
+	instrument inst_strings_soft
 	pan 80
 	volume 220
 	note Ds4, 24
@@ -796,7 +796,7 @@ song_14_track_4: @ Channel 5
 	@ Bar 1
 	tempo 56
 	rest 22
-	instrument inst_strings
+	instrument inst_strings_soft
 	pan 200
 	volume 200
 	note Bn3, 24

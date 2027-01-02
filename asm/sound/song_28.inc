@@ -305,7 +305,7 @@ song_28_track_1: @ Channel 2
 	@ Bar 17
 song_28_track_1_loop:
 	rest 1
-	instrument 49
+	instrument inst_strings
 	pan 110
 	volume 120
 	note Gn3, 48
@@ -875,7 +875,7 @@ song_28_track_2: @ Channel 3
 	@ Bar 17
 	volume 80
 song_28_track_2_loop:
-	instrument 49
+	instrument inst_strings
 	pan 110
 	volume 120
 	note As3, 48

@@ -81,7 +81,7 @@ song_23_track_1: @ Channel 2
 	note Gn3, 24
 	volume 140
 	rest 24
-	instrument 49
+	instrument inst_strings
 	pan 110
 	volume 140
 	note Cn5, 24
@@ -153,7 +153,7 @@ song_23_track_1: @ Channel 2
 	rest 12
 	note Gn3, 12
 	rest 60
-	instrument 49
+	instrument inst_strings
 	pan 110
 	volume 140
 	note An4, 24
@@ -351,7 +351,7 @@ song_23_track_2: @ Channel 3
 	note Dn5, 24
 	note En5, 24
 	@ Bar 7
-	instrument inst_strings
+	instrument inst_strings_soft
 	volume 140
 	note Dn5, 24
 	note Cn5, 24
@@ -442,7 +442,7 @@ song_23_track_2: @ Channel 3
 	note Bn4, 24
 	note Cn5, 24
 	@ Bar 15
-	instrument inst_strings
+	instrument inst_strings_soft
 	volume 140
 	note Dn5, 24
 	note Cn5, 24
@@ -452,7 +452,7 @@ song_23_track_2: @ Channel 3
 	note An4, 24
 	note Bn4, 24
 	@ Bar 16
-	instrument 49
+	instrument inst_strings
 	volume 100
 	tie Cn5, 12
 	volume 40
@@ -555,7 +555,7 @@ song_23_track_2: @ Channel 3
 	note En4, 24
 	note Cn4, 24
 	@ Bar 24
-	instrument inst_strings
+	instrument inst_strings_soft
 	volume 140
 	note Dn4, 192
 	@ Bar 25
@@ -641,14 +641,14 @@ song_23_track_2: @ Channel 3
 	note En4, 24
 	note Cn4, 24
 	@ Bar 34
-	instrument inst_strings
+	instrument inst_strings_soft
 	volume 140
 	note Dn4, 192
 	@ Bar 35
 	note Dn4, 96
 	note Dn4, 96
 	@ Bar 36
-	instrument 49
+	instrument inst_strings
 	volume 100
 	tie Cn5, 12
 	volume 40
@@ -765,7 +765,7 @@ song_23_track_3: @ Channel 4
 	note Bn4, 24
 	note Cn5, 24
 	@ Bar 7
-	instrument 49
+	instrument inst_strings
 	volume 160
 	note An4, 24
 	note Fs4, 24
@@ -856,7 +856,7 @@ song_23_track_3: @ Channel 4
 	note Fs4, 24
 	note Fs4, 24
 	@ Bar 15
-	instrument inst_strings
+	instrument inst_strings_soft
 	volume 160
 	note An4, 72
 	tie Fs4, 48
@@ -872,7 +872,7 @@ song_23_track_3: @ Channel 4
 	note Fs4, 12
 	@ Bar 16
 	volume 160
-	instrument 49
+	instrument inst_strings
 	volume 100
 	tie En4, 12
 	volume 40
@@ -975,7 +975,7 @@ song_23_track_3: @ Channel 4
 	note Cn4, 24
 	note An3, 24
 	@ Bar 24
-	instrument inst_strings
+	instrument inst_strings_soft
 	volume 160
 	note An3, 192
 	@ Bar 25
@@ -1061,14 +1061,14 @@ song_23_track_3: @ Channel 4
 	note Cn4, 24
 	note An3, 24
 	@ Bar 34
-	instrument inst_strings
+	instrument inst_strings_soft
 	volume 160
 	note An3, 192
 	@ Bar 35
 	note An3, 96
 	note Bn3, 96
 	@ Bar 36
-	instrument 49
+	instrument inst_strings
 	volume 100
 	tie En4, 12
 	volume 40
@@ -1192,13 +1192,13 @@ song_23_track_4: @ Channel 5
 	volume 180
 	rest 24
 	@ Bar 7
-	instrument 49
+	instrument inst_strings
 	volume 240
 	note An3, 72
 	note Fs3, 120
 	@ Bar 8
 	note Dn3, 72
-	instrument 50
+	instrument inst_deepstrings
 	volume 220
 	note Dn3, 120
 	@ Bar 9
@@ -1280,11 +1280,11 @@ song_23_track_4: @ Channel 5
 	volume 180
 	rest 24
 	@ Bar 15
-	instrument 49
+	instrument inst_strings
 	volume 240
 	note An3, 72
 	note Fs3, 72
-	instrument 50
+	instrument inst_deepstrings
 	volume 220
 	note Bn3, 48
 	@ Bar 16
